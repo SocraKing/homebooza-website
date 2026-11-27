@@ -127,11 +127,10 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .spec li:first-child{border-top:0}
 .spec li::before{content:"✓";position:absolute;left:2px;color:var(--blue);font-weight:900}
 
-/* 프로필 — 사진과 글 높이를 맞춘 가로 배치 */
-.profile{display:flex;gap:22px;align-items:stretch}
+/* 프로필 — 사진 전체가 보이는 작은 썸네일 + 옆에 글 (자르지 않음) */
+.profile{display:flex;gap:22px;align-items:flex-start}
 .profile-photo{
-  flex:0 0 190px;width:190px;height:auto;min-height:100%;
-  object-fit:cover;object-position:center 18%;
+  flex:0 0 168px;width:168px;height:auto;
   border-radius:14px;border:1px solid var(--line);
 }
 .profile-body{flex:1;min-width:0}
@@ -280,7 +279,7 @@ footer.site .legal{border-top:1px solid #2c2f36;padding-top:18px;color:#8b9099;f
   .flow-step{flex:1 1 30%}
   .flow-wrap{padding:18px 16px 20px}
   .profile{flex-direction:column}
-  .profile-photo{flex:none;width:200px;height:250px;min-height:0}
+  .profile-photo{flex:none;width:150px}
   .cmp{display:none} /* 시안과 동일: 모바일에서는 비교표 숨김, 카드로 비교 */
   .filters select{margin-left:0}
   .btn{width:100%}
