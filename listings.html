@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261127-8">
+<link rel="stylesheet" href="assets/styles.css?v=20261127-9">
 </head>
 <body>
 <div class="topbar">
@@ -439,7 +439,7 @@ function specRow(l){
   if (l.locker) items.push(["locker", l.locker]);
   if (l.size) items.push(["size", l.size + " sf"]);
   if (l.floor) items.push(["floor", l.floor + "층"]);
-  if (l.avail) items.push(["cal", l.avail]);
+  if (l.avail) items.push(["cal", "입주가능 " + l.avail]);
   if (!items.length) return "";
   return '<div class="specrow">' + items.map(([k,v]) =>
     '<span class="sp"><span class="ic">' + ICONS[k] + '</span>' + v + '</span>').join("") + "</div>";
