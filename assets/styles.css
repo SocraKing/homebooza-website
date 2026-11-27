@@ -92,6 +92,8 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 /* 서비스 흐름표 — 아이콘 중심 (매입 → 투자 → 임대 → 관리 → 매각) */
 .flow-wrap{border:1px solid #eee1cb;border-radius:20px;padding:24px 26px 28px;margin:4px 0 44px;background:#fbf7ef}
 .flow-caption{color:#5f87ad;font-size:16.5px;font-weight:700;margin-bottom:16px}
+.pkg-lead{color:#4f7d5a;font-weight:700}
+.pkg-sub{color:#4f7d5a;font-weight:700;font-size:17.5px;margin:-8px 0 26px}
 .flow{display:flex;align-items:stretch;gap:10px}
 .flow-step{
   flex:1;border-radius:16px;padding:20px 8px 16px;text-align:center;color:var(--ink);
