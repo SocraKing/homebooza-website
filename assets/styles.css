@@ -90,15 +90,23 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .card .card-sub{color:var(--muted);font-size:14px;font-weight:700;margin:-6px 0 12px}
 
 /* 서비스 흐름표 — 아이콘 중심 (매입 → 투자 → 임대 → 관리 → 매각) */
-.flow-wrap{border:1px solid var(--line);border-radius:18px;padding:22px 26px 26px;margin:4px 0 44px;background:#fff}
+.flow-wrap{border:1px solid #eee1cb;border-radius:20px;padding:24px 26px 28px;margin:4px 0 44px;background:#fbf7ef}
 .flow-caption{color:var(--muted);font-size:15.5px;margin-bottom:16px}
 .flow{display:flex;align-items:stretch;gap:10px}
 .flow-step{
-  flex:1;background:#f4f5f7;border-radius:14px;padding:20px 8px 16px;text-align:center;color:var(--ink);
+  flex:1;border-radius:16px;padding:20px 8px 16px;text-align:center;color:var(--ink);
 }
-.flow-step svg{width:32px;height:32px;margin:0 auto 8px;display:block}
-.flow-step b{display:block;font-size:17.5px}
-.flow-arrow{align-self:center;font-size:24px;color:#9aa1ad;font-weight:400}
+.flow-step:nth-child(1){background:#f7ecdc;color:#a5713d}
+.flow-step:nth-child(3){background:#edf1e2;color:#75855a}
+.flow-step:nth-child(5){background:#e9eff1;color:#5d7c8a}
+.flow-step:nth-child(7){background:#f7e9de;color:#b07a56}
+.flow-step:nth-child(9){background:#efeaf3;color:#85719b}
+.flow-step svg{
+  width:58px;height:58px;padding:14px;box-sizing:border-box;display:block;margin:0 auto 10px;
+  background:#fff;border-radius:50%;box-shadow:0 3px 10px rgba(90,70,40,.10);
+}
+.flow-step b{display:block;font-size:17.5px;color:var(--ink)}
+.flow-arrow{align-self:center;font-size:24px;color:#cda972;font-weight:400}
 
 /* 전문분야 카드 — 큰 번호 + 상단 컬러 바 */
 .spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
