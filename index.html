@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261127-5">
+<link rel="stylesheet" href="assets/styles.css?v=20261127-6">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -42,7 +42,7 @@
 <div class="topbar">
   <div class="wrap">
     <span>토론토 · GTA 한인 리얼터 — 한국어 상담</span>
-    <span>문의: <a href="mailto:socratang@gmail.com">socratang@gmail.com</a></span>
+    <span>문의: <a href="tel:+16479796352">647-979-6352</a> · <a href="mailto:socratang@gmail.com">socratang@gmail.com</a></span>
   </div>
 </div>
 
@@ -197,10 +197,10 @@
         <button type="button" data-type="lease">Lease</button>
         <button type="button" data-type="assignment">Assignment</button>
       </div>
-      <div class="group" id="clsFilter">
+      <div class="group alt" id="clsFilter">
         <button type="button" data-cls="all" class="active">전체</button>
-        <button type="button" data-cls="residential">레지덴셜</button>
-        <button type="button" data-cls="commercial">커머셜</button>
+        <button type="button" data-cls="residential">Residential</button>
+        <button type="button" data-cls="commercial">Commercial</button>
       </div>
       <select id="sortSel" aria-label="정렬">
         <option value="new">최신순</option>
@@ -213,13 +213,7 @@
     <div class="listing-grid" id="listingGrid"></div>
     <div class="empty" id="emptyMsg">선택한 조건의 매물이 없습니다. 다른 조건으로 골라 보세요.</div>
 
-    <p class="note">기존 사이트의 추천매물 19개 전량이 이 양식으로 이관됩니다. 위에 보이는 매물은 그중 대표 매물이며, 확인되지 않은 항목은 빈칸으로 둡니다.</p>
 
-    <div class="map-frame">
-      <iframe title="추천매물 위치 지도 — 30 Baseball Place, Toronto"
-        src="https://www.google.com/maps?q=30+Baseball+Place,+Toronto,+ON&output=embed"
-        loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-    </div>
   </div>
 </section>
 
@@ -464,6 +458,7 @@
       <p>매매·분양·렌트, 어떤 거래든 첫 상담은 무료입니다. 버튼을 누르면 바로 이메일로 연결됩니다.</p>
       <div class="cta-row">
         <a class="btn" href="mailto:socratang@gmail.com?subject=%5Bhomebooza%5D%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98">문의하기</a>
+        <a class="btn kakao" href="https://open.kakao.com/o/sI04n0Yi" target="_blank" rel="noopener">카톡으로 문의</a>
         <a class="btn" href="#listings">추천매물 보기</a>
         <a class="btn gold" href="#valuation">무료 밸류에이션</a>
       </div>
@@ -509,91 +504,412 @@
 </footer>
 
 <script>
-/* 추천매물 데이터 — 나머지 13개 매물 이관 시 같은 양식으로 항목만 추가하면 됩니다.
-   확인되지 않은 항목은 빈 문자열로 두면 카드에서 자동으로 표시되지 않습니다(빈칸 규칙). */
+/* 추천매물 데이터 — 기존 사이트 19개 + 현재 매물. 없는 항목은 빈 문자열(카드에 표시 안 함). */
 const LISTINGS = [
-  {
-    addr: "30 Baseball Place #1103", price: 2575, type: "lease", cls: "residential",
-    status: "Leased", meta: "Toronto · Riverside Square 콘도 · MLS E14155612",
-    feats: ["Queens Quay 동쪽, 다운타운 접근성 우수", "주차 1대 포함 (Level D 147)"],
-    inc: "", avail: "2027년 1월 15일 (체결 완료)", date: "2026-11-25",
-    media: "콘도 거실", mediaCls: ""
-  },
-  {
-    addr: "5509 Yonge Street", price: 2300, type: "lease", cls: "commercial",
-    status: "Available", meta: "Toronto · North York 상업용 · 800 sq ft · MLS C13623280",
-    feats: ["Yonge St 대로변 노출", "2–5년 리스 가능, 현재 공실 — 즉시 협의"],
-    inc: "렌트비에 TMI 포함", avail: "즉시 가능", date: "2026-11-24",
-    media: "Yonge Street 상권", mediaCls: "commercial"
-  },
-  {
-    addr: "633 Bay Street #2421", price: 0, type: "lease", cls: "residential",
-    status: "Leased", meta: "Toronto · Bay Street Corridor 콘도",
-    feats: ["Bay St 핵심 입지 — 금융가·대학 인접", "입주 2026년 12월 1일 체결"],
-    inc: "", avail: "", date: "2026-11-20",
-    media: "콘도 건물 외관", mediaCls: ""
-  },
-  {
-    addr: "115 Blue Jays Way #3611", price: 1950, type: "lease", cls: "residential",
-    status: "Leased", meta: "Toronto · Entertainment District 콘도",
-    feats: ["Rogers Centre 바로 앞 입지", "신규 세입자 입주 2026년 12월 16일"],
-    inc: "", avail: "", date: "2026-11-16",
-    media: "토론토 다운타운 전경", mediaCls: ""
-  },
-  {
-    addr: "2221 Yonge Street #2602", price: 0, type: "lease", cls: "residential",
-    status: "Available", meta: "Toronto · Yonge & Eglinton 콘도",
-    feats: ["Yonge & Eglinton 역세권", "관리 대행 중인 임대 매물"],
-    inc: "", avail: "", date: "2026-11-10",
-    media: "콘도 거실 전망", mediaCls: ""
-  },
-  {
-    addr: "20 Greenfield Avenue #201", price: 2600, type: "lease", cls: "commercial",
-    status: "Leased", meta: "Toronto · OH MY LASH 입주 상업용 · 5년 리스 (2026–2031)",
-    feats: ["Gross 리스 — TMI 렌트에 포함", "단계별 렌트: $2,600 → $2,700 → $2,800"],
-    inc: "Gross 렌트 (TMI 포함)", avail: "", date: "2026-10-06",
-    media: "상업 거리", mediaCls: "commercial"
-  }
+ {
+  "slug": "30-baseball-pl-1103",
+  "addr": "30 Baseball Place #1103",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 2575,
+  "ptype": "Condo",
+  "beds": "2",
+  "baths": "1",
+  "parking": "1",
+  "locker": "",
+  "size": "600",
+  "floor": "11",
+  "avail": "2027/01/15"
+ },
+ {
+  "slug": "633-bay-st-2421",
+  "addr": "633 Bay Street #2421",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 2700,
+  "ptype": "Condo",
+  "beds": "1+1",
+  "baths": "1",
+  "parking": "",
+  "locker": "",
+  "size": "858",
+  "floor": "24",
+  "avail": "2026/12/01"
+ },
+ {
+  "slug": "115-blue-jays-way-3611",
+  "addr": "115 Blue Jays Way #3611",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 1900,
+  "ptype": "Condo",
+  "beds": "0",
+  "baths": "1",
+  "parking": "",
+  "locker": "",
+  "size": "356",
+  "floor": "36",
+  "avail": ""
+ },
+ {
+  "slug": "2221-yonge-st-3106",
+  "addr": "2221 Yonge Street #3106",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 2175,
+  "ptype": "Condo",
+  "beds": "1",
+  "baths": "1",
+  "parking": "",
+  "locker": "",
+  "size": "518",
+  "floor": "1",
+  "avail": ""
+ },
+ {
+  "slug": "2221-yonge-st-2602",
+  "addr": "2221 Yonge Street #2602",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Available",
+  "price": 0,
+  "ptype": "Condo",
+  "beds": "",
+  "baths": "",
+  "parking": "",
+  "locker": "",
+  "size": "",
+  "floor": "26",
+  "avail": ""
+ },
+ {
+  "slug": "20-greenfield-ave-202",
+  "addr": "20 Greenfield Avenue #202",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "commercial",
+  "status": "Available",
+  "price": 2400,
+  "ptype": "Commercial",
+  "beds": "",
+  "baths": "",
+  "parking": "2",
+  "locker": "",
+  "size": "670",
+  "floor": "2",
+  "avail": ""
+ },
+ {
+  "slug": "5509-yonge-st",
+  "addr": "5509 Yonge Street",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "commercial",
+  "status": "Available",
+  "price": 2300,
+  "ptype": "Commercial",
+  "beds": "",
+  "baths": "",
+  "parking": "",
+  "locker": "",
+  "size": "800",
+  "floor": "",
+  "avail": ""
+ },
+ {
+  "slug": "251-jarvis-st-2102",
+  "addr": "251 Jarvis Street #2102",
+  "city": "Toronto",
+  "type": "sale",
+  "cls": "residential",
+  "status": "SOLD",
+  "price": 608880,
+  "ptype": "Condo",
+  "beds": "1+1",
+  "baths": "1",
+  "parking": "",
+  "locker": "1",
+  "size": "500–599",
+  "floor": "21",
+  "avail": ""
+ },
+ {
+  "slug": "7950-bathurst-st-a716",
+  "addr": "7950 Bathurst Street #A716",
+  "city": "Vaughan",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 2300,
+  "ptype": "Condo",
+  "beds": "1",
+  "baths": "1",
+  "parking": "1",
+  "locker": "1",
+  "size": "504",
+  "floor": "7",
+  "avail": ""
+ },
+ {
+  "slug": "138-downes-st-1211",
+  "addr": "138 Downes Street #1211",
+  "city": "Toronto",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 3500,
+  "ptype": "Condo",
+  "beds": "3",
+  "baths": "2",
+  "parking": "",
+  "locker": "",
+  "size": "1,280",
+  "floor": "12",
+  "avail": ""
+ },
+ {
+  "slug": "1195-the-queensway-411",
+  "addr": "1195 The Queensway #411",
+  "city": "Toronto",
+  "type": "sale",
+  "cls": "residential",
+  "status": "For Sale",
+  "price": 468800,
+  "ptype": "Condo",
+  "beds": "1",
+  "baths": "1",
+  "parking": "",
+  "locker": "",
+  "size": "504",
+  "floor": "4",
+  "avail": ""
+ },
+ {
+  "slug": "91-townsgate-dr-805",
+  "addr": "91 Townsgate Drive #805",
+  "city": "Vaughan",
+  "type": "sale",
+  "cls": "residential",
+  "status": "For Sale",
+  "price": 618800,
+  "ptype": "Condo",
+  "beds": "2",
+  "baths": "2",
+  "parking": "1",
+  "locker": "",
+  "size": "900",
+  "floor": "8",
+  "avail": ""
+ },
+ {
+  "slug": "225-commerce-st-2905",
+  "addr": "225 Commerce Street #2905",
+  "city": "Vaughan",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 1900,
+  "ptype": "Condo",
+  "beds": "1+1",
+  "baths": "1",
+  "parking": "",
+  "locker": "",
+  "size": "562",
+  "floor": "29",
+  "avail": ""
+ },
+ {
+  "slug": "225-commerce-st-3608",
+  "addr": "225 Commerce Street #3608",
+  "city": "Vaughan",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 2050,
+  "ptype": "Condo",
+  "beds": "1+1",
+  "baths": "2",
+  "parking": "",
+  "locker": "1",
+  "size": "596",
+  "floor": "36",
+  "avail": ""
+ },
+ {
+  "slug": "103-broomlands-dr",
+  "addr": "103 Broomlands Drive",
+  "city": "Vaughan",
+  "type": "lease",
+  "cls": "residential",
+  "status": "Leased",
+  "price": 3300,
+  "ptype": "Detached House",
+  "beds": "3+1",
+  "baths": "3",
+  "parking": "4",
+  "locker": "",
+  "size": "1,500",
+  "floor": "2",
+  "avail": ""
+ },
+ {
+  "slug": "98-main-st-kearney",
+  "addr": "98 Main Street, Kearney",
+  "city": "Kearney",
+  "type": "sale",
+  "cls": "commercial",
+  "status": "For Sale",
+  "price": 899000,
+  "ptype": "Commercial",
+  "beds": "3+2",
+  "baths": "5",
+  "parking": "",
+  "locker": "",
+  "size": "11,625",
+  "floor": "2",
+  "avail": ""
+ },
+ {
+  "slug": "107-connell-dr",
+  "addr": "107 Connell Drive",
+  "city": "Georgina",
+  "type": "sale",
+  "cls": "residential",
+  "status": "SOLD",
+  "price": 949900,
+  "ptype": "Detached House",
+  "beds": "2",
+  "baths": "2",
+  "parking": "",
+  "locker": "",
+  "size": "1,500",
+  "floor": "3",
+  "avail": ""
+ },
+ {
+  "slug": "71-puccini-dr-24",
+  "addr": "71 Puccini Drive #24",
+  "city": "Richmond Hill",
+  "type": "sale",
+  "cls": "residential",
+  "status": "SOLD",
+  "price": 1128000,
+  "ptype": "Townhouse",
+  "beds": "3+1",
+  "baths": "4",
+  "parking": "",
+  "locker": "",
+  "size": "1,500–2,000",
+  "floor": "2",
+  "avail": ""
+ },
+ {
+  "slug": "8-wellesley-st-w",
+  "addr": "8 Wellesley Street West",
+  "city": "Toronto",
+  "type": "assignment",
+  "cls": "residential",
+  "status": "Assignment",
+  "price": 800000,
+  "ptype": "Condo",
+  "beds": "2",
+  "baths": "2",
+  "parking": "",
+  "locker": "",
+  "size": "722",
+  "floor": "27",
+  "avail": ""
+ },
+ {
+  "slug": "80-ellesmere-rd-1",
+  "addr": "80 Ellesmere Road #1",
+  "city": "Toronto",
+  "type": "sale",
+  "cls": "commercial",
+  "status": "For Sale",
+  "price": 288000,
+  "ptype": "Commercial",
+  "beds": "",
+  "baths": "",
+  "parking": "",
+  "locker": "",
+  "size": "866",
+  "floor": "",
+  "avail": ""
+ },
+ {
+  "slug": "55-browning-ave",
+  "addr": "55 Browning Avenue",
+  "city": "Toronto",
+  "type": "sale",
+  "cls": "residential",
+  "status": "SOLD",
+  "price": 1349000,
+  "ptype": "Semi-Detached",
+  "beds": "5",
+  "baths": "3",
+  "parking": "",
+  "locker": "",
+  "size": "1,500–2,000",
+  "floor": "3",
+  "avail": ""
+ }
 ];
-
+const ICONS = {"bed": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6\"/><path d=\"M3 18h18\"/><path d=\"M3 21v-3M21 21v-3\"/><path d=\"M6 10V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2\"/></svg>", "bath": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16a1 1 0 0 1 1 1 6 6 0 0 1-6 6H9a6 6 0 0 1-6-6 1 1 0 0 1 1-1z\"/><path d=\"M6 12V6a2 2 0 0 1 4 0\"/><path d=\"M7 21l-1 1M17 21l1 1\"/></svg>", "car": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 16l1.5-6A2 2 0 0 1 8.5 8.5h7a2 2 0 0 1 2 1.5L19 16\"/><path d=\"M4 16h16a1 1 0 0 1 1 1v3h-2.5\"/><path d=\"M3 20v-3a1 1 0 0 1 1-1\"/><circle cx=\"7.5\" cy=\"20\" r=\"1.6\"/><circle cx=\"16.5\" cy=\"20\" r=\"1.6\"/><path d=\"M9.1 20h5.8\"/></svg>", "locker": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"1.5\"/><path d=\"M4 12h16\"/><path d=\"M12 7.5h.01M12 16h.01\"/></svg>", "size": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4H4v5\"/><path d=\"M15 4h5v5\"/><path d=\"M9 20H4v-5\"/><path d=\"M15 20h5v-5\"/><path d=\"M4 4l6 6M20 4l-6 6M4 20l6-6M20 20l-6-6\"/></svg>", "floor": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/></svg>", "cal": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"2\"/><path d=\"M3.5 10h17\"/><path d=\"M8 3v4M16 3v4\"/></svg>"};
 const grid = document.getElementById("listingGrid");
 const emptyMsg = document.getElementById("emptyMsg");
 const countText = document.getElementById("countText");
 let curType = "all", curCls = "all", curSort = "new";
-
 function priceText(l){
-  return l.price > 0 ? "$" + l.price.toLocaleString("en-CA") + " /월" : "가격 문의";
+  if (l.price > 0) return "$" + l.price.toLocaleString("en-CA") + (l.type === "lease" ? " /월" : "");
+  return "가격 문의";
+}
+function specRow(l){
+  const items = [];
+  if (l.beds) items.push(["bed", l.beds]);
+  if (l.baths) items.push(["bath", l.baths]);
+  if (l.parking) items.push(["car", l.parking + "대"]);
+  if (l.locker) items.push(["locker", l.locker]);
+  if (l.size) items.push(["size", l.size + " sf"]);
+  if (l.floor) items.push(["floor", l.floor + "층"]);
+  if (l.avail) items.push(["cal", l.avail]);
+  if (!items.length) return "";
+  return '<div class="specrow">' + items.map(([k,v]) =>
+    '<span class="sp"><span class="ic">' + ICONS[k] + '</span>' + v + '</span>').join("") + "</div>";
 }
 function render(){
   let items = LISTINGS.filter(l =>
     (curType === "all" || l.type === curType) &&
     (curCls === "all" || l.cls === curCls));
-  if (curSort === "new") items.sort((a,b) => b.date.localeCompare(a.date));
+  if (curSort === "new") items = items.slice();
   if (curSort === "low") items.sort((a,b) => (a.price || Infinity) - (b.price || Infinity));
   if (curSort === "high") items.sort((a,b) => (b.price || 0) - (a.price || 0));
-
   grid.innerHTML = items.map(l => `
     <article class="listing">
-      <div class="media ${l.mediaCls}" role="img" aria-label="${l.media}">${l.media}</div>
+      <a class="media ${l.cls === "commercial" ? "commercial" : ""}" href="listings/${l.slug}.html" aria-label="${l.addr} 상세보기">${l.addr}</a>
       <div class="body">
-        <span class="badge ${l.status === "Leased" ? "leased" : ""}">${l.status}</span>
+        <span class="badge ${l.status === "Leased" || l.status === "SOLD" ? "leased" : ""}">${l.status}</span>
         <p class="price">${priceText(l)}</p>
         <p class="addr">${l.addr}</p>
-        <p class="meta">${l.meta}</p>
-        <ol>${l.feats.map(f => `<li>${f}</li>`).join("")}</ol>
-        ${(l.inc || l.avail) ? `<dl>
-          ${l.inc ? `<div><dt>포함 항목</dt><dd>${l.inc}</dd></div>` : ""}
-          ${l.avail ? `<div><dt>입주 가능일</dt><dd>${l.avail}</dd></div>` : ""}
-        </dl>` : ""}
-        <p class="ask"><a href="mailto:socratang@gmail.com?subject=${encodeURIComponent("[homebooza] 매물 문의 — " + l.addr)}">이 매물 문의하기 →</a></p>
+        ${specRow(l)}
+        <div class="card-btns">
+          <a class="btn small" href="listings/${l.slug}.html">상세보기</a>
+          <a class="btn small gold" href="mailto:socratang@gmail.com?subject=${encodeURIComponent("[homebooza] 매물 문의 — " + l.addr)}">이 매물 문의하기</a>
+        </div>
       </div>
     </article>`).join("");
-
   emptyMsg.style.display = items.length ? "none" : "block";
   const filtered = (curType !== "all" || curCls !== "all");
-  countText.textContent = filtered
-    ? `조건에 맞는 매물 ${items.length}개 표시 중`
-    : "대표 매물 6개 표시 중 — 기존 사이트 전체 19개 매물이 이관됩니다";
+  countText.textContent = filtered ? `조건에 맞는 매물 ${items.length}개` : `전체 매물 ${items.length}개`;
 }
 document.getElementById("typeFilter").addEventListener("click", e => {
   if (e.target.tagName !== "BUTTON") return;
