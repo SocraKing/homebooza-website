@@ -127,13 +127,27 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .spec li:first-child{border-top:0}
 .spec li::before{content:"✓";position:absolute;left:2px;color:var(--blue);font-weight:900}
 
-/* 프로필 — 사진 전체가 보이는 작은 썸네일 + 옆에 글 (자르지 않음) */
-.profile{display:flex;gap:22px;align-items:flex-start}
-.profile-photo{
-  flex:0 0 168px;width:168px;height:auto;
-  border-radius:14px;border:1px solid var(--line);
+/* 프로필 — 명함형 ID 카드 + 자격 타일 그리드 */
+.profile{display:flex;gap:26px;align-items:stretch}
+.id-card{
+  flex:0 0 208px;background:linear-gradient(160deg,#f2f4ff,#e6eafc);
+  border-radius:14px;padding:22px 16px;text-align:center;
+  display:flex;flex-direction:column;justify-content:center;
 }
-.profile-body{flex:1;min-width:0}
+.id-card img{
+  width:128px;height:auto;border-radius:12px;margin:0 auto 12px;
+  border:3px solid #fff;box-shadow:0 6px 16px rgba(16,20,40,.16);
+}
+.id-name{font-weight:900;font-size:16.5px;line-height:1.35}
+.id-role{color:var(--blue);font-weight:900;font-size:14px;margin-top:2px}
+.id-org{color:var(--muted);font-size:12.5px;margin-top:5px;line-height:1.45}
+.profile-body{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.cred-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cred{background:var(--bg-soft);border-radius:12px;padding:16px 18px}
+.cred strong{display:block;font-size:20px;color:var(--blue);line-height:1.25;margin-bottom:3px}
+.cred span{font-size:13.5px;color:#33373e;line-height:1.5;display:block}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.chips span{background:#eef1ff;color:var(--blue);font-weight:700;font-size:13.5px;border-radius:999px;padding:6px 13px}
 
 /* 추천매물 */
 .filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
@@ -279,7 +293,8 @@ footer.site .legal{border-top:1px solid #2c2f36;padding-top:18px;color:#8b9099;f
   .flow-step{flex:1 1 30%}
   .flow-wrap{padding:18px 16px 20px}
   .profile{flex-direction:column}
-  .profile-photo{flex:none;width:150px}
+  .id-card{flex:none}
+  .cred-grid{grid-template-columns:1fr}
   .cmp{display:none} /* 시안과 동일: 모바일에서는 비교표 숨김, 카드로 비교 */
   .filters select{margin-left:0}
   .btn{width:100%}
