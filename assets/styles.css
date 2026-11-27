@@ -97,14 +97,14 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .pkg .fee{font-size:19px;font-weight:900;color:#a9713f;margin-top:2px}
 .pkg-notes{margin-top:16px;font-size:13.5px;color:var(--muted);line-height:1.7}
 .pkg-fine{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.75;text-align:center}
+.pkg-note-line{display:inline-block;background:#f3ead9;color:#8a6a35;font-size:14.5px;font-weight:700;padding:9px 18px;border-radius:999px;margin:-6px 0 26px}
+.pkg-grid3 .pkg{background:#b9d2ea;border-color:#93b4d8}
 .pkg-wrap{display:grid;grid-template-columns:2.9fr 1fr;gap:20px;margin-bottom:34px}
 .pkg-group{border:2px solid #dec79c;background:#fdfaf2;border-radius:18px;padding:20px}
 .pkg-grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .pkg.pkg-buy{border:2px solid #4f7d5a;background:#f2f7f0}
 .pkg-buy h3{color:#3d6447}
 .pkg-buy .fee{color:#4f7d5a}
-.cmp th:last-child{background:#4f7d5a}
-.cmp td:last-child{background:#f2f7f1}
 .flow{display:flex;align-items:stretch;gap:10px}
 .flow-step{
   flex:1;border-radius:16px;padding:20px 8px 16px;text-align:center;color:var(--ink);
