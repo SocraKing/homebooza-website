@@ -236,6 +236,7 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .cmp th{background:var(--ink);color:#fff}
 .cmp td:first-child,.cmp th:first-child{text-align:left;font-weight:700}
 .cmp td.yes{color:var(--blue);font-weight:900}
+.cmp td .o{display:inline-flex;align-items:center;justify-content:center;width:27px;height:27px;border-radius:50%;background:var(--honey);color:#fff;font-weight:900;font-size:15px;line-height:1}
 .cmp td.no{color:#B9B3A6}
 .pkg-cta{margin-top:30px;text-align:center}
 
