@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261129-24">
+<link rel="stylesheet" href="assets/styles.css?v=20261129-25">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,31 +106,784 @@
 <div class="page-hero">
   <div class="wrap">
     <h1>동네 가이드</h1>
-    <p class="lead">집을 고르기 전에 동네부터 — 주력 지역의 생활 환경과 부동산 특징을 정리합니다.</p>
-    <p class="en-summary">Neighbourhood guides for Toronto and the GTA — Downtown Toronto, the North York Yonge corridor, Oakville, Richmond Hill and Markham.</p>
+    <p class="lead">집을 고르기 전에 동네부터 — 14개 지역의 집값, 학교, 교통, 생활 정보를 숫자와 도형으로 정리했습니다. 집값은 매월 새 TRREB 자료로 자동 갱신됩니다.</p>
+    <p class="en-summary">Neighbourhood guides for 14 Toronto &amp; GTA areas — average sale prices by home type (updated monthly from TRREB), schools, transit and local highlights.</p>
   </div>
 </div>
-<section id="areas" class="soft" aria-labelledby="areas-h">
+
+<section style="padding-top:34px">
   <div class="wrap">
-    <p class="lead">주력 지역의 생활 환경과 부동산 특징을 정리합니다.</p>
-    <div class="area-grid">
-      <article class="area">
-        <h3>Downtown Toronto</h3>
-        <p>콘도 매매·렌트 수요가 가장 활발한 핵심 지역. 직주근접과 렌트 수익을 함께 노리는 투자자에게 적합합니다.</p>
-      </article>
-      <article class="area">
-        <h3>North York · Yonge 코리더</h3>
-        <p>한인 상권과 학군, 지하철 접근성을 갖춘 실거주 선호 지역. 상업용 매물 문의도 많은 구간입니다.</p>
-      </article>
-      <article class="area">
-        <h3>Oakville</h3>
-        <p>신규 분양과 단독주택 수요가 꾸준한 서부 GTA 대표 주거지. Distrikt Trailside 등 분양 프로젝트가 이어집니다.</p>
-      </article>
-      <article class="area">
-        <h3>Richmond Hill · Markham</h3>
-        <p>가족 단위 실거주와 상업용 렌트 수요가 함께 있는 북부 GTA. 학원·자영업 입지 문의가 잦습니다.</p>
-      </article>
+    <div class="area-index">
+      <a href="#downtown">Downtown Toronto</a>
+      <a href="#north-york">North York</a>
+      <a href="#etobicoke">Etobicoke</a>
+      <a href="#scarborough">Scarborough</a>
+      <a href="#richmond-hill">Richmond Hill</a>
+      <a href="#markham">Markham</a>
+      <a href="#vaughan">Vaughan</a>
+      <a href="#mississauga">Mississauga</a>
+      <a href="#brampton">Brampton</a>
+      <a href="#oakville">Oakville</a>
+      <a href="#milton">Milton</a>
+      <a href="#pickering">Pickering</a>
+      <a href="#whitby">Whitby</a>
+      <a href="#oshawa">Oshawa</a>
     </div>
+    <div class="cmp-chart">
+      <h3>지역별 Detached 평균가 비교 — 2026년 10월</h3>
+      <div class="pbar"><span class="pl">Oakville</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,833,285</span><span class="pc">106건</span></div>
+      <div class="pbar"><span class="pl">North York</span><span class="pt"><span class="pf det" style="width:94%"></span></span><span class="pv">$1,725,219</span><span class="pc">86건</span></div>
+      <div class="pbar"><span class="pl">Vaughan</span><span class="pt"><span class="pf det" style="width:85%"></span></span><span class="pv">$1,550,898</span><span class="pc">147건</span></div>
+      <div class="pbar"><span class="pl">Markham</span><span class="pt"><span class="pf det" style="width:83%"></span></span><span class="pv">$1,522,789</span><span class="pc">111건</span></div>
+      <div class="pbar"><span class="pl">Richmond Hill</span><span class="pt"><span class="pf det" style="width:83%"></span></span><span class="pv">$1,521,374</span><span class="pc">105건</span></div>
+      <div class="pbar"><span class="pl">Downtown Toronto</span><span class="pt"><span class="pf det" style="width:75%"></span></span><span class="pv">$1,379,889</span><span class="pc">9건</span></div>
+      <div class="pbar"><span class="pl">Etobicoke</span><span class="pt"><span class="pf det" style="width:73%"></span></span><span class="pv">$1,341,658</span><span class="pc">236건</span></div>
+      <div class="pbar"><span class="pl">Mississauga</span><span class="pt"><span class="pf det" style="width:72%"></span></span><span class="pv">$1,326,044</span><span class="pc">200건</span></div>
+      <div class="pbar"><span class="pl">Milton</span><span class="pt"><span class="pf det" style="width:67%"></span></span><span class="pv">$1,221,147</span><span class="pc">61건</span></div>
+      <div class="pbar"><span class="pl">Scarborough</span><span class="pt"><span class="pf det" style="width:62%"></span></span><span class="pv">$1,141,706</span><span class="pc">247건</span></div>
+      <div class="pbar"><span class="pl">Pickering</span><span class="pt"><span class="pf det" style="width:55%"></span></span><span class="pv">$1,001,891</span><span class="pc">46건</span></div>
+      <div class="pbar"><span class="pl">Whitby</span><span class="pt"><span class="pf det" style="width:54%"></span></span><span class="pv">$984,525</span><span class="pc">69건</span></div>
+      <div class="pbar"><span class="pl">Brampton</span><span class="pt"><span class="pf det" style="width:51%"></span></span><span class="pv">$941,016</span><span class="pc">249건</span></div>
+      <div class="pbar"><span class="pl">Oshawa</span><span class="pt"><span class="pf det" style="width:38%"></span></span><span class="pv">$705,333</span><span class="pc">108건</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:6px">
+  <div class="wrap">
+  <article class="area-card" id="downtown">
+    <header>
+      <h3>Downtown Toronto<span class="kr">다운타운 토론토</span></h3>
+      <p class="tagline">콘도 매매·렌트 수요가 가장 활발한 토론토의 중심</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,379,889</span><span class="pc">9건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:100%"></span></span><span class="pv">$1,374,625</span><span class="pc">24건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:68%"></span></span><span class="pv">$936,956</span><span class="pc">14건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:49%"></span></span><span class="pv">$677,577</span><span class="pc">331건</span></div>
+      <p class="pnote">가격은 C01+C08 구역 거래액 가중평균 계산값</p>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>2,794,356명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$84,000</b><span>중위 총 가구소득 (2020)</span></div>
+        <div class="stat-tile"><b>49.4%</b><span>학사 이상 (25–64세)</span></div>
+        </div>
+      <h4>모국어 구성 (2021)</h4>
+      <div class="lang-row"><span class="ll">English</span><span class="lt"><span class="lf" style="width:50.2%"></span></span><span class="lv">50.2%</span></div>
+      <div class="lang-row"><span class="ll">Mandarin</span><span class="lt"><span class="lf" style="width:4.1%"></span></span><span class="lv">4.1%</span></div>
+      <div class="lang-row"><span class="ll">Cantonese</span><span class="lt"><span class="lf" style="width:3.7%"></span></span><span class="lv">3.7%</span></div>
+      <div class="lang-row"><span class="ll">Tagalog</span><span class="lt"><span class="lf" style="width:3.0%"></span></span><span class="lv">3.0%</span></div>
+      <div class="lang-row"><span class="ll">Spanish</span><span class="lt"><span class="lf" style="width:2.8%"></span></span><span class="lv">2.8%</span></div>
+      <p class="pnote">인구통계는 Toronto 전체 기준입니다.</p>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Harbord Collegiate Institute</li>
+        <li>Jarvis Collegiate Institute</li>
+        <li>Rosedale Heights School of the Arts</li>
+        <li>Central Technical School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Joseph's College School</li>
+        <li>Bishop Marrocco/Thomas Merton CSS</li>
+        <li>St. Michael's Choir School</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Union Station (TTC·GO)</span><span class="chip">Bloor-Yonge Station</span><span class="chip">St. George Station</span></div>
+        <div class="chip-row"><span class="chip">Gardiner Expy</span><span class="chip">Don Valley Pkwy</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>CF Toronto Eaton Centre</li>
+        <li>Yorkville Village</li>
+        <li>CN Tower</li>
+        <li>University of Toronto (St. George)</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.tdsb.on.ca/Find-your/School" target="_blank" rel="noopener">TDSB 공립 학교 찾기</a>
+          <a href="https://www.tcdsb.org/page/school-locator" target="_blank" rel="noopener">TCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="north-york">
+    <header>
+      <h3>North York<span class="kr">노스욕</span></h3>
+      <p class="tagline">한인 상권·학군·지하철을 갖춘 실거주 선호 지역</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,725,219</span><span class="pc">86건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:60%"></span></span><span class="pv">$1,031,667</span><span class="pc">3건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:44%"></span></span><span class="pv">$752,844</span><span class="pc">27건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:33%"></span></span><span class="pv">$561,843</span><span class="pc">154건</span></div>
+      <p class="pnote">가격은 C06·C07·C14·C15 구역 가중평균 계산값 · Freehold Townhouse는 거래 3건뿐이라 변동이 큽니다</p>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>2,794,356명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$84,000</b><span>중위 총 가구소득 (2020)</span></div>
+        <div class="stat-tile"><b>49.4%</b><span>학사 이상 (25–64세)</span></div>
+        </div>
+      <h4>모국어 구성 (2021)</h4>
+      <div class="lang-row"><span class="ll">English</span><span class="lt"><span class="lf" style="width:50.2%"></span></span><span class="lv">50.2%</span></div>
+      <div class="lang-row"><span class="ll">Mandarin</span><span class="lt"><span class="lf" style="width:4.1%"></span></span><span class="lv">4.1%</span></div>
+      <div class="lang-row"><span class="ll">Cantonese</span><span class="lt"><span class="lf" style="width:3.7%"></span></span><span class="lv">3.7%</span></div>
+      <div class="lang-row"><span class="ll">Tagalog</span><span class="lt"><span class="lf" style="width:3.0%"></span></span><span class="lv">3.0%</span></div>
+      <div class="lang-row"><span class="ll">Spanish</span><span class="lt"><span class="lf" style="width:2.8%"></span></span><span class="lv">2.8%</span></div>
+      <p class="pnote">인구통계는 Toronto 전체 기준입니다.</p>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Earl Haig Secondary School</li>
+        <li>York Mills Collegiate Institute</li>
+        <li>Newtonbrook Secondary School</li>
+        <li>Don Mills Collegiate Institute</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>Brebeuf College School</li>
+        <li>St. Joseph's Morrow Park CSS</li>
+        <li>Madonna Catholic Secondary School</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Sheppard-Yonge Station</span><span class="chip">North York Centre Station</span><span class="chip">Finch Station</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 404</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Yorkdale Shopping Centre</li>
+        <li>CF Fairview Mall</li>
+        <li>Mel Lastman Square</li>
+        <li>York University</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.tdsb.on.ca/Find-your/School" target="_blank" rel="noopener">TDSB 공립 학교 찾기</a>
+          <a href="https://www.tcdsb.org/page/school-locator" target="_blank" rel="noopener">TCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="etobicoke">
+    <header>
+      <h3>Etobicoke<span class="kr">에토비코</span></h3>
+      <p class="tagline">호숫가 주거와 도심 접근성을 함께 갖춘 토론토 서부</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,341,658</span><span class="pc">236건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:77%"></span></span><span class="pv">$1,038,006</span><span class="pc">17건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:50%"></span></span><span class="pv">$669,644</span><span class="pc">41건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:45%"></span></span><span class="pv">$607,036</span><span class="pc">202건</span></div>
+      <p class="pnote">가격은 TRREB Toronto West 합계 행 기준</p>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>2,794,356명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$84,000</b><span>중위 총 가구소득 (2020)</span></div>
+        <div class="stat-tile"><b>49.4%</b><span>학사 이상 (25–64세)</span></div>
+        </div>
+      <h4>모국어 구성 (2021)</h4>
+      <div class="lang-row"><span class="ll">English</span><span class="lt"><span class="lf" style="width:50.2%"></span></span><span class="lv">50.2%</span></div>
+      <div class="lang-row"><span class="ll">Mandarin</span><span class="lt"><span class="lf" style="width:4.1%"></span></span><span class="lv">4.1%</span></div>
+      <div class="lang-row"><span class="ll">Cantonese</span><span class="lt"><span class="lf" style="width:3.7%"></span></span><span class="lv">3.7%</span></div>
+      <div class="lang-row"><span class="ll">Tagalog</span><span class="lt"><span class="lf" style="width:3.0%"></span></span><span class="lv">3.0%</span></div>
+      <div class="lang-row"><span class="ll">Spanish</span><span class="lt"><span class="lf" style="width:2.8%"></span></span><span class="lv">2.8%</span></div>
+      <p class="pnote">인구통계는 Toronto 전체 기준입니다.</p>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Etobicoke Collegiate Institute</li>
+        <li>Richview Collegiate Institute</li>
+        <li>Silverthorn Collegiate Institute</li>
+        <li>Kipling Collegiate Institute</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>Michael Power / St. Joseph CSS</li>
+        <li>Bishop Allen Academy</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Kipling Station</span><span class="chip">Islington Station</span><span class="chip">Royal York Station</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 427</span><span class="chip">QEW</span><span class="chip">Gardiner Expy</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>CF Sherway Gardens</li>
+        <li>Cloverdale Mall</li>
+        <li>Humber College (Lakeshore)</li>
+        <li>Centennial Park</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.tdsb.on.ca/Find-your/School" target="_blank" rel="noopener">TDSB 공립 학교 찾기</a>
+          <a href="https://www.tcdsb.org/page/school-locator" target="_blank" rel="noopener">TCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="scarborough">
+    <header>
+      <h3>Scarborough<span class="kr">스카보로</span></h3>
+      <p class="tagline">상대적으로 합리적인 가격대의 동부 주거 지역</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,141,706</span><span class="pc">247건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:84%"></span></span><span class="pv">$959,815</span><span class="pc">23건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:52%"></span></span><span class="pv">$588,354</span><span class="pc">34건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:45%"></span></span><span class="pv">$508,433</span><span class="pc">117건</span></div>
+      <p class="pnote">가격은 TRREB Toronto East 합계 행 기준</p>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>2,794,356명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$84,000</b><span>중위 총 가구소득 (2020)</span></div>
+        <div class="stat-tile"><b>49.4%</b><span>학사 이상 (25–64세)</span></div>
+        </div>
+      <h4>모국어 구성 (2021)</h4>
+      <div class="lang-row"><span class="ll">English</span><span class="lt"><span class="lf" style="width:50.2%"></span></span><span class="lv">50.2%</span></div>
+      <div class="lang-row"><span class="ll">Mandarin</span><span class="lt"><span class="lf" style="width:4.1%"></span></span><span class="lv">4.1%</span></div>
+      <div class="lang-row"><span class="ll">Cantonese</span><span class="lt"><span class="lf" style="width:3.7%"></span></span><span class="lv">3.7%</span></div>
+      <div class="lang-row"><span class="ll">Tagalog</span><span class="lt"><span class="lf" style="width:3.0%"></span></span><span class="lv">3.0%</span></div>
+      <div class="lang-row"><span class="ll">Spanish</span><span class="lt"><span class="lf" style="width:2.8%"></span></span><span class="lv">2.8%</span></div>
+      <p class="pnote">인구통계는 Toronto 전체 기준입니다.</p>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Agincourt Collegiate Institute</li>
+        <li>Woburn Collegiate Institute</li>
+        <li>Albert Campbell Collegiate Institute</li>
+        <li>Birchmount Park Collegiate Institute</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. John Paul II CSS</li>
+        <li>Neil McNeil CSS</li>
+        <li>Mary Ward CSS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Kennedy Station</span><span class="chip">Scarborough Centre Station</span><span class="chip">Warden Station</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Scarborough Town Centre</li>
+        <li>Kennedy Commons</li>
+        <li>Toronto Zoo</li>
+        <li>Rouge National Urban Park</li>
+        <li>U of T Scarborough</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.tdsb.on.ca/Find-your/School" target="_blank" rel="noopener">TDSB 공립 학교 찾기</a>
+          <a href="https://www.tcdsb.org/page/school-locator" target="_blank" rel="noopener">TCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="richmond-hill">
+    <header>
+      <h3>Richmond Hill<span class="kr">리치먼드힐</span></h3>
+      <p class="tagline">학군과 한인 생활권을 갖춘 북부 GTA 대표 주거지</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,521,374</span><span class="pc">105건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:66%"></span></span><span class="pv">$1,011,509</span><span class="pc">30건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:43%"></span></span><span class="pv">$648,746</span><span class="pc">12건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:33%"></span></span><span class="pv">$495,769</span><span class="pc">33건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>202,022명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$102,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Richmond Hill High School</li>
+        <li>Bayview Secondary School</li>
+        <li>Alexander Mackenzie High School</li>
+        <li>Langstaff Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Theresa of Lisieux CHS</li>
+        <li>Our Lady Queen of the World CA</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Richmond Hill GO</span><span class="chip">Langstaff GO</span><span class="chip">Gormley GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 404</span><span class="chip">Hwy 407</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Hillcrest Mall</li>
+        <li>Times Square (Richmond Hill)</li>
+        <li>David Dunlap Observatory</li>
+        <li>Richmond Green Park</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://schoollocator.yrdsb.ca/" target="_blank" rel="noopener">YRDSB 공립 학교 찾기</a>
+          <a href="https://www.ycdsb.ca/schools/" target="_blank" rel="noopener">YCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="markham">
+    <header>
+      <h3>Markham<span class="kr">마캄</span></h3>
+      <p class="tagline">학군·상권·IT 일자리가 모인 북동부 핵심 도시</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,522,789</span><span class="pc">111건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:66%"></span></span><span class="pv">$1,009,862</span><span class="pc">46건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:52%"></span></span><span class="pv">$788,588</span><span class="pc">17건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:39%"></span></span><span class="pv">$589,740</span><span class="pc">59건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>338,503명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$104,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Unionville High School</li>
+        <li>Markham District High School</li>
+        <li>Pierre Elliott Trudeau High School</li>
+        <li>Bur Oak Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Brother André CHS</li>
+        <li>St. Augustine CHS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Unionville GO</span><span class="chip">Markham GO</span><span class="chip">Milliken GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 404</span><span class="chip">Hwy 407</span><span class="chip">Hwy 401</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>CF Markville</li>
+        <li>Pacific Mall</li>
+        <li>Main Street Unionville</li>
+        <li>York University Markham Campus</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://schoollocator.yrdsb.ca/" target="_blank" rel="noopener">YRDSB 공립 학교 찾기</a>
+          <a href="https://www.ycdsb.ca/schools/" target="_blank" rel="noopener">YCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="vaughan">
+    <header>
+      <h3>Vaughan<span class="kr">본</span></h3>
+      <p class="tagline">지하철 연장과 신도시 개발이 이어지는 성장 도시</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,550,898</span><span class="pc">147건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:64%"></span></span><span class="pv">$987,273</span><span class="pc">34건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:47%"></span></span><span class="pv">$726,417</span><span class="pc">6건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:35%"></span></span><span class="pv">$538,647</span><span class="pc">57건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>323,103명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$124,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Vaughan Secondary School</li>
+        <li>Woodbridge College</li>
+        <li>Westmount Collegiate Institute</li>
+        <li>Thornhill Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Elizabeth CHS</li>
+        <li>Father Bressani CHS</li>
+        <li>St. Joan of Arc CHS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Vaughan Metropolitan Centre Stn</span><span class="chip">Pioneer Village Stn</span><span class="chip">Rutherford GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 400</span><span class="chip">Hwy 407</span><span class="chip">Hwy 427</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Vaughan Mills</li>
+        <li>Promenade Mall</li>
+        <li>Canada's Wonderland</li>
+        <li>McMichael Canadian Art Collection</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://schoollocator.yrdsb.ca/" target="_blank" rel="noopener">YRDSB 공립 학교 찾기</a>
+          <a href="https://www.ycdsb.ca/schools/" target="_blank" rel="noopener">YCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="mississauga">
+    <header>
+      <h3>Mississauga<span class="kr">미시사가</span></h3>
+      <p class="tagline">공항·기업 본사가 모인 GTA 서부의 중심 도시</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,326,044</span><span class="pc">200건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:67%"></span></span><span class="pv">$882,686</span><span class="pc">17건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:51%"></span></span><span class="pv">$677,378</span><span class="pc">94건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:38%"></span></span><span class="pv">$504,685</span><span class="pc">128건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>717,961명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$102,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Port Credit Secondary School</li>
+        <li>Lorne Park Secondary School</li>
+        <li>John Fraser Secondary School</li>
+        <li>Streetsville Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>Father Michael Goetz SS</li>
+        <li>St. Paul Secondary School</li>
+        <li>St. Marcellinus Secondary School</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Port Credit GO</span><span class="chip">Cooksville GO</span><span class="chip">Dixie GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 403</span><span class="chip">Hwy 407</span><span class="chip">QEW</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Square One Shopping Centre</li>
+        <li>Dixie Outlet Mall</li>
+        <li>Port Credit</li>
+        <li>U of T Mississauga</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.peelschools.org/school-finder" target="_blank" rel="noopener">Peel DSB 공립 학교 찾기</a>
+          <a href="https://www.dpcdsb.org/schools/school-directory" target="_blank" rel="noopener">DPCDSB Catholic 학교 목록</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="brampton">
+    <header>
+      <h3>Brampton<span class="kr">브램튼</span></h3>
+      <p class="tagline">젊은 가족이 많은 GTA에서 가장 빠르게 크는 도시 중 하나</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$941,016</span><span class="pc">249건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:77%"></span></span><span class="pv">$721,840</span><span class="pc">53건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:60%"></span></span><span class="pv">$567,154</span><span class="pc">26건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:39%"></span></span><span class="pv">$367,515</span><span class="pc">23건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>656,480명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$111,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Turner Fenton Secondary School</li>
+        <li>Brampton Centennial SS</li>
+        <li>Heart Lake Secondary School</li>
+        <li>Fletcher's Meadow SS</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Roch CSS</li>
+        <li>Cardinal Leger SS</li>
+        <li>St. Thomas Aquinas SS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Brampton GO</span><span class="chip">Mount Pleasant GO</span><span class="chip">Bramalea GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 410</span><span class="chip">Hwy 407</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Bramalea City Centre</li>
+        <li>Shoppers World Brampton</li>
+        <li>Gage Park</li>
+        <li>Professor's Lake</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.peelschools.org/school-finder" target="_blank" rel="noopener">Peel DSB 공립 학교 찾기</a>
+          <a href="https://www.dpcdsb.org/schools/school-directory" target="_blank" rel="noopener">DPCDSB Catholic 학교 목록</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="oakville">
+    <header>
+      <h3>Oakville<span class="kr">오크빌</span></h3>
+      <p class="tagline">호숫가 고급 주거와 신규 분양이 꾸준한 서부 GTA</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,833,285</span><span class="pc">106건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:53%"></span></span><span class="pv">$977,899</span><span class="pc">33건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:39%"></span></span><span class="pv">$707,545</span><span class="pc">11건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:37%"></span></span><span class="pv">$677,274</span><span class="pc">34건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>213,759명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$128,000</b><span>중위 총 가구소득 (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Oakville Trafalgar High School</li>
+        <li>White Oaks Secondary School</li>
+        <li>Abbey Park High School</li>
+        <li>Thomas A. Blakelock High School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Thomas Aquinas CSS</li>
+        <li>Holy Trinity CSS</li>
+        <li>St. Ignatius of Loyola CSS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Oakville GO</span><span class="chip">Bronte GO</span><span class="chip">Clarkson GO</span></div>
+        <div class="chip-row"><span class="chip">QEW</span><span class="chip">Hwy 403</span><span class="chip">Hwy 407</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Oakville Place</li>
+        <li>South Oakville Centre</li>
+        <li>Glen Abbey Golf Club</li>
+        <li>Bronte Creek Provincial Park</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.hdsb.ca/schools/find-my-local-school/" target="_blank" rel="noopener">HDSB 공립 학교 찾기</a>
+          <a href="https://www.hcdsb.org/ar/schools/find-your-school/?page&pagename=schools/find-your-school/" target="_blank" rel="noopener">HCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="milton">
+    <header>
+      <h3>Milton<span class="kr">밀턴</span></h3>
+      <p class="tagline">젊은 가족이 몰리는 신축 위주의 성장 도시</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,221,147</span><span class="pc">61건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:65%"></span></span><span class="pv">$799,318</span><span class="pc">38건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:49%"></span></span><span class="pv">$592,664</span><span class="pc">10건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:43%"></span></span><span class="pv">$525,727</span><span class="pc">11건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>132,979명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$107,000</b><span>중위 세후 가구소득 (참고) (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Milton District High School</li>
+        <li>Craig Kielburger Secondary School</li>
+        <li>Elsie MacGill Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>Bishop P. F. Reding CSS</li>
+        <li>St. Francis Xavier CSS</li>
+        <li>St. Kateri Tekakwitha CSS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Milton GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 407</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Milton Mall</li>
+        <li>Toronto Premium Outlets (인근)</li>
+        <li>Kelso Conservation Area</li>
+        <li>Rattlesnake Point</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.hdsb.ca/schools/find-my-local-school/" target="_blank" rel="noopener">HDSB 공립 학교 찾기</a>
+          <a href="https://www.hcdsb.org/ar/schools/find-your-school/?page&pagename=schools/find-your-school/" target="_blank" rel="noopener">HCDSB Catholic 학교 찾기</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="pickering">
+    <header>
+      <h3>Pickering<span class="kr">피커링</span></h3>
+      <p class="tagline">호숫가와 녹지가 가까운 Durham 서쪽 관문</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$1,001,891</span><span class="pc">46건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:75%"></span></span><span class="pv">$748,681</span><span class="pc">23건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:57%"></span></span><span class="pv">$569,607</span><span class="pc">14건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:47%"></span></span><span class="pv">$472,313</span><span class="pc">8건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>99,186명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$102,000</b><span>중위 세후 가구소득 (참고) (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Dunbarton High School</li>
+        <li>Pine Ridge Secondary School</li>
+        <li>Pickering High School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>St. Mary Catholic Secondary School</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Pickering GO</span><span class="chip">Rouge Hill GO (인근)</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 407</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Pickering Town Centre</li>
+        <li>SmartCentres Pickering</li>
+        <li>Frenchman's Bay</li>
+        <li>Greenwood Conservation Area</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.ddsb.ca/schools/" target="_blank" rel="noopener">DDSB 공립 학교 목록</a>
+          <a href="https://www.dcdsb.ca/our-schools/school-listing/" target="_blank" rel="noopener">DCDSB Catholic 학교 목록</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="whitby">
+    <header>
+      <h3>Whitby<span class="kr">휘트비</span></h3>
+      <p class="tagline">가족 단위 실거주가 두터운 Durham 주거 도시</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$984,525</span><span class="pc">69건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:74%"></span></span><span class="pv">$723,921</span><span class="pc">19건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:60%"></span></span><span class="pv">$587,833</span><span class="pc">6건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:50%"></span></span><span class="pv">$493,033</span><span class="pc">6건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>138,501명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$104,000</b><span>중위 세후 가구소득 (참고) (2020)</span></div>
+        </div>
+      <h4>모국어 구성 (2021)</h4>
+      <div class="lang-row"><span class="ll">English</span><span class="lt"><span class="lf" style="width:75.5%"></span></span><span class="lv">75.5%</span></div>
+      <div class="lang-row"><span class="ll">French</span><span class="lt"><span class="lf" style="width:1.3%"></span></span><span class="lv">1.3%</span></div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>Donald A. Wilson Secondary School</li>
+        <li>Anderson CVI</li>
+        <li>Henry Street High School</li>
+        <li>Sinclair Secondary School</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>All Saints CSS</li>
+        <li>Father Leo J. Austin CSS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Whitby GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 407</span><span class="chip">Hwy 412</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Whitby Mall</li>
+        <li>SmartCentres Whitby North</li>
+        <li>Iroquois Park Sports Centre</li>
+        <li>Whitby Shores</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.ddsb.ca/schools/" target="_blank" rel="noopener">DDSB 공립 학교 목록</a>
+          <a href="https://www.dcdsb.ca/our-schools/school-listing/" target="_blank" rel="noopener">DCDSB Catholic 학교 목록</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  <article class="area-card" id="oshawa">
+    <header>
+      <h3>Oshawa<span class="kr">오샤와</span></h3>
+      <p class="tagline">대학·병원이 있는 Durham 동부의 중심, 가격 접근성이 좋은 편</p>
+    </header>
+    <div class="area-cols">
+      <div>
+        <h4>평균 매매가격 — 2026년 10월 (TRREB)</h4>
+        <div class="pbar"><span class="pl">Detached</span><span class="pt"><span class="pf det" style="width:100%"></span></span><span class="pv">$705,333</span><span class="pc">108건</span></div>
+      <div class="pbar"><span class="pl">Townhouse (Freehold)</span><span class="pt"><span class="pf" style="width:85%"></span></span><span class="pv">$596,227</span><span class="pc">11건</span></div>
+      <div class="pbar"><span class="pl">Condo Townhouse</span><span class="pt"><span class="pf" style="width:64%"></span></span><span class="pv">$450,108</span><span class="pc">13건</span></div>
+      <div class="pbar"><span class="pl">Condo Apartment</span><span class="pt"><span class="pf" style="width:59%"></span></span><span class="pv">$413,500</span><span class="pc">6건</span></div>
+        <div class="stat-tiles">
+        <div class="stat-tile"><b>175,383명</b><span>인구 (2021)</span></div>
+        <div class="stat-tile"><b>$76,000</b><span>중위 세후 가구소득 (참고) (2020)</span></div>
+        </div>
+      </div>
+      <div>
+        <h4>대표 학교 — 공립</h4>
+        <ul class="info-list">
+        <li>O'Neill CVI</li>
+        <li>Maxwell Heights Secondary School</li>
+        <li>R. S. McLaughlin CVI</li>
+        <li>Eastdale CVI</li>
+        </ul>
+        <h4>대표 학교 — Catholic</h4>
+        <ul class="info-list">
+        <li>Monsignor Paul Dwyer CHS</li>
+        <li>Monsignor John Pereyma CSS</li>
+        </ul>
+        <h4>교통</h4>
+        <div class="chip-row"><span class="chip">Oshawa GO</span></div>
+        <div class="chip-row"><span class="chip">Hwy 401</span><span class="chip">Hwy 407</span><span class="chip">Hwy 412</span></div>
+        <h4>쇼핑 · 랜드마크</h4>
+        <ul class="info-list">
+        <li>Oshawa Centre</li>
+        <li>SmartCentres Oshawa North</li>
+        <li>Ontario Tech University</li>
+        <li>Durham College</li>
+        <li>Parkwood Estate</li>
+        <li>Canadian Automotive Museum</li>
+        </ul>
+        <div class="school-btns">
+          <a href="https://www.ddsb.ca/schools/" target="_blank" rel="noopener">DDSB 공립 학교 목록</a>
+          <a href="https://www.dcdsb.ca/our-schools/school-listing/" target="_blank" rel="noopener">DCDSB Catholic 학교 목록</a>
+          <a class="alt" href="https://www.compareschoolrankings.org/" target="_blank" rel="noopener">학교 랭킹 (Fraser Institute)</a>
+        </div>
+      </div>
+    </div>
+  </article>
+    <p class="src-note">자료 출처 — 매매가격: <a href="https://trreb.ca/hlfiles/pdf/mw_october_2026_232367481319383.pdf" target="_blank" rel="noopener">TRREB Market Watch October 2026</a> (평균 매매가격, 거래 건수 병기. Downtown·North York은 TRREB 구역 가중평균, Etobicoke·Scarborough는 Toronto West/East 합계 기준). 인구통계: Statistics Canada 2021 Census (소득은 2020년 기준). Downtown·North York·Etobicoke·Scarborough의 인구통계는 City of Toronto 전체 값입니다. 확인되지 않은 통계는 표기하지 않았습니다. 학교 랭킹은 Fraser Institute Compare School Rankings 기준입니다.</p>
   </div>
 </section>
 </main>
