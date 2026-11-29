@@ -413,8 +413,8 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
   header.site .wrap{padding-top:8px;padding-bottom:8px;gap:8px 14px}
   .brand{font-size:17px}
   .brand small{font-size:11px}
-  nav.main{order:3;flex-basis:100%;flex-wrap:nowrap;overflow-x:auto;gap:16px;margin-left:0;padding-bottom:2px;scrollbar-width:none}
-  nav.main::-webkit-scrollbar{display:none}
-  nav.main a{font-size:14px;white-space:nowrap}
+  nav.main{order:3;flex-basis:100%;flex-wrap:wrap;gap:5px 15px;margin-left:0;padding-bottom:2px}
+  nav.main a{font-size:13.5px;white-space:nowrap}
+  .hero{padding:34px 0 44px}
   header.site .btn{width:auto;min-width:0;min-height:40px;padding:8px 16px;font-size:14px;margin-left:auto}
 }
