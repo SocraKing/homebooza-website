@@ -434,3 +434,51 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
   .flow-wrap{padding:16px 10px 18px}
   .flow-caption{font-size:14.5px;margin-bottom:12px}
 }
+
+/* ===== 동네 가이드 개편 (2026-11-29) ===== */
+.area-index{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 8px}
+.area-index a{background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;color:var(--forest)}
+.area-index a:hover{border-color:var(--honey);text-decoration:none}
+.cmp-chart{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;margin-top:18px}
+.cmp-chart h3{color:var(--forest);font-size:18px;margin-bottom:14px}
+.pbar{display:flex;align-items:center;gap:10px;margin-bottom:7px;font-size:13.5px}
+.pbar .pl{flex:0 0 118px;font-weight:700;color:var(--ink)}
+.pbar .pt{flex:1;background:var(--mist);border-radius:6px;height:16px;overflow:hidden}
+.pbar .pf{height:100%;background:var(--honey);border-radius:6px}
+.pbar .pf.det{background:var(--forest)}
+.pbar .pv{flex:0 0 auto;font-weight:800;color:var(--forest)}
+.pbar .pc{flex:0 0 52px;color:var(--muted);font-size:12px;text-align:right}
+.area-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px;margin-top:22px}
+.area-card>header{margin-bottom:16px}
+.area-card h3{font-family:"Noto Serif KR",serif;font-size:24px;color:var(--forest)}
+.area-card h3 .kr{color:var(--honey);font-size:19px;margin-left:6px}
+.area-card .tagline{color:var(--muted);margin-top:4px}
+.area-cols{display:grid;grid-template-columns:1.25fr 1fr;gap:26px}
+.area-cols h4{font-size:15px;color:var(--forest);margin:14px 0 8px}
+.area-cols h4:first-child{margin-top:0}
+.pnote{color:var(--muted);font-size:12.5px;margin-top:6px}
+.stat-tiles{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.stat-tile{flex:1;min-width:100px;background:var(--sand);border-radius:12px;padding:12px 14px}
+.stat-tile b{display:block;font-size:17px;color:var(--forest)}
+.stat-tile span{font-size:12px;color:var(--muted)}
+.lang-row{display:flex;align-items:center;gap:8px;font-size:12.5px;margin-bottom:5px}
+.lang-row .ll{flex:0 0 74px;font-weight:700}
+.lang-row .lt{flex:1;background:var(--mist);border-radius:5px;height:11px;overflow:hidden}
+.lang-row .lf{height:100%;background:#7FA08C}
+.lang-row .lv{flex:0 0 44px;text-align:right;color:var(--muted)}
+.info-list{list-style:none;margin:0 0 6px;padding:0}
+.info-list li{padding:3px 0;font-size:14px}
+.chip-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.chip{background:var(--mist);color:var(--forest);border-radius:999px;padding:4px 11px;font-size:12.5px;font-weight:700}
+.school-btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.school-btns a{flex:1;min-width:130px;text-align:center;background:var(--forest);color:#fff;border-radius:9px;padding:10px 8px;font-size:13.5px;font-weight:800}
+.school-btns a.alt{background:#fff;color:var(--forest);border:1.5px solid var(--forest)}
+.school-btns a:hover{text-decoration:none;opacity:.92}
+.src-note{color:var(--muted);font-size:13px;margin-top:26px;line-height:1.7}
+@media (max-width:860px){
+  .area-cols{grid-template-columns:1fr}
+  .area-card{padding:20px 16px}
+  .pbar .pl{flex-basis:92px;font-size:12.5px}
+  .pbar .pc{display:none}
+  .cmp-chart{padding:18px 14px}
+}
