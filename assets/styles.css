@@ -418,3 +418,19 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
   .hero{padding:34px 0 44px}
   header.site .btn{width:auto;min-width:0;min-height:40px;padding:8px 16px;font-size:14px;margin-left:auto}
 }
+
+/* ===== 모바일 실적 박스 2x2 + 플로우 한 줄 (2026-11-29) ===== */
+@media (max-width:860px){
+  .stats .grid{grid-template-columns:repeat(2,1fr);gap:10px;margin-top:-26px}
+  .stat{padding:14px 12px}
+  .stat strong{font-size:20px}
+  .stat span{font-size:12.5px}
+  .flow{flex-wrap:nowrap;gap:4px}
+  .flow-step{flex:1 1 0;min-width:0;padding:10px 2px 9px;border-radius:12px}
+  .flow-step svg{width:34px;height:34px;padding:7px;margin-bottom:5px}
+  .flow-step b{font-size:12.5px}
+  .flow-step span{font-size:10px}
+  .flow-arrow{display:block;font-size:12px}
+  .flow-wrap{padding:16px 10px 18px}
+  .flow-caption{font-size:14.5px;margin-bottom:12px}
+}
