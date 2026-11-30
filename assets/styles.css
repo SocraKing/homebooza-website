@@ -113,7 +113,7 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .pkg-fine{margin-top:22px;font-size:12.5px;color:var(--muted);line-height:1.75;text-align:center}
 .pkg-note-line{display:inline-block;background:#F1EBE0;color:#8C6D2F;font-size:14.5px;font-weight:700;padding:9px 18px;border-radius:999px;margin:-6px 0 26px}
 .pkg-grid3 .pkg{background:#fff;border-color:var(--line)}
-.pkg-grid3 .pkg:nth-child(1){background:#F5D67B;border-color:#C99A4B}
+.pkg-grid3 .pkg:nth-child(1){background:#F8DE94;border-color:#C99A4B}
 .pkg-grid3 .pkg:nth-child(2){background:#F5D67B;border:3.5px solid var(--forest)}
 .pkg-grid3 .pkg:nth-child(3){background:var(--forest);border-color:var(--forest);color:#E9EFEA}
 .pkg-grid3 .pkg:nth-child(3) h3{color:#fff}
@@ -396,6 +396,7 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
 .pkg-teasers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 18px}
 .pkg-teaser{display:block;background:#F5D67B;border:1.5px solid #C99A4B;border-radius:14px;padding:20px 16px;text-align:center}
 .pkg-teaser.prem{border:3.5px solid var(--forest)}
+.pkg-teasers .pkg-teaser:nth-child(1){background:#F8DE94}
 .pkg-teaser.buy{background:#E6EDE7;border:2px solid var(--forest)}
 .pkg-teaser:hover{text-decoration:none;border-color:var(--honey)}
 .pkg-teaser strong{display:block;font-size:19px;font-weight:900;color:var(--forest);letter-spacing:.04em}
