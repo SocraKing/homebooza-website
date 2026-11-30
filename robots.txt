@@ -1,0 +1,44 @@
+# homebooza.com — robots.txt
+# 모든 검색·AI 크롤러 허용 (Google SEO + GEO/AEO)
+
+User-agent: *
+Allow: /
+
+# AI 검색·답변 엔진 크롤러 명시 허용
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+Sitemap: https://homebooza.com/sitemap.xml
