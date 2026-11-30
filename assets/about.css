@@ -12,6 +12,8 @@
 .hb-hero-title{font-size:40px;line-height:1.24;font-weight:900;color:#153A59;letter-spacing:-.02em;margin:0}
 .hb-hero-title em{font-style:normal;color:#2E6DA4}
 .hb-hero-lead{margin:22px 0 0;font-size:17.5px;line-height:1.6;font-weight:800;color:#153A59}
+.hb-hero-name{margin:22px 0 0;font-size:21px;font-weight:900;color:#153A59}
+.hb-hero-name span{display:block;margin-top:4px;font-size:12px;font-weight:800;letter-spacing:.14em;color:#2E6DA4}
 .hb-hero-sub{margin:14px 0 0;font-size:15.5px;line-height:1.65;color:#33506B}
 .hb-panel{margin-left:auto;width:296px;flex:none;background:linear-gradient(165deg,#6E9BC4 0%,#4E7CA8 90%);clip-path:polygon(8% 0,100% 0,100% 100%,0 100%);padding:30px 24px 26px 40px;display:flex;flex-direction:column}
 .hb-photo{background:#fff;border-radius:12px;padding:8px}
