@@ -3,14 +3,16 @@
 .hb-about .inner{max-width:1200px;margin:0 auto;padding:0 20px}
 .hb-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* 히어로 — HTML 재구성 (제목·패널 크기, 슬롯 색상 조정 가능) */
-.hb-hero2{background:url('img/hero-skyline.jpg') center 58%/cover no-repeat}
-.hb-hero-in{max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:stretch;gap:30px}
+.hb-hero2{position:relative;background:url('img/hero-skyline.jpg') center 58%/cover no-repeat}
+.hb-hero2::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(238,246,252,.93) 0%,rgba(238,246,252,.78) 42%,rgba(238,246,252,.28) 68%,rgba(238,246,252,0) 84%)}
+.hb-hero-in{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:0 20px;display:flex;align-items:stretch;gap:30px}
 .hb-hero-text{padding:52px 0 64px 26px;max-width:600px}
 .hb-hero-label{display:flex;align-items:center;gap:14px;font-size:12.5px;font-weight:800;letter-spacing:.3em;color:#2E6DA4;margin:0 0 20px}
 .hb-hero-label i{display:block;width:46px;height:2px;background:#2E6DA4}
 .hb-hero-title{font-size:40px;line-height:1.24;font-weight:900;color:#153A59;letter-spacing:-.02em;margin:0}
 .hb-hero-title em{font-style:normal;color:#2E6DA4}
-.hb-hero-sub{margin:20px 0 0;font-size:15.5px;line-height:1.65;color:#33506B}
+.hb-hero-lead{margin:22px 0 0;font-size:17.5px;line-height:1.6;font-weight:800;color:#153A59}
+.hb-hero-sub{margin:14px 0 0;font-size:15.5px;line-height:1.65;color:#33506B}
 .hb-panel{margin-left:auto;width:296px;flex:none;background:linear-gradient(165deg,#6E9BC4 0%,#4E7CA8 90%);clip-path:polygon(8% 0,100% 0,100% 100%,0 100%);padding:30px 24px 26px 40px;display:flex;flex-direction:column}
 .hb-photo{background:#fff;border-radius:12px;padding:8px}
 .hb-photo img{display:block;width:100%;height:198px;object-fit:contain;background:#fff;border-radius:6px}
