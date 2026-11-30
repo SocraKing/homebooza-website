@@ -10,3 +10,4 @@
 .hb-about .photo{overflow:hidden;padding:0}
 .hb-about .photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%;display:block}
 .hb-about .stat small{font-size:11.5px;color:#5E6A63}
+.hb-about .profile{display:block}
