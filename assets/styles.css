@@ -80,7 +80,7 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .stats{padding:0}
 .stats .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:-38px;position:relative;z-index:2}
 .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 20px;box-shadow:0 8px 24px rgba(16,20,40,.08)}
-.stat strong{display:block;font-size:27px;color:var(--blue);margin-bottom:4px}
+.stat strong{display:block;font-size:24px;color:var(--blue);margin-bottom:4px;letter-spacing:.2px}
 .stat span{color:var(--muted);font-size:14.5px}
 
 /* 카드 그리드 공통 */
@@ -134,7 +134,7 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
   background:#fff;border-radius:50%;box-shadow:0 3px 10px rgba(90,70,40,.10);
 }
 .flow-step b{display:block;font-size:17.5px;color:var(--ink)}
-.flow-arrow{align-self:center;font-size:24px;color:#C99A4B;font-weight:400}
+.flow-arrow{align-self:center;font-size:38px;color:#2F4A3F;font-weight:900;line-height:1}
 
 /* 전문분야 카드 — 큰 번호 + 상단 컬러 바 */
 .spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
@@ -430,7 +430,7 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
   .flow-step svg{width:34px;height:34px;padding:7px;margin-bottom:5px}
   .flow-step b{font-size:12.5px}
   .flow-step span{font-size:10px}
-  .flow-arrow{display:block;font-size:12px}
+  .flow-arrow{display:block;font-size:22px;color:#2F4A3F;font-weight:900}
   .flow-wrap{padding:16px 10px 18px}
   .flow-caption{font-size:14.5px;margin-bottom:12px}
 }
