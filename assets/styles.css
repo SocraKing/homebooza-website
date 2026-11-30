@@ -482,3 +482,9 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
   .pbar .pc{display:none}
   .cmp-chart{padding:18px 14px}
 }
+
+/* ===== 모바일 메뉴 pill + 가운데 정렬 (2026-11-29) ===== */
+@media (max-width:860px){
+  nav.main{justify-content:center;gap:7px}
+  nav.main a{border:1.5px solid #DCCFAF;border-radius:999px;padding:6px 13px;background:#fff}
+}
