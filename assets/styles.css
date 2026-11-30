@@ -391,6 +391,8 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
 .spec-item b{font-size:20px;line-height:1.25}
 .more-row{display:flex;justify-content:center;margin-top:30px}
 .more-row .btn{min-width:min(340px,100%);text-align:center;justify-content:center}
+.pkg-intro{font-size:19px;font-weight:800;color:var(--forest);line-height:1.5;margin-bottom:14px}
+.pkg-txt{color:var(--muted);max-width:840px;line-height:1.7;margin-bottom:14px}
 .pkg-teasers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 18px}
 .pkg-teaser{display:block;background:#F5D67B;border:1.5px solid #C99A4B;border-radius:14px;padding:20px 16px;text-align:center}
 .pkg-teaser.prem{border:3.5px solid var(--forest)}
