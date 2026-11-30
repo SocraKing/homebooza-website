@@ -32,6 +32,7 @@ section{padding:72px 0}
 section.soft{background:var(--bg-soft)}
 h2{font-family:"Noto Serif KR",serif;font-size:32px;line-height:1.3;margin-bottom:10px;color:var(--forest)}
 h2 + .lead{color:var(--muted);max-width:760px;margin-bottom:36px}
+#listings h2{margin-bottom:30px}
 h3{font-size:19px}
 
 /* 상단바 */
@@ -130,9 +131,9 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 }
 .flow-step:nth-child(1){background:#F1EBE0;color:#C99A4B}
 .flow-step:nth-child(3){background:#E6EDE7;color:#5E6A63}
-.flow-step:nth-child(5){background:#E9EFEA;color:#5E6A63}
-.flow-step:nth-child(7){background:#F1EBE0;color:#C99A4B}
-.flow-step:nth-child(9){background:#E6EDE7;color:#5E6A63}
+.flow-step:nth-child(5){background:#FAECD9;color:#5E6A63}
+.flow-step:nth-child(7){background:#F7E6E1;color:#C99A4B}
+.flow-step:nth-child(9){background:#E8E4F2;color:#5E6A63}
 .flow-step svg{
   width:58px;height:58px;padding:14px;box-sizing:border-box;display:block;margin:0 auto 10px;
   background:#fff;border-radius:50%;box-shadow:0 3px 10px rgba(90,70,40,.10);
@@ -385,7 +386,7 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
 .spec-item .lb{font-size:12px;color:var(--muted);font-weight:700;letter-spacing:.02em}
 .spec-item b{font-size:20px;line-height:1.25}
 .more-row{display:flex;justify-content:center;margin-top:30px}
-.more-row .btn{min-width:min(340px,100%)}
+.more-row .btn{min-width:min(340px,100%);text-align:center;justify-content:center}
 .points{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;margin-bottom:30px}
 .points h2{font-size:23px;margin-bottom:16px}
 .num-list{list-style:none;counter-reset:pt}
