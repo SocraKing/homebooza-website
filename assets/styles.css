@@ -391,6 +391,22 @@ footer.site .legal{border-top:1px solid #1F2A25;padding-top:18px;color:#8A988F;f
 .spec-item b{font-size:20px;line-height:1.25}
 .more-row{display:flex;justify-content:center;margin-top:30px}
 .more-row .btn{min-width:min(340px,100%);text-align:center;justify-content:center}
+.h2-en{font-size:19px;color:var(--honey);font-weight:800}
+.lead + .lead{margin-top:-22px}
+/* ===== 긴급 뉴스 배너 (홈 분양소식 섹션) — 문구 교체 시 HTML의 .urgent-banner 블록만 수정 ===== */
+.urgent-banner{margin-top:34px;background:#FDEEEC;border:2px solid #C0392B;border-radius:16px;padding:22px 26px;display:flex;align-items:center;gap:22px;text-align:left}
+.ub-body{flex:1}
+.ub-badge{display:inline-flex;align-items:center;gap:8px;background:#C0392B;color:#fff;font-weight:900;font-size:13px;letter-spacing:.12em;padding:6px 14px;border-radius:999px;animation:ubPulse 2s ease-in-out infinite}
+.ub-dot{width:8px;height:8px;border-radius:50%;background:#fff;flex:none}
+@keyframes ubPulse{0%,100%{opacity:1}50%{opacity:.45}}
+.ub-main{font-size:20px;font-weight:700;color:var(--ink);margin:12px 0 6px;line-height:1.45}
+.ub-main strong{font-size:27px;color:#B03A2E;font-weight:900}
+.ub-sub{font-size:16px;color:#5E4A47;line-height:1.55}
+.ub-sub strong{font-size:21px;color:#B03A2E;font-weight:900}
+.ub-btn{background:#C0392B;color:#fff;white-space:nowrap;flex:none}
+.ub-btn:hover{background:#A93226;color:#fff;text-decoration:none}
+@media (prefers-reduced-motion:reduce){.ub-badge{animation:none}}
+@media (max-width:640px){.urgent-banner{flex-direction:column;align-items:flex-start;padding:20px}.ub-btn{width:100%;text-align:center}}
 .pkg-intro{font-size:19px;font-weight:800;color:var(--forest);line-height:1.5;margin-bottom:14px}
 .pkg-txt{color:var(--muted);max-width:840px;line-height:1.7;margin-bottom:14px}
 .pkg-teasers{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:8px 0 18px}
