@@ -65,17 +65,17 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 
 /* 히어로 — 딥블루 배경, 단일 컬럼 (사진은 추후 교체 예정) */
 .hero{
-  padding:84px 0 72px;color:#fff;
-  background:
-    linear-gradient(100deg,rgba(22,32,27,.84) 0%,rgba(22,32,27,.48) 44%,rgba(22,32,27,.06) 72%),
-    #1F2A25 url("img/hero-home.jpg") center/cover no-repeat;
+  padding:84px 0 72px;color:#fff;position:relative;overflow:hidden;background:#1F2A25;
 }
+/* 히어로 슬라이드 (2026-12-01, 3장 5초 간격 자동 전환) */
+.hero-slides{position:absolute;inset:0;z-index:0}
+.hslide{position:absolute;inset:0;background-position:center;background-size:cover;background-repeat:no-repeat;opacity:0;transition:opacity 1.2s ease}
+.hslide.active{opacity:1}
+.hero-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(100deg,rgba(22,32,27,.84) 0%,rgba(22,32,27,.48) 44%,rgba(22,32,27,.06) 72%)}
+.hero .wrap{position:relative;z-index:2}
 @media (max-width:860px){
-  .hero{
-    background:
-      linear-gradient(100deg,rgba(22,32,27,.9) 0%,rgba(22,32,27,.62) 55%,rgba(22,32,27,.25) 100%),
-      #1F2A25 url("img/hero-home.jpg") 68% center/cover no-repeat;
-  }
+  .hero-shade{background:linear-gradient(100deg,rgba(22,32,27,.9) 0%,rgba(22,32,27,.62) 55%,rgba(22,32,27,.25) 100%)}
+  .hslide{background-position:68% center}
 }
 .hero .badge{
   display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);
