@@ -66,7 +66,16 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 /* 히어로 — 딥블루 배경, 단일 컬럼 (사진은 추후 교체 예정) */
 .hero{
   padding:84px 0 72px;color:#fff;
-  background:linear-gradient(120deg,#1F2A25 0%,#2F4A3F 130%);
+  background:
+    linear-gradient(100deg,rgba(22,32,27,.84) 0%,rgba(22,32,27,.48) 44%,rgba(22,32,27,.06) 72%),
+    #1F2A25 url("img/hero-home.jpg") center/cover no-repeat;
+}
+@media (max-width:860px){
+  .hero{
+    background:
+      linear-gradient(100deg,rgba(22,32,27,.9) 0%,rgba(22,32,27,.62) 55%,rgba(22,32,27,.25) 100%),
+      #1F2A25 url("img/hero-home.jpg") 68% center/cover no-repeat;
+  }
 }
 .hero .badge{
   display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);
