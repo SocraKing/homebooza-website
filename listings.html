@@ -113,7 +113,7 @@
         <button type="button" data-cls="commercial">Commercial</button>
       </div>
       <select id="sortSel" aria-label="정렬">
-        <option value="new">최신순</option>
+        <option value="new">추천순</option>
         <option value="low">가격 낮은순</option>
         <option value="high">가격 높은순</option>
       </select>
@@ -427,7 +427,7 @@ const LISTINGS = [
   "city": "Toronto",
   "type": "assignment",
   "cls": "residential",
-  "status": "Assignment",
+  "status": "SOLD",
   "price": 800000,
   "ptype": "Condo",
   "beds": "2",
@@ -500,7 +500,18 @@ function render(){
   let items = LISTINGS.filter(l =>
     (curType === "all" || l.type === curType) &&
     (curCls === "all" || l.cls === curCls));
-  if (curSort === "new") items = items.slice();
+  if (curSort === "new") items.sort((a,b) => {
+    const doneA = (a.status === "SOLD" || a.status === "Leased") ? 1 : 0;
+    const doneB = (b.status === "SOLD" || b.status === "Leased") ? 1 : 0;
+    if (doneA !== doneB) return doneA - doneB;
+    const saleA = (a.type === "sale" || a.type === "assignment") ? 0 : 1;
+    const saleB = (b.type === "sale" || b.type === "assignment") ? 0 : 1;
+    if (saleA !== saleB) return saleA - saleB;
+    const resA = a.cls === "residential" ? 0 : 1;
+    const resB = b.cls === "residential" ? 0 : 1;
+    if (resA !== resB) return resA - resB;
+    return (b.price || 0) - (a.price || 0);
+  });
   if (curSort === "low") items.sort((a,b) => (a.price || Infinity) - (b.price || Infinity));
   if (curSort === "high") items.sort((a,b) => (b.price || 0) - (a.price || 0));
   grid.innerHTML = items.map(l => `
