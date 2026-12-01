@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261201-3">
+<link rel="stylesheet" href="assets/styles.css?v=20261201-4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,6 +106,12 @@
 
 <!-- 히어로 -->
 <div class="hero">
+  <div class="hero-slides" aria-hidden="true">
+    <div class="hslide active" style="background-image:url('assets/img/hero-home.jpg')"></div>
+    <div class="hslide" style="background-image:url('assets/img/hero-interior.jpg')"></div>
+    <div class="hslide" style="background-image:url('assets/img/hero-toronto.jpg')"></div>
+  </div>
+  <div class="hero-shade"></div>
   <div class="wrap">
     <div class="hero-text">
       <div class="award-banner">
@@ -484,6 +490,9 @@ document.getElementById("valuationForm").addEventListener("submit", e => {
 </div>
 <script>
 (function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
+</script>
+<script>
+(function(){var s=document.querySelectorAll('.hslide');if(s.length<2)return;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;var i=0;setInterval(function(){s[i].classList.remove('active');i=(i+1)%s.length;s[i].classList.add('active');},5000);})();
 </script>
 </body>
 </html>
