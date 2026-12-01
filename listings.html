@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/styles.css?v=20261130-14">
+<link rel="stylesheet" href="assets/styles.css?v=20261201-1">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -197,7 +197,7 @@ const LISTINGS = [
   "parking": "",
   "locker": "",
   "size": "518",
-  "floor": "1",
+  "floor": "31",
   "avail": ""
  },
  {
@@ -206,8 +206,8 @@ const LISTINGS = [
   "city": "Toronto",
   "type": "lease",
   "cls": "residential",
-  "status": "Available",
-  "price": 0,
+  "status": "Leased",
+  "price": 2750,
   "ptype": "Condo",
   "beds": "",
   "baths": "",
@@ -303,30 +303,13 @@ const LISTINGS = [
   "avail": ""
  },
  {
-  "slug": "1195-the-queensway-411",
-  "addr": "1195 The Queensway #411",
-  "city": "Toronto",
-  "type": "sale",
-  "cls": "residential",
-  "status": "For Sale",
-  "price": 468800,
-  "ptype": "Condo",
-  "beds": "1",
-  "baths": "1",
-  "parking": "",
-  "locker": "",
-  "size": "504",
-  "floor": "4",
-  "avail": ""
- },
- {
   "slug": "91-townsgate-dr-805",
   "addr": "91 Townsgate Drive #805",
   "city": "Vaughan",
   "type": "sale",
   "cls": "residential",
-  "status": "For Sale",
-  "price": 618800,
+  "status": "SOLD",
+  "price": 550000,
   "ptype": "Condo",
   "beds": "2",
   "baths": "2",
@@ -490,7 +473,7 @@ const LISTINGS = [
   "avail": ""
  }
 ];
-const PHOTOS = {"103-broomlands-dr": 12, "115-blue-jays-way-3611": 11, "1195-the-queensway-411": 16, "20-greenfield-ave-202": 9, "30-baseball-pl-1103": 5, "633-bay-st-2421": 9, "80-ellesmere-rd-1": 11, "91-townsgate-dr-805": 12, "98-main-st-kearney": 13, "107-connell-dr": 13, "138-downes-st-1211": 14, "2221-yonge-st-3106": 19, "225-commerce-st-2905": 15, "225-commerce-st-3608": 20, "251-jarvis-st-2102": 15, "55-browning-ave": 20, "71-puccini-dr-24": 13, "7950-bathurst-st-a716": 16, "8-wellesley-st-w": 8};
+const PHOTOS = {"103-broomlands-dr": 12, "115-blue-jays-way-3611": 11, "20-greenfield-ave-202": 9, "30-baseball-pl-1103": 5, "633-bay-st-2421": 9, "80-ellesmere-rd-1": 11, "91-townsgate-dr-805": 12, "98-main-st-kearney": 13, "107-connell-dr": 13, "138-downes-st-1211": 14, "2221-yonge-st-3106": 19, "225-commerce-st-2905": 15, "225-commerce-st-3608": 20, "251-jarvis-st-2102": 15, "55-browning-ave": 20, "71-puccini-dr-24": 13, "7950-bathurst-st-a716": 16, "8-wellesley-st-w": 8};
 const ICONS = {"bed": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6\"/><path d=\"M3 18h18\"/><path d=\"M3 21v-3M21 21v-3\"/><path d=\"M6 10V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2\"/></svg>", "bath": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16a1 1 0 0 1 1 1 6 6 0 0 1-6 6H9a6 6 0 0 1-6-6 1 1 0 0 1 1-1z\"/><path d=\"M6 12V6a2 2 0 0 1 4 0\"/><path d=\"M7 21l-1 1M17 21l1 1\"/></svg>", "car": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 16l1.5-6A2 2 0 0 1 8.5 8.5h7a2 2 0 0 1 2 1.5L19 16\"/><path d=\"M4 16h16a1 1 0 0 1 1 1v3h-2.5\"/><path d=\"M3 20v-3a1 1 0 0 1 1-1\"/><circle cx=\"7.5\" cy=\"20\" r=\"1.6\"/><circle cx=\"16.5\" cy=\"20\" r=\"1.6\"/><path d=\"M9.1 20h5.8\"/></svg>", "locker": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"1.5\"/><path d=\"M4 12h16\"/><path d=\"M12 7.5h.01M12 16h.01\"/></svg>", "size": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4H4v5\"/><path d=\"M15 4h5v5\"/><path d=\"M9 20H4v-5\"/><path d=\"M15 20h5v-5\"/><path d=\"M4 4l6 6M20 4l-6 6M4 20l6-6M20 20l-6-6\"/></svg>", "floor": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/></svg>", "cal": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"2\"/><path d=\"M3.5 10h17\"/><path d=\"M8 3v4M16 3v4\"/></svg>"};
 const grid = document.getElementById("listingGrid");
 const emptyMsg = document.getElementById("emptyMsg");
@@ -552,6 +535,14 @@ document.getElementById("clsFilter").addEventListener("click", e => {
 });
 document.getElementById("sortSel").addEventListener("change", e => { curSort = e.target.value; render(); });
 render();
+</script>
+
+<div class="float-nav">
+  <button type="button" class="fn-back" aria-label="뒤로 가기" title="뒤로 가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="fn-top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
+</div>
+<script>
+(function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
 </script>
 </body>
 </html>
