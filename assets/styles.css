@@ -537,3 +537,10 @@ section .lead + .lead{margin-top:-22px;margin-bottom:36px}
   nav.main{justify-content:center;gap:7px}
   nav.main a{border:1.5px solid #DCCFAF;border-radius:999px;padding:6px 13px;background:#fff}
 }
+
+/* ===== 매물 사진 갤러리 (2026-11-30) ===== */
+.gallery .g-main,.gallery .g-sub{padding:0;overflow:hidden;background:#E6EDE7}
+.gallery .g-main img,.gallery .g-sub img{width:100%;height:100%;object-fit:cover;display:block}
+.g-strip{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 10px;margin:-16px 0 26px;scrollbar-width:thin}
+.g-strip img{width:148px;height:104px;object-fit:cover;border-radius:12px;flex:none}
+.listing .media.has-photo{background-size:cover;background-position:center;box-shadow:inset 0 -64px 56px -28px rgba(20,26,23,.55);text-shadow:0 1px 8px rgba(0,0,0,.5)}
