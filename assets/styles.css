@@ -588,3 +588,13 @@ section .lead + .lead{margin-top:-22px;margin-bottom:36px}
 .back-fixed:hover{background:#F1EBE0}
 @media (max-width:860px){.back-fixed{top:172px;left:12px;padding:7px 13px 7px 10px;font-size:13px}}
 @media (max-width:640px){.float-nav{right:12px;bottom:12px}.float-nav button{width:46px;height:46px}}
+
+/* ===== 모바일 한 줄 맞춤 (2026-12-01, 끝 글자만 넘어가는 줄 조정) ===== */
+@media (max-width:640px){
+  .hero .hero-tag{font-size:12px;letter-spacing:.18em}
+  .stat strong{font-size:17px;letter-spacing:-.03em}
+  .spec li{font-size:13px;letter-spacing:-.02em}
+  h2{font-size:23px}
+  .h2-en{font-size:15px;letter-spacing:.02em}
+  .pkg-intro{font-size:17px}
+}
