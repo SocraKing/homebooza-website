@@ -57,9 +57,11 @@ table.calc td{padding:11px 14px;border-bottom:1px dashed #DDD6C8;font-size:15px;
 table.calc td.amt{text-align:right;font-weight:800;white-space:nowrap;color:#26302B}
 table.calc td .why{display:block;font-size:12.5px;color:#5E6A63;font-weight:400;margin-top:2px;line-height:1.45}
 table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid #DDD6C8;background:#FBFAF7}
-.calc-total{background:#2F4A3F;color:#fff;border-radius:14px;padding:18px 22px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.calc-total .t-label{font-size:15px;font-weight:700}
-.calc-total .t-amt{font-family:"Noto Serif KR",serif;font-size:30px;font-weight:900;color:#E9CE8C;white-space:nowrap}
+.calc-total{background:#F1EBE0;color:#26302B;border:1px solid #DDD6C8;border-radius:14px;padding:16px 22px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.calc-total .t-label{font-size:14.5px;font-weight:700;color:#5E6A63}
+.calc-total .t-amt{font-family:"Noto Serif KR",serif;font-size:24px;font-weight:900;color:#2F4A3F;white-space:nowrap}
+table.calc tr.keytotal td{background:#2F4A3F;color:#fff;font-weight:900;font-size:16.5px;padding:14px;border-bottom:none}
+table.calc tr.keytotal td.amt{color:#E9CE8C;font-size:19px}
 .calc-cash{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
 .calc-cash .chip{background:#FBF6EA;border:1px solid #E4D5AE;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;color:#2F4A3F}
 .calc-note{font-size:13px;color:#5E6A63;line-height:1.65}
@@ -68,7 +70,7 @@ table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid 
 .cost-points li:first-child{border-top:0}
 .cost-points li::before{content:"\2713";position:absolute;left:2px;color:#C99A4B;font-weight:900}
 .cost-points li strong{color:#2F4A3F}
-@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-total .t-amt{font-size:23px}table.calc td{padding:10px 8px}.calc-card{padding:18px}}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-total{padding:14px 16px}.calc-total .t-amt{font-size:21px}table.calc td{padding:10px 8px;font-size:14px}table.calc td.amt{font-size:14.5px}table.calc th.step{padding:9px 10px;font-size:13.5px}.calc-card{padding:18px 14px}.calc-check{font-size:14px;padding:11px 12px}.cost-points li{font-size:14.5px}.calc-cash .chip{font-size:12.5px;padding:7px 13px}}
 </style>
 </head>
 <body>
@@ -113,6 +115,7 @@ table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid 
         <div class="calc-field"><label for="s-comm">중개수수료율 (%)</label><input id="s-comm" type="number" value="5" step="0.1" min="0" max="10"></div>
         <div class="calc-field"><label for="s-type">주택 유형</label><select id="s-type"><option value="condo" selected>콘도</option><option value="freehold">프리홀드 (하우스·타운하우스)</option></select></div>
         <div class="calc-field"><label for="s-legal">변호사 비용 ($, 직접 조정 가능)</label><input id="s-legal" type="text" inputmode="numeric" value="1,800"></div>
+        <div class="calc-field"><label for="s-moving">이사 비용 ($, 직접 조정 가능)</label><input id="s-moving" type="text" inputmode="numeric" value="1,500"></div>
         <div class="calc-field"><label for="s-bal">남은 모기지 잔액 ($)</label><input id="s-bal" type="text" inputmode="numeric" value="500,000"></div>
         <div class="calc-field"><label for="s-mtype">대출 종류</label><select id="s-mtype"><option value="variable" selected>변동금리</option><option value="fixed">고정금리</option><option value="none">없음 · 만기 · 오픈형</option></select></div>
         <div class="calc-field"><label for="s-rate">현재 대출 금리 (%)</label><input id="s-rate" type="number" value="4.5" step="0.05" min="0" max="15"></div>
@@ -120,14 +123,15 @@ table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid 
       </div>
       <table class="calc" aria-label="매도 비용 항목별 계산">
         <tr><th class="step" colspan="2">1단계 · 매도 준비 비용</th></tr>
-        <tr><td>스테이터스 서티피킷<span class="why">콘도 매도 시 매도자가 주문하는 관리 상태 확인 서류 — $100 + HST</span></td><td class="amt" id="s-r-status"></td></tr>
+        <tr><td>Status Certificate<span class="why">콘도 매도 시 매도자가 주문하는 관리 상태 확인 서류 — $100 + HST</span></td><td class="amt" id="s-r-status"></td></tr>
         <tr><th class="step" colspan="2">2단계 · 클로징 정산 비용</th></tr>
         <tr><td>중개수수료<span class="why">매도자 측 + 매수자 측 에이전트 수수료 합산 — 비율은 협의 가능합니다</span></td><td class="amt" id="s-r-comm"></td></tr>
         <tr><td>중개수수료에 대한 HST<span class="why">수수료의 13%</span></td><td class="amt" id="s-r-hst"></td></tr>
         <tr><td>변호사 비용<span class="why">법무 수수료 + 실비 포함 통상 $1,500~$2,500</span></td><td class="amt" id="s-r-legal"></td></tr>
         <tr><td>모기지 말소(해지) 수수료<span class="why">등기 말소 행정 수수료 — 금융기관마다 $0~$400 수준</span></td><td class="amt" id="s-r-disch"></td></tr>
-        <tr><td>모기지 중도상환 위약금<span class="why">변동금리 = 3개월분 이자 / 고정금리 = 3개월분 이자와 IRD(금리차 손실) 중 큰 금액</span></td><td class="amt" id="s-r-pen"></td></tr>
-        <tr class="subtotal"><td>총 매도 비용</td><td class="amt" id="s-r-subtotal"></td></tr>
+        <tr><td>모기지 중도상환 위약금<span class="why">변동금리 = 3개월분 이자 / 고정금리 = 3개월분 이자와 IRD(금리차 손실) 중 큰 금액<br>* 자세한 내용은 반드시 해당은행 모기지 담당자와 상의하세요.</span></td><td class="amt" id="s-r-pen"></td></tr>
+        <tr><td>이사 비용<span class="why">거리와 짐의 양에 따라 달라집니다 — 전문 업체 기준 통상 $1,000~$3,000</span></td><td class="amt" id="s-r-moving"></td></tr>
+        <tr class="keytotal"><td>총 매도 비용</td><td class="amt" id="s-r-subtotal"></td></tr>
         <tr><td>모기지 잔액 상환<span class="why">비용은 아니지만 매도 대금에서 먼저 상환됩니다</span></td><td class="amt" id="s-r-bal"></td></tr>
       </table>
       <div class="calc-total"><span class="t-label">예상 순수령액 (매도 금액 − 총비용 − 모기지 잔액)</span><span class="t-amt" id="s-r-net"></span></div>
@@ -161,20 +165,20 @@ function calcSeller(){
   var price=num('s-price'), commPct=num('s-comm'), condo=document.getElementById('s-type').value==='condo';
   var bal=num('s-bal'), legal=num('s-legal'), rate=num('s-rate');
   var mtype=document.getElementById('s-mtype').value;
-  var comm=price*commPct/100, hst=comm*0.13, status=condo?113:0, disch=bal>0?350:0, pen=0;
+  var comm=price*commPct/100, hst=comm*0.13, status=condo?113:0, disch=bal>0?350:0, pen=0, moving=num('s-moving');
   if(bal>0&&mtype==='variable'){pen=bal*rate/100*3/12;}
   else if(bal>0&&mtype==='fixed'){
     var three=bal*rate/100*3/12;
     var ird=bal*Math.max(0,(rate-num('s-mrate')))/100*num('s-years');
     pen=Math.max(three,ird);
   }
-  var costs=status+comm+hst+legal+disch+pen;
+  var costs=status+comm+hst+legal+disch+pen+moving;
   setAmt('s-r-status',status); setAmt('s-r-comm',comm); setAmt('s-r-hst',hst);
-  setAmt('s-r-legal',legal); setAmt('s-r-disch',disch); setAmt('s-r-pen',pen);
+  setAmt('s-r-legal',legal); setAmt('s-r-disch',disch); setAmt('s-r-pen',pen); setAmt('s-r-moving',moving);
   setAmt('s-r-subtotal',costs); setAmt('s-r-bal',bal); setAmt('s-r-net',price-costs-bal);
   document.getElementById('s-ird-fields').style.opacity=(mtype==='fixed')?'1':'0.45';
 }
-bind(['s-price','s-comm','s-type','s-legal','s-bal','s-mtype','s-rate','s-mrate','s-years'],calcSeller);
+bind(['s-price','s-comm','s-type','s-legal','s-moving','s-bal','s-mtype','s-rate','s-mrate','s-years'],calcSeller);
 </script>
 
 <section class="soft" aria-label="상담 및 문의">
@@ -218,5 +222,13 @@ bind(['s-price','s-comm','s-type','s-legal','s-bal','s-mtype','s-rate','s-mrate'
     <p class="legal">© 2026 Justin Seo · homebooza.com — 본 페이지의 매물 정보는 게시 시점 기준이며, 거래 조건은 계약 시 확정됩니다.</p>
   </div>
 </footer>
+
+<div class="float-nav">
+  <button type="button" class="fn-back" aria-label="뒤로 가기" title="뒤로 가기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="fn-top" aria-label="맨 위로" title="맨 위로"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
+</div>
+<script>
+(function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
+</script>
 </body>
 </html>
