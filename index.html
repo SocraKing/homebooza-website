@@ -330,6 +330,14 @@
 
 <style>
 .cost-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.cost-panel{background:#fff;border:1.5px solid #C99A4B;border-radius:20px;padding:28px;box-shadow:0 10px 28px rgba(38,48,43,.10)}
+.cost-head{display:flex;align-items:center;gap:16px}
+.cost-ic{flex:none;width:58px;height:58px;border-radius:50%;background:#2F4A3F;color:#E9CE8C;display:flex;align-items:center;justify-content:center}
+.cost-ic svg{width:30px;height:30px}
+.cost-head h2{margin:0}
+.cost-head p{margin:5px 0 0;font-size:14.5px;color:#5E6A63}
+.cost-btn small{font-size:12.5px;font-weight:600;color:#D8E2DA}
+@media(max-width:640px){.cost-panel{padding:20px 16px 22px}.cost-head{gap:12px}.cost-ic{width:48px;height:48px}.cost-ic svg{width:25px;height:25px}.cost-head p{font-size:13.5px}}
 .cost-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:#2F4A3F;color:#fff;border-radius:16px;padding:22px 12px;text-decoration:none;box-shadow:0 8px 20px rgba(38,48,43,.12);transition:transform .15s ease}
 .cost-btn:hover{transform:translateY(-3px)}
 .cost-btn strong{font-size:20px;font-weight:900}
@@ -343,13 +351,19 @@
 <!-- 세금 및 비용 계산 -->
 <section style="background:#F1EBE0" aria-labelledby="costcalc-h">
   <div class="wrap">
-    <h2 id="costcalc-h">주택매매시 세금 및 비용 계산 <span class="h2-en">| CLOSING COST CALCULATOR</span></h2>
-    <p class="pkg-intro">집값만 보고 샀다가 클로징 비용에 당황하는 분들이 많습니다.</p>
-    <p class="pkg-txt">사고 팔 때, 그리고 분양받을 때 드는 세금과 부대비용을 항목별로 미리 계산해 보세요. 금액만 입력하면 예상 비용이 자동으로 계산됩니다.</p>
-    <div class="cost-btns">
-      <a class="cost-btn" href="cost-seller.html"><strong>집 팔 때</strong><span>SELLER</span></a>
-      <a class="cost-btn" href="cost-buyer.html"><strong>집 살 때</strong><span>BUYER</span></a>
-      <a class="cost-btn" href="cost-precon.html"><strong>분양주택 살 때</strong><span>PRE-CONSTRUCTION</span></a>
+    <div class="cost-panel">
+      <div class="cost-head">
+        <span class="cost-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8.5 7h7"/><path d="M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 15.5h.01M12 15.5h.01M15.5 15.5h.01"/></svg></span>
+        <div>
+          <h2 id="costcalc-h">주택매매시 세금 및 비용 계산 <span class="h2-en">| CLOSING COST CALCULATOR</span></h2>
+          <p>금액만 입력하면 사고 팔 때, 분양받을 때 드는 세금과 부대비용이 항목별로 자동 계산됩니다.</p>
+        </div>
+      </div>
+      <div class="cost-btns">
+        <a class="cost-btn" href="cost-seller.html"><strong>집 팔 때</strong><small>매도 비용 · 순수령액 계산</small><span>SELLER</span></a>
+        <a class="cost-btn" href="cost-buyer.html"><strong>집 살 때</strong><small>취득세 · 클로징 비용 계산</small><span>BUYER</span></a>
+        <a class="cost-btn" href="cost-precon.html"><strong>분양주택 살 때</strong><small>HST · 개발분담금 계산</small><span>PRE-CONSTRUCTION</span></a>
+      </div>
     </div>
   </div>
 </section>
