@@ -162,4 +162,16 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://homebooza.com/cost-seller.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://homebooza.com/cost-buyer.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://homebooza.com/cost-precon.html</loc>
+    <lastmod>2026-12-02</lastmod>
+  </url>
 </urlset>

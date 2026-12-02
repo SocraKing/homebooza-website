@@ -327,6 +327,33 @@
   </div>
 </section>
 
+
+<style>
+.cost-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.cost-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:#2F4A3F;color:#fff;border-radius:16px;padding:22px 12px;text-decoration:none;box-shadow:0 8px 20px rgba(38,48,43,.12);transition:transform .15s ease}
+.cost-btn:hover{transform:translateY(-3px)}
+.cost-btn strong{font-size:20px;font-weight:900}
+.cost-btn span{font-size:11.5px;font-weight:700;letter-spacing:.14em;color:#E9CE8C}
+.cost-band{background:#fff;border:1px solid #DDD6C8;border-radius:18px;padding:22px 24px;margin:22px 0 8px}
+.cost-band-t{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:900;color:#2F4A3F}
+.cost-band-s{font-size:14px;color:#5E6A63;margin-top:4px}
+@media(max-width:640px){.cost-btns{grid-template-columns:1fr}.cost-btn{padding:16px 12px}}
+</style>
+
+<!-- 세금 및 비용 계산 -->
+<section style="background:#F1EBE0" aria-labelledby="costcalc-h">
+  <div class="wrap">
+    <h2 id="costcalc-h">주택매매시 세금 및 비용 계산 <span class="h2-en">| CLOSING COST CALCULATOR</span></h2>
+    <p class="pkg-intro">집값만 보고 샀다가 클로징 비용에 당황하는 분들이 많습니다.</p>
+    <p class="pkg-txt">사고 팔 때, 그리고 분양받을 때 드는 세금과 부대비용을 항목별로 미리 계산해 보세요. 금액만 입력하면 예상 비용이 자동으로 계산됩니다.</p>
+    <div class="cost-btns">
+      <a class="cost-btn" href="cost-seller.html"><strong>집 팔 때</strong><span>SELLER</span></a>
+      <a class="cost-btn" href="cost-buyer.html"><strong>집 살 때</strong><span>BUYER</span></a>
+      <a class="cost-btn" href="cost-precon.html"><strong>분양주택 살 때</strong><span>PRE-CONSTRUCTION</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- 리스팅메뉴 -->
 <section aria-label="맞춤형 시그니처 리스팅 패키지">
   <div class="wrap">
