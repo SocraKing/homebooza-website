@@ -98,6 +98,22 @@
  ]
 }
 </script>
+<style>
+.precon-chips{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 20px}
+.precon-chips button{border:1.5px solid #2F4A3F;background:#fff;color:#2F4A3F;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;cursor:pointer}
+.precon-chips button.on{background:#2F4A3F;color:#fff}
+.precon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:18px;margin-bottom:30px}
+.p-card{background:#fff;border:1px solid #DDD6C8;border-radius:16px;overflow:hidden}
+.p-card a{text-decoration:none;color:inherit;display:block}
+.p-media{height:160px;background:#E6EDE7}
+.p-media img{width:100%;height:100%;object-fit:cover;display:block}
+.p-media .noimg{display:flex;align-items:center;justify-content:center;height:100%;color:#5E6A63;font-weight:700}
+.p-body{padding:14px 16px 16px}
+.p-body h3{margin:6px 0 6px;font-size:17.5px;line-height:1.35}
+.p-body p{margin:0;color:#5E6A63;font-size:14px;line-height:1.55}
+.p-count{color:#5E6A63;font-weight:600;font-size:14px;margin:0 0 4px}
+</style>
+<style>.post-list{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid #DDD6C8}.post-list li{margin:7px 0}.post-list a{color:#2F4A3F;font-weight:700;text-decoration:none}.post-list .pdate{color:#5E6A63;font-weight:600;font-size:12.5px;margin-left:6px}</style>
 </head>
 <body id="top">
 
@@ -136,7 +152,6 @@
 <section id="precon" class="soft" aria-labelledby="precon-h">
   <div class="wrap">
     <p class="lead">분양 글은 정해진 양식으로 정리합니다 — 위치부터 문의까지, 번호 순서대로 핵심만 담습니다.</p>
-
     <article class="precon-card">
       <div class="media" role="img" aria-label="Oakville 다운타운 거리">Oakville</div>
       <div class="body">
@@ -146,7 +161,1394 @@
         <a class="btn" href="about.html#contact">분양 자료 문의하기</a>
       </div>
     </article>
-
+    <div class="precon-chips">
+      <button type="button" class="on" data-filter="all">전체</button>
+      <button type="button" data-filter="condo">콘도</button>
+      <button type="button" data-filter="townhouse">타운하우스</button>
+    </div>
+    <p class="p-count">프로젝트 153개</p>
+    <div class="precon-grid">
+    <article class="p-card" data-type="condo townhouse">
+      <a href="precon/upper-east-side-unionville.html">
+        <div class="p-media"><img src="assets/precon/upper-east-side-unionville-01.jpg" alt="Upper East Side Unionville" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 콘도·타운하우스</span>
+          <h3>Upper East Side Unionville</h3>
+          <p>Major Mackenzie &amp; Victoria Square, Unionville, Markham</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/the-winston-collection.html">
+        <div class="p-media"><img src="assets/precon/the-winston-collection-01.jpg" alt="The Winston Collection" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도·타운하우스</span>
+          <h3>The Winston Collection</h3>
+          <p>타운하우스 1.5M 부터 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/1107-main-condos.html">
+        <div class="p-media"><img src="assets/precon/1107-main-condos-01.jpg" alt="1107 Main Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">HAMILTON · 콘도</span>
+          <h3>1107 Main Condos</h3>
+          <p>스튜디오 $399,990부터, 1베드 $534,990부터, 1+덴 $572,990부터, 2베드 $709,990부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/park-road-condos.html">
+        <div class="p-media"><img src="assets/precon/park-road-condos-01.jpg" alt="Park Road Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Park Road Condos</h3>
+          <p>Sq.Ft당 2베드룸 약 $1,490대, 1+덴 약 $1,650대, 1베드룸 약 $1,790대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/bravo-condos.html">
+        <div class="p-media"><img src="assets/precon/bravo-condos-01.jpg" alt="Bravo Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Bravo Condos</h3>
+          <p>Sq.Ft당 평균 약 $1,250 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-unionville-condos.html">
+        <div class="p-media"><img src="assets/precon/the-unionville-condos-01.jpg" alt="The Unionville Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 콘도</span>
+          <h3>The Unionville Condos</h3>
+          <p>9332 Kennedy Rd, Markham, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/kipling-station-condos.html">
+        <div class="p-media"><img src="assets/precon/kipling-station-condos-01.jpg" alt="Kipling Station Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">ETOBICOKE · 콘도</span>
+          <h3>Kipling Station Condos</h3>
+          <p>5251 Dundas St W, Etobicoke, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/raglan-house-condos.html">
+        <div class="p-media"><img src="assets/precon/raglan-house-condos-01.jpg" alt="Raglan House Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Raglan House Condos</h3>
+          <p>Sq.Ft. 당 평균 $1,500 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/highlight-condos.html">
+        <div class="p-media"><img src="assets/precon/highlight-condos-01.jpg" alt="Highlight Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Highlight Condos</h3>
+          <p>평균 약 $1,000 / Sq.Ft - 1bed 40만불 후반대부터, 2베드 60만불 중반부터 / Loft 및 To…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/gallery-towers-condos.html">
+        <div class="p-media"><img src="assets/precon/gallery-towers-condos-01.jpg" alt="Gallery Towers Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 콘도</span>
+          <h3>Gallery Towers Condos</h3>
+          <p>평균 약 $1,200 / Sq.Ft</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/8-elm-condos.html">
+        <div class="p-media"><img src="assets/precon/8-elm-condos-01.jpg" alt="8 Elm Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>8 Elm Condos</h3>
+          <p>1+Den 70만불 후반대부터 시작 (Sq.ft 당 약 $1,550 부터)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/celeste-condos.html">
+        <div class="p-media"><img src="assets/precon/celeste-condos-01.jpg" alt="Celeste Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Celeste Condos</h3>
+          <p>121 George St, Toronto (George St &amp; Richmond St E)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-saw-whet-condos.html">
+        <div class="p-media"><img src="assets/precon/the-saw-whet-condos-01.jpg" alt="The Saw Whet Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span>
+          <h3>The Saw Whet Condos</h3>
+          <p>1401 Bronte Rd, Oakville</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/six99-condos.html">
+        <div class="p-media"><img src="assets/precon/six99-condos-01.jpg" alt="Six99 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>Six99 Condos</h3>
+          <p>699 Sheppard Ave E, Toronto (Sheppard &amp; Bayview)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/voya-2-condos.html">
+        <div class="p-media"><img src="assets/precon/voya-2-condos-01.jpg" alt="Voya 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Voya 2 Condos</h3>
+          <p>Arbutus Way, Mississauga</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-frederick-condos.html">
+        <div class="p-media"><img src="assets/precon/the-frederick-condos-01.jpg" alt="The Frederick Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>The Frederick Condos</h3>
+          <p>939 Eglinton Ave E, Toronto, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/vupoint-condos.html">
+        <div class="p-media"><img src="assets/precon/vupoint-condos-01.jpg" alt="VuPoint Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">PICKERING · 콘도</span>
+          <h3>VuPoint Condos</h3>
+          <p>Podium Suites 1+DEN $535K 부터, Tower Suites 1BED $495K 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/908-st-clair-condos.html">
+        <div class="p-media"><img src="assets/precon/908-st-clair-condos-01.jpg" alt="908 St. Clair Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>908 St. Clair Condos</h3>
+          <p>908 Saint Clair Avenue West, Toronto, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/xo-2-condos.html">
+        <div class="p-media"><img src="assets/precon/xo-2-condos-01.jpg" alt="XO 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>XO 2 Condos</h3>
+          <p>1180 King West. Toronto, ON (King &amp; Dufferin)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/252-church-condos.html">
+        <div class="p-media"><img src="assets/precon/252-church-condos-01.jpg" alt="252 Church Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>252 Church Condos</h3>
+          <p>252 Church St, Toronto, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/united-bldg-condos.html">
+        <div class="p-media"><img src="assets/precon/united-bldg-condos-01.jpg" alt="United BLDG Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>United BLDG Condos</h3>
+          <p>481 University Ave, Toronto / Dundas W &amp; University</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/hillmont-condos.html">
+        <div class="p-media"><img src="assets/precon/hillmont-condos-01.jpg" alt="Hillmont Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Hillmont Condos</h3>
+          <p>1베드 + 덴 537 sf, 파킹+라커 포함 $638,990 부터 (Sq. Ft당 $1,200 대)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/leaside-common.html">
+        <div class="p-media"><img src="assets/precon/leaside-common-01.jpg" alt="Leaside Common" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Leaside Common</h3>
+          <p>50만불대 시작 (스퀘어피트 당 $1,450 ~ 예상)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/33-yorkville-condos.html">
+        <div class="p-media"><img src="assets/precon/33-yorkville-condos-01.jpg" alt="33 Yorkville Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>33 Yorkville Condos</h3>
+          <p>약 $2,000 / Sf</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/181-east-condos.html">
+        <div class="p-media"><img src="assets/precon/181-east-condos-01.jpg" alt="181 East Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>181 East Condos</h3>
+          <p>Bachelor: $525,900 ~, 1 Bedroom: $724,900 ~, 1+Den: $772,900 ~, …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/artwalk-condos.html">
+        <div class="p-media"><img src="assets/precon/artwalk-condos-01.jpg" alt="Artwalk Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Artwalk Condos</h3>
+          <p>스퀘어피트 당 $1,250 ~ 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/cielo-condos.html">
+        <div class="p-media"><img src="assets/precon/cielo-condos-01.jpg" alt="Cielo Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Cielo Condos</h3>
+          <p>300 Bloor St. W, Toronto, ON (Yonge &amp; Bloor)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/verge-2-condos.html">
+        <div class="p-media"><img src="assets/precon/verge-2-condos-01.jpg" alt="Verge 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">ETOBICOKE · 콘도</span>
+          <h3>Verge 2 Condos</h3>
+          <p>스퀘어피트 당 $1,300 ~ 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/uce.html">
+        <div class="p-media"><img src="assets/precon/uce-01.jpg" alt="UCE" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">PICKERING · 콘도·타운하우스</span>
+          <h3>UCE</h3>
+          <p>Sq.Ft당 $800대부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/y9825-condos.html">
+        <div class="p-media"><img src="assets/precon/y9825-condos-01.jpg" alt="Y9825 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 콘도</span>
+          <h3>Y9825 Condos</h3>
+          <p>가격 - Sq Ft당 약 $970~1,100</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/whitfield-condos.html">
+        <div class="p-media"><img src="assets/precon/whitfield-condos-01.jpg" alt="Whitfield Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Whitfield Condos</h3>
+          <p>스튜디오 50만불 중반부터, 1베드룸 60만불 후반부터, 1+덴/1bath 70만불 후반부터, 1+덴/2bath 8…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/westline-condos.html">
+        <div class="p-media"><img src="assets/precon/westline-condos-01.jpg" alt="Westline Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>Westline Condos</h3>
+          <p>Sq Ft 당 약 $1,100~1,150 수준 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/queen-central-condos.html">
+        <div class="p-media"><img src="assets/precon/queen-central-condos-01.jpg" alt="Queen Central Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Queen Central Condos</h3>
+          <p>Sq Ft 당 약 $1,350~1,500 수준 예상 (50만불 초반부터 시작)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/crest-at-crosstown.html">
+        <div class="p-media"><img src="assets/precon/crest-at-crosstown-01.jpg" alt="CREST at Crosstown" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>CREST at Crosstown</h3>
+          <p>Sq.Ft당 약 $1,100 수준</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/alba-condos.html">
+        <div class="p-media"><img src="assets/precon/alba-condos-01.jpg" alt="Alba Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Alba Condos</h3>
+          <p>1베드 50만불대 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/north-oak-condos.html">
+        <div class="p-media"><img src="assets/precon/north-oak-condos-01.jpg" alt="North Oak Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span>
+          <h3>North Oak Condos</h3>
+          <p>1베드 파킹포함 54만불부터 / 1+덴 62만불~ / 2베드 72만불 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/prime-condos.html">
+        <div class="p-media"><img src="assets/precon/prime-condos-01.jpg" alt="Prime Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Prime Condos</h3>
+          <p>Sf 당 약 $1,250(2베드)~1,550(스튜디오)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/mason-at-brightwater.html">
+        <div class="p-media"><img src="assets/precon/mason-at-brightwater-01.jpg" alt="Mason at Brightwater" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Mason at Brightwater</h3>
+          <p>약 $1,100 ~ 1,200 / sf</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/jac-condos.html">
+        <div class="p-media"><img src="assets/precon/jac-condos-01.jpg" alt="JAC Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도·타운하우스</span>
+          <h3>JAC Condos</h3>
+          <p>308 Jarvis St, Toronto, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/pearl-place-2-condos.html">
+        <div class="p-media"><img src="assets/precon/pearl-place-2-condos-01.jpg" alt="Pearl Place 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>Pearl Place 2 Condos</h3>
+          <p>Pacific 1+1 $747,900부터, Prestige 1+1 $826,900부터, Palace 2 Bed $9…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/voya-condos.html">
+        <div class="p-media"><img src="assets/precon/voya-condos-01.jpg" alt="Voya Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Voya Condos</h3>
+          <p>50만불초반부터 (1베드 521 sf)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/amalfi-ridge-towns.html">
+        <div class="p-media"><img src="assets/precon/amalfi-ridge-towns-01.jpg" alt="Amalfi Ridge Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">BOLTON · 타운하우스</span>
+          <h3>Amalfi Ridge Towns</h3>
+          <p>98만불~1.1M</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/richmond-hill-grace-towns.html">
+        <div class="p-media"><img src="assets/precon/richmond-hill-grace-towns-01.jpg" alt="Richmond Hill Grace Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Richmond Hill Grace Towns</h3>
+          <p>2베드 $738,990부터, 3베드 $938,990부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/brooklin-heights-towns.html">
+        <div class="p-media"><img src="assets/precon/brooklin-heights-towns-01.jpg" alt="Brooklin Heights Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">WHITBY · 타운하우스</span>
+          <h3>Brooklin Heights Towns</h3>
+          <p>3베드룸 $792,990부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/glenway-urban-towns.html">
+        <div class="p-media"><img src="assets/precon/glenway-urban-towns-01.jpg" alt="Glenway Urban Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NEWMARKET · 타운하우스</span>
+          <h3>Glenway Urban Towns</h3>
+          <p>1베드(573 sf) $549,990부터 / 2베드(914 sf) $659,990부터 / 3베드(1,485 sf) …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/connectt.html">
+        <div class="p-media"><img src="assets/precon/connectt-01.jpg" alt="Connectt" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MILTON · 콘도·타운하우스</span>
+          <h3>Connectt</h3>
+          <p>1베드 $486,990, 1베드+덴 $521,900부터, 2베드 $618,990부터, 2베드+덴 $654,990부터…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/fenelon-lakes-club.html">
+        <div class="p-media"><img src="assets/precon/fenelon-lakes-club-01.jpg" alt="Fenelon Lakes Club" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">LINDSAY · 콘도</span>
+          <h3>Fenelon Lakes Club</h3>
+          <p>$719,900부터 ~ $1,009,900 (1,015 sf 2베드룸 ~ 1,420 sf 2베드+덴)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/house-of-assembly-condos.html">
+        <div class="p-media"><img src="assets/precon/house-of-assembly-condos-01.jpg" alt="House of Assembly Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>House of Assembly Condos</h3>
+          <p>1베드 $635,990, 1베드+덴 $709,900부터, 2베드 $809,990부터, 2베드+덴 $1,009,990…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/brightwater-towns.html">
+        <div class="p-media"><img src="assets/precon/brightwater-towns-01.jpg" alt="Brightwater Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 타운하우스</span>
+          <h3>Brightwater Towns</h3>
+          <p>1,945 Sf - $1,459,900부터 시작 ~ 2,567 Sf - $1,899,900</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/ivylea-towns-2.html">
+        <div class="p-media"><img src="assets/precon/ivylea-towns-2-01.jpg" alt="Ivylea Towns 2" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Ivylea Towns 2</h3>
+          <p>모델별 $1,268,990 ~ $1,369,990 (Laurel B $1,292,990 / Angelica B $1…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/grand-central-mimico.html">
+        <div class="p-media"><img src="assets/precon/grand-central-mimico-01.jpg" alt="Grand Central Mimico" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">ETOBICOKE · 콘도</span>
+          <h3>Grand Central Mimico</h3>
+          <p>Sf 당 약 $1,100 수준 (1베드 50만불 초반부터 / 1+덴 50만불 중·후반부터 / 2베드 60만불 후반부…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/grand-festival-condos.html">
+        <div class="p-media"><img src="assets/precon/grand-festival-condos-01.jpg" alt="Grand Festival Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Grand Festival Condos</h3>
+          <p>1베드룸 : 52만불 ~ 55만불 / 1+덴 : 59만불 ~ 64만불 / 2베드 : 69만불 ~75만불</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/mvp.html">
+        <div class="p-media"><img src="assets/precon/mvp-01.jpg" alt="MVP" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">BARRIE · 콘도·타운하우스</span>
+          <h3>MVP</h3>
+          <p>타운하우스 $589,990부터 (모델별 $589,990 ~ $689,990); 디테치드 하우스 2베드룸 $734,9…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/canary-house-condos.html">
+        <div class="p-media"><img src="assets/precon/canary-house-condos-01.jpg" alt="Canary House Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Canary House Condos</h3>
+          <p>1베드 $589,900 부터 / 1+덴 $595,900 부터 / 2베드 $775,900 부터 / Sq.Ft. 당 약…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-twelve-hundred-condos.html">
+        <div class="p-media"><img src="assets/precon/the-twelve-hundred-condos-01.jpg" alt="The Twelve Hundred Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>The Twelve Hundred Condos</h3>
+          <p>1200 Dundas St W, Toronto (Dundas &amp; Ossington)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/qa-condos.html">
+        <div class="p-media"><img src="assets/precon/qa-condos-01.jpg" alt="QA Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>QA Condos</h3>
+          <p>1베드 $519,900 부터, 2베드 $713,900 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/eleven-altamont.html">
+        <div class="p-media"><img src="assets/precon/eleven-altamont-01.jpg" alt="Eleven Altamont" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 타운하우스</span>
+          <h3>Eleven Altamont</h3>
+          <p>$1,548,880부터 / The Astoria $1,548,880, The Soho $1,638,880, The …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/8-wellesley-condos.html">
+        <div class="p-media"><img src="assets/precon/8-wellesley-condos-01.jpg" alt="8 Wellesley Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>8 Wellesley Condos</h3>
+          <p>스튜디오 52만불대부터 / 스퀘어 피트 당 약 $1,400~ 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/swan-lake-towns.html">
+        <div class="p-media"><img src="assets/precon/swan-lake-towns-01.jpg" alt="Swan Lake Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Swan Lake Towns</h3>
+          <p>$1,144,990부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/caledon-trail.html">
+        <div class="p-media"><img src="assets/precon/caledon-trail-01.jpg" alt="Caledon Trail" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">CALEDON · 콘도·타운하우스</span>
+          <h3>Caledon Trail</h3>
+          <p>타운하우스 및 세미디테치드 80만불대부터, 싱글디테치드 하우스 $1.2M부터 시작 (타운 1,950~2,550 sf…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/nu-towns.html">
+        <div class="p-media"><img src="assets/precon/nu-towns-01.jpg" alt="NU Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">PICKERING · 타운하우스</span>
+          <h3>NU Towns</h3>
+          <p>2540 Brock Rd, Pickering, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/shining-hill.html">
+        <div class="p-media"><img src="assets/precon/shining-hill-01.jpg" alt="Shining Hill" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">AURORA · 콘도·타운하우스</span>
+          <h3>Shining Hill</h3>
+          <p>타운 1,946 Sf - $899,990~</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/high-point-towns.html">
+        <div class="p-media"><img src="assets/precon/high-point-towns-01.jpg" alt="High Point Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>High Point Towns</h3>
+          <p>$755,900 ~ (2베드 1,219 sf, 1파킹 포함)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/hunters-crossing-towns.html">
+        <div class="p-media"><img src="assets/precon/hunters-crossing-towns-01.jpg" alt="Hunters Crossing Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">AJAX · 타운하우스</span>
+          <h3>Hunters Crossing Towns</h3>
+          <p>$769,900부터 시작 (모델별 $769,900~$879,990)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/towns-on-bayview.html">
+        <div class="p-media"><img src="assets/precon/towns-on-bayview-01.jpg" alt="Towns on Bayview" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Towns on Bayview</h3>
+          <p>1,976 sf - $1.089,990 / 2,518 sf - $1,229,990 / 3,082 sf - $1,39…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/westerly-condos.html">
+        <div class="p-media"><img src="assets/precon/westerly-condos-01.jpg" alt="Westerly Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">ETOBICOKE · 콘도</span>
+          <h3>Westerly Condos</h3>
+          <p>1베드 $472,000부터, 2베드 $684,000 부터, 3베드 $887,000 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/bronte-condos.html">
+        <div class="p-media"><img src="assets/precon/bronte-condos-01.jpg" alt="Bronte Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span>
+          <h3>Bronte Condos</h3>
+          <p>1베드 $434,990부터, 1베드+덴 $540,990부터, 2베드 $600,990부터 / 스퀘어 피트 당 약 $8…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/dunwest-condos.html">
+        <div class="p-media"><img src="assets/precon/dunwest-condos-01.jpg" alt="Dunwest Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span>
+          <h3>Dunwest Condos</h3>
+          <p>1베드(556 SF) $479,900, 1베드+덴 (657 SF) $519,900부터, 2베드(748 SF) $64…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/king-east-towns.html">
+        <div class="p-media"><img src="assets/precon/king-east-towns-01.jpg" alt="King East Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>King East Towns</h3>
+          <p>타운하우스 99만불부터 (1,990SF) / Detached House - 2,350 Sf / $1.55 M부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/boatworks-towns.html">
+        <div class="p-media"><img src="assets/precon/boatworks-towns-01.jpg" alt="Boatworks Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">WHITBY · 타운하우스</span>
+          <h3>Boatworks Towns</h3>
+          <p>콘도타운 $559,990부터, FREE HOLD타운 $646,990부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/galleria-on-the-park-3.html">
+        <div class="p-media"><img src="assets/precon/galleria-on-the-park-3-01.jpg" alt="Galleria On The Park 3" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Galleria On The Park 3</h3>
+          <p>스퀘어피트 당 약 $1,000 ~ $1,200 수준</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/burke-condos.html">
+        <div class="p-media"><img src="assets/precon/burke-condos-01.jpg" alt="Burke Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Burke Condos</h3>
+          <p>스퀘어피트당 약 $1,250~1,300 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/8188-yonge-condos.html">
+        <div class="p-media"><img src="assets/precon/8188-yonge-condos-01.jpg" alt="8188 Yonge Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 콘도</span>
+          <h3>8188 Yonge Condos</h3>
+          <p>1베드 $478,500 부터 / 스퀘어피트 당 약 $950 대 / 40만불 후반부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/festival-condos.html">
+        <div class="p-media"><img src="assets/precon/festival-condos-01.jpg" alt="Festival Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Festival Condos</h3>
+          <p>1 Commerce St, Vaughan, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/artform-condos.html">
+        <div class="p-media"><img src="assets/precon/artform-condos-01.jpg" alt="Artform Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Artform Condos</h3>
+          <p>1베드+덴 49만불 부터 / 2베드 58만불 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/mobilio-towns.html">
+        <div class="p-media"><img src="assets/precon/mobilio-towns-01.jpg" alt="Mobilio Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 타운하우스</span>
+          <h3>Mobilio Towns</h3>
+          <p>55 Interchange Way, Vaughan</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/m2-towns.html">
+        <div class="p-media"><img src="assets/precon/m2-towns-01.jpg" alt="M2 Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 타운하우스</span>
+          <h3>M2 Towns</h3>
+          <p>60만불대 후반 부터 / 2베드 - 68만불부터 시작, 3베드 - 82만불 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/empire-quay-house.html">
+        <div class="p-media"><img src="assets/precon/empire-quay-house-01.jpg" alt="Empire Quay House" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Empire Quay House</h3>
+          <p>Sf 당 약 $1,300 ~ 1,400</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/ivylea-towns.html">
+        <div class="p-media"><img src="assets/precon/ivylea-towns-01.jpg" alt="Ivylea Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Ivylea Towns</h3>
+          <p>모델명 Laurel, 2,056 sf, Elevation A $983,990 / Elevation B $993,99…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/199-church-condos.html">
+        <div class="p-media"><img src="assets/precon/199-church-condos-01.jpg" alt="199 Church Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>199 Church Condos</h3>
+          <p>전체 세대수 484세대 중 50%가 65만불 이하</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/linx-condos.html">
+        <div class="p-media"><img src="assets/precon/linx-condos-01.jpg" alt="Linx Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Linx Condos</h3>
+          <p>286 Main St, Toronto</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/distrikt-trailside-2-condos.html">
+        <div class="p-media"><img src="assets/precon/distrikt-trailside-2-condos-01.jpg" alt="Distrikt Trailside 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span>
+          <h3>Distrikt Trailside 2 Condos</h3>
+          <p>스퀘어 피트 당 약 $850~ 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/28-eastern-condos.html">
+        <div class="p-media"><img src="assets/precon/28-eastern-condos-01.jpg" alt="28 Eastern Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>28 Eastern Condos</h3>
+          <p>1베드(519sf) $549,990 부터 - 스퀘어피트 당 $1,060 / 스퀘어피트 당 $1,000 ~ $1,25…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/whitehaus-condos.html">
+        <div class="p-media"><img src="assets/precon/whitehaus-condos-01.jpg" alt="Whitehaus Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Whitehaus Condos</h3>
+          <p></p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/sxsw.html">
+        <div class="p-media"><img src="assets/precon/sxsw-01.jpg" alt="SXSW" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 타운하우스</span>
+          <h3>SXSW</h3>
+          <p>$769,900부터 (UT 1 $769,900 ~ TH-3 END UPGRADE $999,900 ~ $1,004,9…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/total-towns.html">
+        <div class="p-media"><img src="assets/precon/total-towns-01.jpg" alt="Total Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OSHAWA · 타운하우스</span>
+          <h3>Total Towns</h3>
+          <p>$547,990부터 / THE BLOSSOM $559,990, THE MEADOW $568,990, THE ROSE…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/50-ann-condos.html">
+        <div class="p-media"><img src="assets/precon/50-ann-condos-01.jpg" alt="50 Ann Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">BOLTON · 콘도</span>
+          <h3>50 Ann Condos</h3>
+          <p>1베드+덴 $479,900 부터 / 2베드 $523,900부터 / 2+덴 $714,900부터 / 3베드 $828,9…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/notting-hill-2-condos.html">
+        <div class="p-media"><img src="assets/precon/notting-hill-2-condos-01.jpg" alt="Notting Hill 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">ETOBICOKE · 콘도</span>
+          <h3>Notting Hill 2 Condos</h3>
+          <p>BACHELOR $365,900, 1베드 $441,900부터, 1베드+덴 48만불부터, 2베드 57만불부터 (평균 …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/essa-townhomes.html">
+        <div class="p-media"><img src="assets/precon/essa-townhomes-01.jpg" alt="Essa Townhomes" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">BARRIE · 타운하우스</span>
+          <h3>Essa Townhomes</h3>
+          <p>$469,900부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/beverley-condos.html">
+        <div class="p-media"><img src="assets/precon/beverley-condos-01.jpg" alt="Beverley Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 콘도</span>
+          <h3>Beverley Condos</h3>
+          <p>1베드 42만불 부터, 1베드+덴 49만불 부터, 2베드 64만불부터 / 평균 스퀘어피트 당 가격 $792</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/m3-condos.html">
+        <div class="p-media"><img src="assets/precon/m3-condos-01.jpg" alt="M3 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>M3 Condos</h3>
+          <p>1+덴 / 622 Sf / $600,400 부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/promenade-park-towers-2.html">
+        <div class="p-media"><img src="assets/precon/promenade-park-towers-2-01.jpg" alt="Promenade Park Towers 2" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 콘도</span>
+          <h3>Promenade Park Towers 2</h3>
+          <p>1베드 43만불 / 1+덴 50만불 부터 / 스퀘어 피트 당 약 $850~ 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/liberty-market-tower-condos.html">
+        <div class="p-media"><img src="assets/precon/liberty-market-tower-condos-01.jpg" alt="Liberty Market Tower Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Liberty Market Tower Condos</h3>
+          <p>스퀘어피트 당 약 $1,250~</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/55-mercer-condos.html">
+        <div class="p-media"><img src="assets/precon/55-mercer-condos-01.jpg" alt="55 Mercer Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>55 Mercer Condos</h3>
+          <p>예상가격 : 스퀘어피트 당 약 $1,400~1,500 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/untitled-condos.html">
+        <div class="p-media"><img src="assets/precon/untitled-condos-01.jpg" alt="Untitled Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Untitled Condos</h3>
+          <p>스튜디오 39만불부터, 1베드 $449,000부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/saint-condos.html">
+        <div class="p-media"><img src="assets/precon/saint-condos-01.jpg" alt="Saint Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Saint Condos</h3>
+          <p>스퀘어피트 당 평균 약 $1,250 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/11-yorkville.html">
+        <div class="p-media"><img src="assets/precon/11-yorkville-01.jpg" alt="11 Yorkville" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>11 Yorkville</h3>
+          <p>스튜디오 69만불</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/promenade-park-towers.html">
+        <div class="p-media"><img src="assets/precon/promenade-park-towers-01.jpg" alt="Promenade Park Towers" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 콘도</span>
+          <h3>Promenade Park Towers</h3>
+          <p>1베드+덴 51만불 / 스퀘어 피트 당 약 $800 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/55c-condos.html">
+        <div class="p-media"><img src="assets/precon/55c-condos-01.jpg" alt="55C Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>55C Condos</h3>
+          <p>스튜디오 60만불</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/galleria-on-the-park-2.html">
+        <div class="p-media"><img src="assets/precon/galleria-on-the-park-2-01.jpg" alt="Galleria On The Park 2" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Galleria On The Park 2</h3>
+          <p>스퀘어피트 당 $1,100대 - Studio from the high $400&#x27;s, One Bedroom from …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/borough-condos.html">
+        <div class="p-media"><img src="assets/precon/borough-condos-01.jpg" alt="Borough Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">SCARBOROUGH · 콘도</span>
+          <h3>Borough Condos</h3>
+          <p>Studios: $250,000 to $340,000 / 1 Bedroom: $340,000 to $430,000 …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/upside-towns.html">
+        <div class="p-media"><img src="assets/precon/upside-towns-01.jpg" alt="Upside Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 타운하우스</span>
+          <h3>Upside Towns</h3>
+          <p>The Weldrick $1,169,900 / The Tannery $1,079,900 / The Carville …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/look-out-towns.html">
+        <div class="p-media"><img src="assets/precon/look-out-towns-01.jpg" alt="Look Out Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span>
+          <h3>Look Out Towns</h3>
+          <p>Ravine Collection $897,900 ~ $1,119,900 / Reserve Collection $84…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/123-portland-condos.html">
+        <div class="p-media"><img src="assets/precon/123-portland-condos-01.jpg" alt="123 Portland Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>123 Portland Condos</h3>
+          <p>1베드 $639,900부터 시작 / 1+덴 $774,900부터 / 2베드 $999,900부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/8888-yonge-condos.html">
+        <div class="p-media"><img src="assets/precon/8888-yonge-condos-01.jpg" alt="8888 Yonge Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 콘도</span>
+          <h3>8888 Yonge Condos</h3>
+          <p>1베드 30만불 후반부터 / 1베드+덴 30만불 후반부터 / 2베드 50만불 중반부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/greenwich-towns.html">
+        <div class="p-media"><img src="assets/precon/greenwich-towns-01.jpg" alt="Greenwich Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 타운하우스</span>
+          <h3>Greenwich Towns</h3>
+          <p>Stacked Lower Unit $699,900~$719,900 / Upper Unit $739,900~$909,…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/250-lawrence-condos.html">
+        <div class="p-media"><img src="assets/precon/250-lawrence-condos-01.jpg" alt="250 Lawrence Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>250 Lawrence Condos</h3>
+          <p>스퀘어 피트 당 약 $1,200 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/baker-hill-towns.html">
+        <div class="p-media"><img src="assets/precon/baker-hill-towns-01.jpg" alt="Baker Hill Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">STOUFFVILLE · 타운하우스</span>
+          <h3>Baker Hill Towns</h3>
+          <p>Back to Back 타입(1,409 Sf~) $599,900 부터, Classic(1,882 Sf~) $759,…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/one-crosstown.html">
+        <div class="p-media"><img src="assets/precon/one-crosstown-01.jpg" alt="One Crosstown" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>One Crosstown</h3>
+          <p>1 베드 521 Sq Ft. 44만불 부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo townhouse">
+      <a href="precon/reunion-crossing.html">
+        <div class="p-media"><img src="assets/precon/reunion-crossing-01.jpg" alt="Reunion Crossing" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도·타운하우스</span>
+          <h3>Reunion Crossing</h3>
+          <p>Sq Ft. 당 가격 1베드 $735 ~ / 2베드 $821 ~ 부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/line-5-condos.html">
+        <div class="p-media"><img src="assets/precon/line-5-condos-01.jpg" alt="Line 5 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Line 5 Condos</h3>
+          <p>STUDIO: 30만불 후반 부터 / 1베드: 40만불 중반 부터 / 1베드+덴: 50만불 초반 부터 / 2베드: …</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/king-s-landing-condos.html">
+        <div class="p-media"><img src="assets/precon/king-s-landing-condos-01.jpg" alt="King&#x27;s Landing Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>King&#x27;s Landing Condos</h3>
+          <p>스퀘어피트당 평균 약 $1,100 수준; 주니어 1베드: 30만불 후반부터 / 1베드: 40만불 후반부터 / 1베드…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-well-condos.html">
+        <div class="p-media"><img src="assets/precon/the-well-condos-01.jpg" alt="The Well Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>The Well Condos</h3>
+          <p>약 $1,300 ~ / sq.ft. 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/900-st-clair-condos.html">
+        <div class="p-media"><img src="assets/precon/900-st-clair-condos-01.jpg" alt="900 St. Clair Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>900 St. Clair Condos</h3>
+          <p>900 St.Clair West, Toronto</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/tretti-condos.html">
+        <div class="p-media"><img src="assets/precon/tretti-condos-01.jpg" alt="Tretti Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>Tretti Condos</h3>
+          <p>2베드룸 $52만불 부터; 2베드룸 유닛이 50만불 초반대부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/exchange-district-condos.html">
+        <div class="p-media"><img src="assets/precon/exchange-district-condos-01.jpg" alt="Exchange District Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MISSISSAUGA · 콘도</span>
+          <h3>Exchange District Condos</h3>
+          <p>스퀘어피트 당 $750~820</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/transit-city-5.html">
+        <div class="p-media"><img src="assets/precon/transit-city-5-01.jpg" alt="Transit City 5" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Transit City 5</h3>
+          <p>30만불후반~60만불까지</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/transit-city-4.html">
+        <div class="p-media"><img src="assets/precon/transit-city-4-01.jpg" alt="Transit City 4" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span>
+          <h3>Transit City 4</h3>
+          <p>모든 유닛 60만불 이하; 1베드 - 30만불후반대 / 1베드+덴 - 40만불 중반대 / 2베드 - 50만불 초반부…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/xo-condos.html">
+        <div class="p-media"><img src="assets/precon/xo-condos-01.jpg" alt="XO Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>XO Condos</h3>
+          <p>1221 King St W, Toronto / King W &amp; Dufferin</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/winlock-towns.html">
+        <div class="p-media"><img src="assets/precon/winlock-towns-01.jpg" alt="Winlock Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 타운하우스</span>
+          <h3>Winlock Towns</h3>
+          <p>$689,900부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/chateau-auberge.html">
+        <div class="p-media"><img src="assets/precon/chateau-auberge-01.jpg" alt="Chateau Auberge" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span>
+          <h3>Chateau Auberge</h3>
+          <p>1087 Leslie St, Toronto / Leslie &amp; Eglinton E</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/azura-condos.html">
+        <div class="p-media"><img src="assets/precon/azura-condos-01.jpg" alt="Azura Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span>
+          <h3>Azura Condos</h3>
+          <p>스퀘어풋 당 약 $1,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/m2m-condos.html">
+        <div class="p-media"><img src="assets/precon/m2m-condos-01.jpg" alt="M2M Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>M2M Condos</h3>
+          <p>Sf 당 1천불대 (파킹&amp;라커 가격 제외 시 Sf 당 900불 대)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/unioncity-condos.html">
+        <div class="p-media"><img src="assets/precon/unioncity-condos-01.jpg" alt="UnionCity Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>UnionCity Condos</h3>
+          <p>Sq.Ft. 당 평균 약 $1,100 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/lsq-condos.html">
+        <div class="p-media"><img src="assets/precon/lsq-condos-01.jpg" alt="LSQ Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>LSQ Condos</h3>
+          <p>Sq.Ft. 당 $1,086 시작 - 평균 약 $1,100 / Sq.Ft 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/centricity-condos.html">
+        <div class="p-media"><img src="assets/precon/centricity-condos-01.jpg" alt="Centricity Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Centricity Condos</h3>
+          <p>평균 약 $1,600 / Sq.Ft 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/olive-residences.html">
+        <div class="p-media"><img src="assets/precon/olive-residences-01.jpg" alt="Olive Residences" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Olive Residences</h3>
+          <p>1베드 52만불부터 시작, 평균 약 $1,300 / Sq.Ft 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/sugar-wharf-condos.html">
+        <div class="p-media"><img src="assets/precon/sugar-wharf-condos-01.jpg" alt="Sugar Wharf Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Sugar Wharf Condos</h3>
+          <p>매물(1) $1,299,000 / 매물(2) $899,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/galleria-on-the-park-1.html">
+        <div class="p-media"><img src="assets/precon/galleria-on-the-park-1-01.jpg" alt="Galleria On The Park 1" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Galleria On The Park 1</h3>
+          <p>매매 가격 $880,000 (본문 상단 ONLY $805,000 표기)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/encore-theatre-district-condos.html">
+        <div class="p-media"><img src="assets/precon/encore-theatre-district-condos-01.jpg" alt="Encore Theatre District Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Encore Theatre District Condos</h3>
+          <p>$699,000 (매매 가격, Original Purchase Price $630,000)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/y-s-condos.html">
+        <div class="p-media"><img src="assets/precon/y-s-condos-01.jpg" alt="Y&amp;S Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Y&amp;S Condos</h3>
+          <p>$1,039,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/k-square-condos.html">
+        <div class="p-media"><img src="assets/precon/k-square-condos-01.jpg" alt="K Square Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">SCARBOROUGH · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>K Square Condos</h3>
+          <p>$759,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/the-forest-hill.html">
+        <div class="p-media"><img src="assets/precon/the-forest-hill-01.jpg" alt="The Forest Hill" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>The Forest Hill</h3>
+          <p>$879,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/midtown-plaza.html">
+        <div class="p-media"><img src="assets/precon/midtown-plaza-01.jpg" alt="Midtown Plaza" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Midtown Plaza</h3>
+          <p>$699,000</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/north-core-condos.html">
+        <div class="p-media"><img src="assets/precon/north-core-condos-01.jpg" alt="North Core Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>North Core Condos</h3>
+          <p>평균 약 $1,400 / Sq.Ft 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/westbend-condos.html">
+        <div class="p-media"><img src="assets/precon/westbend-condos-01.jpg" alt="Westbend Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Westbend Condos</h3>
+          <p>평균 약 $1,200 / Sq.Ft 대</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/motto-condos.html">
+        <div class="p-media"><img src="assets/precon/motto-condos-01.jpg" alt="Motto Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Motto Condos</h3>
+          <p>1Bed(431 sf~) $500,000 후반대부터, 1Bed + Den(560 sf~) $700,000 후반대부터…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/elektra-condos.html">
+        <div class="p-media"><img src="assets/precon/elektra-condos-01.jpg" alt="Elektra Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Elektra Condos</h3>
+          <p>218 Dundas St. East, Toronto, ON</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/express-2-condos.html">
+        <div class="p-media"><img src="assets/precon/express-2-condos-01.jpg" alt="Express 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">TORONTO · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Express 2 Condos</h3>
+          <p>약 $1,250 ~ 1,300 / Sq Ft 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/tek-condos.html">
+        <div class="p-media"><img src="assets/precon/tek-condos-01.jpg" alt="TEK Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">KITCHENER · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>TEK Condos</h3>
+          <p>40만불대 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/rose-park-towns.html">
+        <div class="p-media"><img src="assets/precon/rose-park-towns-01.jpg" alt="Rose Park Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">THORNHILL · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Rose Park Towns</h3>
+          <p>1.3M 부터 (2,137~2,920 sf, 4 Bed+4 Bath)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/harris-gate-towns.html">
+        <div class="p-media"><img src="assets/precon/harris-gate-towns-01.jpg" alt="Harris Gate Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Harris Gate Towns</h3>
+          <p>1.3M부터 시작 (1.3M ~1.4M대)</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/m2m-squared.html">
+        <div class="p-media"><img src="assets/precon/m2m-squared-01.jpg" alt="M2M Squared" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>M2M Squared</h3>
+          <p>Sf 당 약 $1,250 ~ 1,350 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/realm-condos.html">
+        <div class="p-media"><img src="assets/precon/realm-condos-01.jpg" alt="Realm Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">BURLINGTON · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Realm Condos</h3>
+          <p>모든 유닛 파킹포함 - 1베드 44만불~ / 1+덴 49만불~ / 2베드 59만불부터 시작 (파킹포함 2베드룸 $5…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/victory-green-towns.html">
+        <div class="p-media"><img src="assets/precon/victory-green-towns-01.jpg" alt="Victory Green Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Victory Green Towns</h3>
+          <p>$1,129,990 ~ $1,160,990 (3베드룸 1,974 SF $1,129,990~ / 2,172 SF $1…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/the-new-lawrence-heights.html">
+        <div class="p-media"><img src="assets/precon/the-new-lawrence-heights-01.jpg" alt="The New Lawrence Heights" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>The New Lawrence Heights</h3>
+          <p>$1,389,900부터 시작 예정</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/nuvo-2-condos.html">
+        <div class="p-media"><img src="assets/precon/nuvo-2-condos-01.jpg" alt="NUVO 2 Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">OAKVILLE · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>NUVO 2 Condos</h3>
+          <p>1베드 $499,990부터, 1베드+덴 $549,990부터, 2베드 $639,990 부터 시작</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/markham-mill-towns.html">
+        <div class="p-media"><img src="assets/precon/markham-mill-towns-01.jpg" alt="Markham Mill Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Markham Mill Towns</h3>
+          <p>2,039 sf. $1.1M대 부터 3,110 sf. $1.3M 까지</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/nao-towns.html">
+        <div class="p-media"><img src="assets/precon/nao-towns-01.jpg" alt="NAO Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">MARKHAM · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>NAO Towns</h3>
+          <p>Mid $900&#x27; 부터 시작 예상</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/twelve-oaks-towns.html">
+        <div class="p-media"><img src="assets/precon/twelve-oaks-towns-01.jpg" alt="Twelve Oaks Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">RICHMOND HILL · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Twelve Oaks Towns</h3>
+          <p>70만불대 부터 / Ridge Collection 70만불 중반대 시작, Moraine Collection 80만불…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="townhouse">
+      <a href="precon/horizons-towns.html">
+        <div class="p-media"><img src="assets/precon/horizons-towns-01.jpg" alt="Horizons Towns" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">WHITBY · 타운하우스</span><span class="badge-closed">분양 완료</span>
+          <h3>Horizons Towns</h3>
+          <p>$639,900부터</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/abeja-condos.html">
+        <div class="p-media"><img src="assets/precon/abeja-condos-01.jpg" alt="Abeja Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">VAUGHAN · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Abeja Condos</h3>
+          <p>1베드 $419,999 / 1+덴 $489,999~$529,999 / 2베드 $539,999~$619,999 (2베…</p>
+        </div>
+      </a>
+    </article><article class="p-card" data-type="condo">
+      <a href="precon/nordic-condos.html">
+        <div class="p-media"><img src="assets/precon/nordic-condos-01.jpg" alt="Nordic Condos" loading="lazy"></div>
+        <div class="p-body">
+          <span class="tag">NORTH YORK · 콘도</span><span class="badge-closed">분양 완료</span>
+          <h3>Nordic Condos</h3>
+          <p>1베드 $435,990부터 시작 / 1+덴 $465,990부터 / 2베드 $537,990부터</p>
+        </div>
+      </a>
+    </article>
+    </div>
+    <h3 style="margin:26px 0 4px">분양 정보·소식 글</h3>
+    <ul class="post-list"><li><a href="precon/56-yonge-street-유서-깊은-hotel-victoria-위로-떠오르는-슬림-타워-개발-제안.html">56 Yonge Street, 유서 깊은 Hotel Victoria 위로 떠오르는 슬림 타워 개발 제안</a><span class="pdate">2025.04.15</span></li><li><a href="precon/hwy-7-hwy-27-교차로에-8개-타워-커뮤니티-개발-예정.html">Hwy 7 &amp; Hwy 27 교차로에 8개 타워 커뮤니티 개발 예정</a><span class="pdate">2025.05.30</span></li><li><a href="precon/2023년-1월-기대되는-분양콘도.html">[ 2023년 1월 ] 기대되는 분양콘도</a><span class="pdate">2022.12.29</span></li><li><a href="precon/895-lawrence-avenue-east-재개발-소식-돈밀-로렌스.html">895 Lawrence Avenue East 재개발 소식(돈밀 &amp; 로렌스)</a><span class="pdate">2025.04.15</span></li><li><a href="precon/hot-기대되는-분양예정-콘도-및-타운하우스.html">[ HOT - 기대되는 분양예정 콘도 및 타운하우스 ]</a><span class="pdate">2022.02.16</span></li><li><a href="precon/e-lofts-오피스타워를-가족-중심-렌탈-주거빌딩으로-탈바꿈.html">e-Lofts - 오피스타워를 가족 중심 렌탈 주거빌딩으로 탈바꿈</a><span class="pdate">2025.04.15</span></li><li><a href="precon/15-romar-crescent-지하철-1호선-glencairn-station-주변-재개발.html">15 Romar Crescent - 지하철 1호선 Glencairn Station 주변 재개발</a><span class="pdate">2025.04.22</span></li><li><a href="precon/kipling-queensway-13개-고층-타워-콘도-개발-계획.html">“Kipling &amp; Queensway” 13개 고층 타워 콘도 개발 계획</a><span class="pdate">2025.07.08</span></li><li><a href="precon/110-sheppard-avenue-east-영-세퍼드-오피스건물-재건축.html">110 Sheppard Avenue East(영&amp;세퍼드) 오피스건물 재건축</a><span class="pdate">2025.04.15</span></li><li><a href="precon/기대-되는-노스욕-north-york-콘도-분양-소식.html">[ 기대 ] 되는 노스욕(North York) 콘도 분양 소식 !</a><span class="pdate">2022.09.07</span></li><li><a href="precon/캐나다-통계청-50년후-인구수-예상.html">[캐나다 통계청 50년후 인구수 예상]</a><span class="pdate">2019.09.20</span></li><li><a href="precon/놓치면-않되는-3월-최초분양-콘도-지하철-역세권-가성비-3대천왕을-소개합니다.html">[놓치면 않되는 3월 최초분양 콘도] &gt;&gt;&gt; 지하철 역세권 가성비 3대천왕을 소개합니다 &lt;&lt;&lt;</a><span class="pdate">2021.03.03</span></li><li><a href="precon/올-가을-hot-분양-예정-콘도.html">올 가을 HOT 분양 예정 콘도</a><span class="pdate">2019.08.28</span></li><li><a href="precon/캐나다-신규-이민자-34만-명-넘어섰다.html">캐나다 신규 이민자 34만 명 넘어섰다</a><span class="pdate">2020.02.12</span></li><li><a href="precon/특별이벤트-2021년-입주-콘도분양-2019~2020년-hot했던-다운타운-콘도-마지막-분양-이벤트-xo-liberty-market-whiteh.html">[특별이벤트-2021년 입주 콘도분양] 2019~2020년 HOT했던 다운타운 콘도 마지막 분양 이벤트 / XO, LIBERTY MARKET, WHITEHAUS 콘도</a><span class="pdate">2021.02.05</span></li><li><a href="precon/토론토지역-부동산-시장-현황-및-투자-2020년-1월말-기준.html">토론토지역 부동산 시장 현황 및 투자 -2020년 1월말 기준</a><span class="pdate">2020.02.13</span></li><li><a href="precon/2020년-2월-기대되는-분양예정-콘도.html">2020년 기대되는 분양예정 콘도</a><span class="pdate">2019.12.04</span></li><li><a href="precon/토론토-콘도-시장-전망-3.html">토론토 콘도 시장 전망 3</a><span class="pdate">2019.03.07</span></li><li><a href="precon/토론토-북미-도시-중-인구-최다-증가-주택난-진통.html">토론토, 북미 도시 중 인구 최다 증가 - &#x27;주택난 진통&#x27;</a><span class="pdate">2019.06.04</span></li><li><a href="precon/토론토-콘도시장-전망-1.html">토론토 콘도시장 전망 1</a><span class="pdate">2019.03.07</span></li><li><a href="precon/기다리던-노스욕-지하철-연장선-yse-yonge-subway-extension-2027년-완공예정.html">기다리던 노스욕 지하철 연장선(YSE) YONGE SUBWAY EXTENSION - 2027년 완공예정</a><span class="pdate">2019.04.11</span></li><li><a href="precon/토론토-콘도-시장-전망-2.html">토론토 콘도 시장 전망 2</a><span class="pdate">2019.03.07</span></li></ul>
     <div class="steps">
       <h3>분양 글 표준 구성</h3>
       <ol>
@@ -216,6 +1618,11 @@ document.getElementById("valuationForm").addEventListener("submit", e => {
 </div>
 <script>
 (function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
+</script>
+<script>
+(function(){var chips=document.querySelectorAll('.precon-chips button');var cards=document.querySelectorAll('.p-card');
+chips.forEach(function(c){c.addEventListener('click',function(){chips.forEach(function(x){x.classList.remove('on')});c.classList.add('on');var f=c.getAttribute('data-filter');
+cards.forEach(function(k){var t=k.getAttribute('data-type')||'';k.style.display=(f==='all'||t.split(' ').indexOf(f)>=0)?'':'none';});});});})();
 </script>
 </body>
 </html>
