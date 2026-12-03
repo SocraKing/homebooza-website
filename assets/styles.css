@@ -598,3 +598,8 @@ section .lead + .lead{margin-top:-22px;margin-bottom:36px}
   .h2-en{font-size:15px;letter-spacing:.02em}
   .pkg-intro{font-size:17px}
 }
+
+/* ===== 모바일 갤러리: 대표사진 1장만 크게 (2026-12-02) ===== */
+@media (max-width:960px){
+  .gallery .g-sub{display:none}
+}
