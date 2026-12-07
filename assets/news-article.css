@@ -1,0 +1,77 @@
+/* ===== 부동산소식 기사 공통 템플릿 (2026-12-06 개편) =====
+   전문 부동산 리서치 매거진 스타일 — 여백과 타이포그래피 중심, 장식 최소화.
+   색상은 사이트 팔레트만 사용한다. */
+.article-wrap{max-width:880px;margin:0 auto;padding:34px 20px 10px}
+.art-back{display:inline-block;font-size:13.5px;color:var(--muted);text-decoration:none;margin-bottom:22px}
+.art-back:hover{color:var(--forest)}
+.art-cat{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--gold);margin:0 0 14px}
+.art-title{font-family:"Noto Serif KR",serif;font-weight:900;font-size:34px;line-height:1.38;color:var(--ink);margin:0 0 14px;word-break:keep-all}
+.art-sub{font-size:18px;line-height:1.65;color:var(--muted);margin:0 0 20px;word-break:keep-all}
+.art-meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 0;margin:0 0 26px}
+.art-meta b{color:var(--ink);font-weight:700}
+.art-hero{margin:0 0 30px}
+.art-hero img{width:100%;height:auto;display:block;border-radius:10px}
+.art-hero figcaption{font-size:12.5px;color:var(--muted);margin-top:8px}
+.art-body{font-size:17px;line-height:1.85;color:var(--ink)}
+.art-body p{margin:0 0 20px;word-break:keep-all}
+.art-body a{color:var(--forest);font-weight:600}
+.art-body h2{font-family:"Noto Serif KR",serif;font-size:22px;font-weight:900;line-height:1.45;color:var(--ink);margin:42px 0 16px;word-break:keep-all}
+.art-body h2 .no{color:var(--gold);font-family:"Noto Sans KR",sans-serif;font-size:15px;font-weight:900;letter-spacing:.08em;margin-right:10px;vertical-align:2px}
+.art-body h3{font-size:17.5px;font-weight:800;color:var(--forest);margin:26px 0 8px}
+.takeaways{background:var(--sand);border-radius:12px;padding:24px 28px 10px;margin:30px 0 8px}
+.takeaways .tk-label{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:var(--gold);margin:0 0 12px}
+.takeaways ul{margin:0;padding:0 0 8px;list-style:none}
+.takeaways li{position:relative;padding:0 0 10px 18px;font-size:16px;line-height:1.65}
+.takeaways li::before{content:"";position:absolute;left:0;top:11px;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.tbl-wrap{overflow-x:auto;margin:22px 0 26px;-webkit-overflow-scrolling:touch}
+table.art-table{width:100%;border-collapse:collapse;font-size:15.5px;line-height:1.6;min-width:520px}
+table.art-table th{background:var(--mist);color:var(--forest);font-weight:800;text-align:left;padding:11px 14px;border-top:2px solid var(--forest);border-bottom:1px solid var(--line)}
+table.art-table td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.stat-row{display:flex;flex-wrap:wrap;gap:14px;margin:24px 0 28px}
+.stat-box{flex:1 1 150px;border-top:3px solid var(--gold);padding-top:12px}
+.stat-box .num{font-family:"Noto Serif KR",serif;font-size:29px;font-weight:900;color:var(--forest);line-height:1.15}
+.stat-box .cap{font-size:13.5px;color:var(--muted);line-height:1.55;margin-top:4px}
+.insight{background:var(--mist);border-left:3px solid var(--forest);border-radius:0 12px 12px 0;padding:28px 30px 12px;margin:44px 0 10px}
+.insight .ins-label{font-size:12.5px;font-weight:900;letter-spacing:.18em;color:var(--gold);margin:0}
+.insight .ins-title{font-family:"Noto Serif KR",serif;font-size:20px;font-weight:900;color:var(--ink);margin:6px 0 18px}
+.insight h3{font-size:16.5px;font-weight:800;color:var(--forest);margin:20px 0 6px}
+.insight p{font-size:16px;line-height:1.8;margin:0 0 14px}
+.art-closing{margin:40px 0 6px}
+.art-closing .cl-label{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:var(--gold);margin:0 0 10px}
+.art-closing p{font-size:17px;line-height:1.85;margin:0 0 16px}
+.art-foot{max-width:880px;margin:0 auto;padding:0 20px 46px}
+.art-sources{border-top:1px solid var(--line);margin-top:38px;padding-top:20px;font-size:14px;line-height:1.75;color:var(--muted)}
+.art-sources .src-label{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:var(--ink);margin:0 0 8px}
+.art-sources a{color:var(--forest)}
+.art-note{font-size:13px;color:var(--muted);line-height:1.7;margin-top:14px}
+.art-author{display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);margin-top:30px;padding-top:24px}
+.art-author img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.art-author .au-name{font-weight:800;font-size:16px;color:var(--ink)}
+.art-author .au-bio{font-size:14px;color:var(--muted);line-height:1.65;margin-top:3px}
+.art-related{margin-top:36px}
+.art-related .rel-label{font-size:12.5px;font-weight:900;letter-spacing:.16em;color:var(--ink);margin:0 0 14px}
+.rel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.rel-card{display:block;text-decoration:none;border-top:2px solid var(--forest);padding-top:12px}
+.rel-card .rel-cat{font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--gold)}
+.rel-card .rel-title{font-size:15.5px;font-weight:700;line-height:1.55;color:var(--ink);margin-top:5px}
+.rel-card .rel-date{font-size:12.5px;color:var(--muted);margin-top:5px}
+.art-prevnext{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:14.5px}
+.art-prevnext a{color:var(--forest);font-weight:700;text-decoration:none;max-width:48%}
+.art-prevnext .pn-label{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;color:var(--muted);margin-bottom:4px}
+.art-prevnext .next{margin-left:auto;text-align:right}
+.art-cta{text-align:center;margin-top:44px;background:var(--sand);border-radius:12px;padding:30px 24px}
+.art-cta p{font-size:16.5px;line-height:1.7;margin:0 0 18px;color:var(--ink)}
+.art-cta a{display:inline-block;background:var(--forest);color:#fff;font-weight:800;font-size:16px;padding:14px 38px;border-radius:10px;text-decoration:none}
+.art-cta a:hover{background:var(--gold);color:var(--ink)}
+@media (max-width:640px){
+  .article-wrap{padding:24px 16px 6px}
+  .art-title{font-size:26px}
+  .art-sub{font-size:16px}
+  .art-body{font-size:16px;line-height:1.8}
+  .art-body h2{font-size:19.5px;margin-top:34px}
+  .takeaways{padding:20px 20px 6px}
+  .insight{padding:22px 20px 8px}
+  .rel-grid{grid-template-columns:1fr}
+  .art-foot{padding:0 16px 38px}
+  .stat-box{flex:1 1 42%}
+}
