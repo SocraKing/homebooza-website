@@ -32,13 +32,19 @@ Toronto (Downtown, North York, Etobicoke, Scarborough), Richmond Hill, Markham, 
 - [추천매물](https://homebooza.com/listings.html): 매매·임대·양도 매물 목록 (유형·종류별 필터)
 - [리스팅메뉴](https://homebooza.com/packages.html): GOLD / PREMIUM / ALL-IN-ONE 매도 패키지와 주택구매 서비스
 - [분양소식](https://homebooza.com/precon.html): GTA 신규 분양 프로젝트 정보
-- [부동산소식](https://homebooza.com/news.html): 정책·금리·시장 뉴스 (주 2회)
+- [부동산소식](https://homebooza.com/news.html): 정책·금리·시장 뉴스와 투자 전략 가이드 (정기 발행)
 - [동네 가이드](https://homebooza.com/areas.html): GTA 14개 지역 시세·학교·교통 정보 (TRREB 월별 통계 기반)
-- [소개·문의](https://homebooza.com/about.html): 리얼터 소개, 자주 묻는 질문, 문의 방법
+- [주택구매 비용 계산기](https://homebooza.com/cost-buyer.html): 구매가·다운페이먼트 기준 취득세와 클로징 비용 계산
+- [주택판매 비용 계산기](https://homebooza.com/cost-seller.html): 매도 시 예상 비용과 실수령액 계산
+- [분양주택 비용 계산기](https://homebooza.com/cost-precon.html): 신규 분양 구매 시 세금·비용 계산
+- [소개·문의](https://homebooza.com/about.html): 리얼터 소개, 자주 묻는 질문 26개 (주택구매, 주택판매·리스팅, 신규 분양, 렌트·임대관리, 상업용·투자, 시장·동네가이드, 시세·비용계산, 홈부자·상담 — 8개 카테고리), 문의 방법
 
 ## 자주 묻는 질문 요약
 
 - 한인 리얼터가 필요한 이유: 계약서와 제도(NRST, HST 리베이트, 임대차 규정)를 한국어로 정확히 이해한 상태에서 결정할 수 있기 때문입니다.
+- 다운페이먼트는 주택가격과 모기지 자격에 따라 최소 금액이 달라집니다. 구매 예산을 정하기 전에 모기지 사전승인을 받고, 취득세와 클로징 비용까지 함께 검토하는 것이 좋습니다.
+- 리스팅 패키지(GOLD, PREMIUM, ALL-IN-ONE)는 기본 서비스 구성이며, 매물의 특성과 고객님의 상황에 따라 서비스 항목과 조건을 협의해 맞춤형으로 구성할 수 있습니다.
 - 상업용 부동산도 취급합니다. 주거용 매매가 중심이며 상업용 건물·비즈니스 매매도 함께 합니다.
-- 해외 거주자도 매도·임대관리를 원격으로 맡길 수 있습니다.
+- 상업용 임대에서 TMI란 재산세(Taxes), 건물 관리비(Maintenance), 보험료(Insurance)를 뜻합니다. 기본 임대료 외에 추가되는 비용으로, 포함 항목과 부담 범위는 임대계약에 따라 달라집니다.
+- 해외 거주자도 원격으로 맡길 수 있습니다. 홈부자는 해외 거주 소유주를 위한 원격 계약, 세입자 모집, 임대관리 및 매도 서비스를 제공합니다.
 - 첫 상담은 무료입니다.
