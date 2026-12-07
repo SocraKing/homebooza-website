@@ -158,6 +158,23 @@
 /* 추천매물 데이터 — 기존 사이트 19개 + 현재 매물. 없는 항목은 빈 문자열(카드에 표시 안 함). */
 const LISTINGS = [
  {
+  "slug": "226a-mortimer-ave",
+  "addr": "226A Mortimer Avenue",
+  "city": "Toronto",
+  "type": "sale",
+  "cls": "residential",
+  "status": "For Sale",
+  "price": 1689000,
+  "ptype": "Detached",
+  "beds": "4+1",
+  "baths": "4",
+  "parking": "3",
+  "locker": "",
+  "size": "2,000–2,500",
+  "floor": "",
+  "avail": ""
+ },
+ {
   "slug": "150-alton-cres",
   "addr": "150 Alton Crescent",
   "city": "Vaughan",
@@ -498,7 +515,7 @@ const LISTINGS = [
   "avail": ""
  }
 ];
-const PHOTOS = {"103-broomlands-dr": 12, "115-blue-jays-way-3611": 11, "20-greenfield-ave-202": 9, "30-baseball-pl-1103": 5, "633-bay-st-2421": 9, "80-ellesmere-rd-1": 11, "91-townsgate-dr-805": 12, "98-main-st-kearney": 13, "107-connell-dr": 13, "138-downes-st-1211": 14, "2221-yonge-st-3106": 19, "225-commerce-st-2905": 15, "225-commerce-st-3608": 20, "251-jarvis-st-2102": 15, "55-browning-ave": 20, "71-puccini-dr-24": 13, "7950-bathurst-st-a716": 16, "8-wellesley-st-w": 8};
+const PHOTOS = {"226a-mortimer-ave": 16, "103-broomlands-dr": 12, "115-blue-jays-way-3611": 11, "20-greenfield-ave-202": 9, "30-baseball-pl-1103": 5, "633-bay-st-2421": 9, "80-ellesmere-rd-1": 11, "91-townsgate-dr-805": 12, "98-main-st-kearney": 13, "107-connell-dr": 13, "138-downes-st-1211": 14, "2221-yonge-st-3106": 19, "225-commerce-st-2905": 15, "225-commerce-st-3608": 20, "251-jarvis-st-2102": 15, "55-browning-ave": 20, "71-puccini-dr-24": 13, "7950-bathurst-st-a716": 16, "8-wellesley-st-w": 8};
 const ICONS = {"bed": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M3 18v-6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v6\"/><path d=\"M3 18h18\"/><path d=\"M3 21v-3M21 21v-3\"/><path d=\"M6 10V8a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v2\"/></svg>", "bath": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h16a1 1 0 0 1 1 1 6 6 0 0 1-6 6H9a6 6 0 0 1-6-6 1 1 0 0 1 1-1z\"/><path d=\"M6 12V6a2 2 0 0 1 4 0\"/><path d=\"M7 21l-1 1M17 21l1 1\"/></svg>", "car": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 16l1.5-6A2 2 0 0 1 8.5 8.5h7a2 2 0 0 1 2 1.5L19 16\"/><path d=\"M4 16h16a1 1 0 0 1 1 1v3h-2.5\"/><path d=\"M3 20v-3a1 1 0 0 1 1-1\"/><circle cx=\"7.5\" cy=\"20\" r=\"1.6\"/><circle cx=\"16.5\" cy=\"20\" r=\"1.6\"/><path d=\"M9.1 20h5.8\"/></svg>", "locker": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"4\" y=\"3.5\" width=\"16\" height=\"17\" rx=\"1.5\"/><path d=\"M4 12h16\"/><path d=\"M12 7.5h.01M12 16h.01\"/></svg>", "size": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M9 4H4v5\"/><path d=\"M15 4h5v5\"/><path d=\"M9 20H4v-5\"/><path d=\"M15 20h5v-5\"/><path d=\"M4 4l6 6M20 4l-6 6M4 20l6-6M20 20l-6-6\"/></svg>", "floor": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 3l9 5-9 5-9-5z\"/><path d=\"M3 13l9 5 9-5\"/></svg>", "cal": "<svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"3.5\" y=\"5\" width=\"17\" height=\"16\" rx=\"2\"/><path d=\"M3.5 10h17\"/><path d=\"M8 3v4M16 3v4\"/></svg>"};
 const grid = document.getElementById("listingGrid");
 const emptyMsg = document.getElementById("emptyMsg");
