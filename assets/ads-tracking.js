@@ -14,10 +14,10 @@
   'use strict';
 
   var CONFIG = {
-    GOOGLE_ADS_ID: '',   // 예: 'AW-123456789'
-    VALUATION_LABEL: '', // 무료 홈 밸류에이션 폼 제출 전환 라벨
-    PHONE_LABEL: '',     // 전화 걸기 클릭 전환 라벨
-    EMAIL_LABEL: ''      // 이메일 문의 클릭 전환 라벨
+    GOOGLE_ADS_ID: 'AW-752706557',              // 구글 애즈 전환 태그 ID (계정 411-171-8170, 2026-12-07 발급)
+    VALUATION_LABEL: 'I5E7CM_nqccdEP3H9eYC',    // Website - Valuation Form Submit
+    PHONE_LABEL: 'sFaaCInsq8cdEP3H9eYC',        // Website - Phone Click
+    EMAIL_LABEL: 'DUm_CML1q8cdEP3H9eYC'         // Website - Email Click
   };
 
   try {
