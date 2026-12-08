@@ -107,6 +107,44 @@
 
 <main>
 
+
+<!-- 연말 인사 3D 카드 (시즌 한정 — 2027년 1월 이후 제거 가능) -->
+<style>
+  .hero { position: relative; }
+  #sgSnow { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 2; pointer-events: none; }
+  .hero .wrap { position: relative; z-index: 3; }
+  .sg-scene { perspective: 900px; margin-top: 30px; max-width: 430px; }
+  .sg-card {
+    position: relative; transform-style: preserve-3d; will-change: transform;
+    background: linear-gradient(150deg, rgba(24,46,40,.88), rgba(13,33,30,.92));
+    border: 1px solid rgba(201,154,75,.55); border-radius: 20px;
+    padding: 24px 24px 20px; color: #F6EFE1;
+    box-shadow: 0 24px 48px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.08);
+    overflow: hidden; animation: sgFloat 7s ease-in-out infinite;
+  }
+  .sg-card::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(115deg, transparent 30%, rgba(255,236,190,.14) 48%, transparent 62%);
+    transform: translateX(-120%); animation: sgShine 5.5s ease-in-out infinite;
+  }
+  @keyframes sgFloat { 0%,100% { transform: rotateX(4deg) rotateY(-5deg) translateY(0); } 50% { transform: rotateX(2deg) rotateY(-2deg) translateY(-7px); } }
+  @keyframes sgShine { 0%,55% { transform: translateX(-120%);} 85%,100% { transform: translateX(120%);} }
+  .sg-eyebrow { letter-spacing: 2.5px; font-size: 11px; color: #D9BD86; text-transform: uppercase; transform: translateZ(28px); }
+  .sg-title {
+    font-family: Georgia, "Times New Roman", serif; font-weight: 400; line-height: 1.25;
+    font-size: clamp(24px, 5.6vw, 31px); margin: 8px 0 6px; transform: translateZ(46px);
+    background: linear-gradient(120deg, #F5DFAB, #C99A4B 55%, #E9CE8C);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: #E9CE8C;
+  }
+  .sg-msg { font-size: 14.5px; line-height: 1.65; color: #EDE6D6; margin: 4px 0 14px; transform: translateZ(34px); word-break: keep-all; }
+  .sg-btn {
+    display: inline-block; transform: translateZ(52px); text-decoration: none;
+    background: linear-gradient(135deg, #E7CC94, #CCA866); color: #122725; font-weight: 700;
+    padding: 11px 20px; border-radius: 99px; font-size: 14.5px; box-shadow: 0 8px 20px rgba(217,189,134,.35);
+  }
+  @media (prefers-reduced-motion: reduce) { .sg-card, .sg-card::after { animation: none !important; } }
+</style>
+
 <!-- 히어로 -->
 <div class="hero">
   <div class="hero-slides" aria-hidden="true">
@@ -135,6 +173,63 @@
         <a class="btn gold" href="precon.html">최신 추천 분양</a>
         <a class="btn ghost" href="about.html#contact">문의하기</a>
       </div>
+      <div class="sg-scene" aria-label="연말 인사">
+        <div class="sg-card" id="sgCard">
+          <div class="sg-eyebrow">Season&rsquo;s Greetings · 2026&ndash;2027</div>
+          <div class="sg-title">Merry Christmas<br>&amp; Happy New Year</div>
+          <p class="sg-msg">올 한 해 함께해 주셔서 진심으로 감사합니다.<br>따뜻한 연말 보내시고, 새해에도 건강과 행복이 가득하시길 바랍니다.</p>
+          <a class="sg-btn" href="card.html">연말 인사 카드 열기 &rarr;</a>
+        </div>
+      </div>
+      <script>
+      (function () {
+        var card = document.getElementById('sgCard');
+        if (card && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+          var scene = card.parentElement, raf = null;
+          scene.addEventListener('pointermove', function (e) {
+            var r = scene.getBoundingClientRect();
+            var x = (e.clientX - r.left) / r.width - 0.5;
+            var y = (e.clientY - r.top) / r.height - 0.5;
+            if (raf) cancelAnimationFrame(raf);
+            raf = requestAnimationFrame(function () {
+              card.style.animation = 'none';
+              card.style.transform = 'rotateX(' + (-y * 14) + 'deg) rotateY(' + (x * 16) + 'deg)';
+            });
+          });
+          scene.addEventListener('pointerleave', function () {
+            card.style.transform = '';
+            card.style.animation = '';
+          });
+        }
+        var hero = document.querySelector('.hero');
+        if (hero && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          var cv = document.createElement('canvas');
+          cv.id = 'sgSnow';
+          cv.setAttribute('aria-hidden', 'true');
+          hero.insertBefore(cv, hero.firstChild.nextSibling);
+          var ctx = cv.getContext('2d'), W, H, flakes = [];
+          function size() {
+            W = cv.width = hero.clientWidth; H = cv.height = hero.clientHeight;
+            flakes = Array.from({ length: Math.min(90, Math.floor(W / 12)) }, function () {
+              return { x: Math.random() * W, y: Math.random() * H, r: Math.random() * 2 + 0.8, v: Math.random() * 0.7 + 0.35, drift: Math.random() * 0.6 - 0.3 };
+            });
+          }
+          size(); addEventListener('resize', size);
+          (function loop() {
+            ctx.clearRect(0, 0, W, H);
+            ctx.fillStyle = 'rgba(255,255,255,0.55)';
+            for (var i = 0; i < flakes.length; i++) {
+              var p = flakes[i];
+              p.y += p.v; p.x += p.drift;
+              if (p.y > H) { p.y = -4; p.x = Math.random() * W; }
+              ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+            }
+            requestAnimationFrame(loop);
+          })();
+        }
+      })();
+      </script>
+
     </div>
   </div>
 </div>
