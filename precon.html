@@ -115,21 +115,37 @@
 .p-body h3{margin:6px 0 6px;font-size:17.5px;line-height:1.35}
 .p-body p{margin:0;color:#5E6A63;font-size:14px;line-height:1.55}
 .p-count{color:#5E6A63;font-weight:600;font-size:14px;margin:0 0 4px}
-.hot-banner{position:relative;display:block;overflow:hidden;text-decoration:none;border-radius:18px;margin:6px 0 22px;padding:26px 28px;color:#fff;background:linear-gradient(120deg,#22382E 0%,#2F4A3F 55%,#3D5C4B 100%);border:2px solid #C99A4B;box-shadow:0 10px 28px rgba(47,74,63,.28)}
-.hot-banner::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(233,206,140,.35),transparent);transform:skewX(-18deg);animation:hot-shine 3.2s ease-in-out infinite;pointer-events:none}
-@keyframes hot-shine{0%,55%{left:-80%}85%,100%{left:130%}}
-.hot-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.hot-badge{background:#C99A4B;color:#22382E;font-weight:900;font-size:13px;letter-spacing:.06em;padding:4px 12px;border-radius:999px;animation:hot-pulse 1.6s ease-in-out infinite}
-@keyframes hot-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
-.hot-title{font-size:27px;font-weight:900;line-height:1.25;margin:0}
+.hot-banner{position:relative;display:block;overflow:hidden;text-decoration:none;border-radius:24px;margin:10px 0 30px;padding:52px 44px 46px;color:#fff;text-align:center;background:linear-gradient(100deg,rgba(18,38,29,.94) 0%,rgba(23,54,41,.88) 45%,rgba(90,20,20,.82) 100%),url(assets/precon/m2m-condos-02.jpg) center/cover;border:4px solid #E9CE8C;animation:hot-glow 1.8s ease-in-out infinite}
+@keyframes hot-glow{0%,100%{box-shadow:0 0 0 0 rgba(233,206,140,.55),0 18px 44px rgba(23,54,41,.45)}50%{box-shadow:0 0 34px 8px rgba(233,206,140,.75),0 18px 44px rgba(23,54,41,.45)}}
+.hot-banner::after{content:"";position:absolute;top:0;left:-90%;width:45%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,236,180,.5),transparent);transform:skewX(-18deg);animation:hot-shine 2.4s ease-in-out infinite;pointer-events:none}
+@keyframes hot-shine{0%,45%{left:-90%}80%,100%{left:140%}}
+.hot-badge{display:inline-block;background:#D92323;color:#fff;font-weight:900;font-size:21px;letter-spacing:.14em;padding:8px 26px;border-radius:999px;transform:rotate(-3deg);box-shadow:0 6px 18px rgba(217,35,35,.55);animation:hot-pulse 1.1s ease-in-out infinite}
+@keyframes hot-pulse{0%,100%{transform:rotate(-3deg) scale(1)}50%{transform:rotate(-3deg) scale(1.12)}}
+.hot-title{font-size:clamp(36px,6.5vw,58px);font-weight:900;line-height:1.15;margin:18px 0 6px;text-shadow:0 3px 14px rgba(0,0,0,.55)}
 .hot-title .gold{color:#E9CE8C}
-.hot-sub{margin:8px 0 0;font-size:16.5px;line-height:1.55;color:#F1EBE0}
-.hot-sub b{color:#E9CE8C;font-size:19px}
-.hot-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.hot-keys span{border:1.5px solid rgba(233,206,140,.75);color:#FBFAF7;font-weight:700;font-size:14px;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.07)}
-.hot-cta{display:inline-block;margin-top:18px;background:#C99A4B;color:#22382E;font-weight:900;font-size:16px;padding:11px 24px;border-radius:999px}
-@media(max-width:640px){.hot-banner{padding:22px 20px}.hot-title{font-size:23px}.hot-sub{font-size:15.5px}}
-@media(prefers-reduced-motion:reduce){.hot-banner::after,.hot-badge{animation:none}}
+.hot-project{margin:0;font-size:clamp(19px,3vw,26px);font-weight:800;color:#F1EBE0;text-shadow:0 2px 10px rgba(0,0,0,.5)}
+.hot-amount{margin:10px 0 2px;font-size:clamp(66px,12vw,128px);font-weight:900;line-height:1.02;letter-spacing:-.01em;background:linear-gradient(180deg,#FFF3C4 0%,#E9CE8C 45%,#C99A4B 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 10px rgba(0,0,0,.55))}
+.hot-credit{margin:0;font-size:clamp(24px,4.5vw,38px);font-weight:900;color:#fff;text-shadow:0 3px 12px rgba(0,0,0,.55)}
+.hot-credit .red{background:#D92323;padding:2px 16px;border-radius:10px;white-space:nowrap}
+.hot-keys{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:26px}
+.hot-keys span{background:#FBFAF7;color:#173629;font-weight:900;font-size:clamp(15px,2.4vw,19px);padding:10px 20px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.35)}
+.hot-keys span.deadline{background:#D92323;color:#fff;animation:hot-blink 1.1s steps(2,start) infinite}
+@keyframes hot-blink{50%{background:#8F1414}}
+.hot-cta{display:inline-block;margin-top:30px;background:#D92323;color:#fff;font-weight:900;font-size:clamp(19px,3vw,24px);padding:16px 44px;border-radius:999px;box-shadow:0 10px 26px rgba(217,35,35,.55)}
+@media(max-width:640px){.hot-banner{padding:38px 18px 34px;border-radius:20px}.hot-keys span{padding:9px 15px}}
+@media(prefers-reduced-motion:reduce){.hot-banner,.hot-banner::after,.hot-badge,.hot-keys span.deadline{animation:none}}
+.hot-ribbon{position:absolute;top:34px;right:-58px;transform:rotate(38deg);background:#D92323;color:#fff;font-weight:900;font-size:19px;letter-spacing:.08em;padding:9px 70px;box-shadow:0 6px 18px rgba(0,0,0,.4);z-index:2}
+.hot-sparkle{position:absolute;color:#FFE9A8;font-size:26px;text-shadow:0 0 12px #E9CE8C;animation:hot-twinkle 1.3s ease-in-out infinite;pointer-events:none;z-index:1}
+.hot-sparkle.s1{top:26px;left:6%}.hot-sparkle.s2{top:64px;right:9%;animation-delay:.35s;font-size:20px}.hot-sparkle.s3{bottom:96px;left:10%;animation-delay:.6s;font-size:21px}.hot-sparkle.s4{bottom:130px;right:6%;animation-delay:.15s}
+@keyframes hot-twinkle{0%,100%{opacity:.25;transform:scale(.7) rotate(0deg)}50%{opacity:1;transform:scale(1.25) rotate(25deg)}}
+.hot-cta{animation:hot-cta-pulse 1.2s ease-in-out infinite}
+@keyframes hot-cta-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.hot-ticker{margin:34px -44px -46px;background:#D92323;color:#fff;font-weight:900;font-size:17px;letter-spacing:.04em;padding:11px 0;overflow:hidden;white-space:nowrap}
+.hot-ticker span{display:inline-block;padding-left:100%;animation:hot-scroll 14s linear infinite}
+@keyframes hot-scroll{to{transform:translateX(-100%)}}
+@media(max-width:640px){.hot-ticker{margin:28px -18px -34px;font-size:15px}.hot-ribbon{font-size:15px;top:26px;right:-62px}}
+@media(prefers-reduced-motion:reduce){.hot-sparkle,.hot-cta,.hot-ticker span{animation:none}}
+
 </style>
 <style>.post-list{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid #DDD6C8}.post-list li{margin:7px 0}.post-list a{color:#2F4A3F;font-weight:700;text-decoration:none}.post-list .pdate{color:#5E6A63;font-weight:600;font-size:12.5px;margin-left:6px}</style>
 </head>
@@ -169,11 +185,16 @@
 </div>
 <section id="precon" class="soft" aria-labelledby="precon-h">
   <div class="wrap">
-    <a class="hot-banner" href="precon/m2m-developer-inventory.html" aria-label="지금 핫한 분양소식 — M2M Condos 빌더 보유 유닛 자세히 보기">
-      <div class="hot-top"><span class="hot-badge">HOT</span><p class="hot-title">지금 핫한 분양소식!</p></div>
-      <p class="hot-sub">M2M Condos 빌더 보유 유닛 — 선착순 4개 <b>$70,000 클로징 크레딧</b></p>
-      <div class="hot-keys"><span>12월 31일까지 계약</span><span>HST 리베이트 적용 가격</span><span>주차·락커 포함</span><span>Yonge &amp; Finch</span></div>
+    <a class="hot-banner" href="precon/m2m-developer-inventory.html" aria-label="지금 핫한 분양소식 — M2M Condos 빌더 보유 유닛, 선착순 4개 70,000달러 클로징 크레딧 자세히 보기">
+      <span class="hot-ribbon">선착순 4개</span><span class="hot-sparkle s1">✦</span><span class="hot-sparkle s2">✦</span><span class="hot-sparkle s3">✦</span><span class="hot-sparkle s4">✦</span>
+      <span class="hot-badge">🔥 HOT</span>
+      <p class="hot-title">지금 핫한 <span class="gold">분양소식!</span></p>
+      <p class="hot-project">M2M Condos 빌더 보유 유닛</p>
+      <p class="hot-amount">$70,000</p>
+      <p class="hot-credit">클로징 크레딧 · <span class="red">선착순 단 4개!</span></p>
+      <div class="hot-keys"><span class="deadline">⏰ 12월 31일까지 계약</span><span>HST 리베이트 적용 가격</span><span>주차·락커 포함</span><span>Yonge &amp; Finch</span></div>
       <span class="hot-cta">자세히 보기 →</span>
+      <div class="hot-ticker"><span>선착순 4개 $70,000 클로징 크레딧 ★ 12월 31일까지 계약 ★ HST 리베이트 적용 가격 ★ 주차·락커 포함 ★ Yonge &amp; Finch ★&nbsp;</span></div>
     </a>
     <div class="precon-chips">
       <button type="button" class="on" data-filter="all">전체</button>
