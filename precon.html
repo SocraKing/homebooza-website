@@ -115,6 +115,21 @@
 .p-body h3{margin:6px 0 6px;font-size:17.5px;line-height:1.35}
 .p-body p{margin:0;color:#5E6A63;font-size:14px;line-height:1.55}
 .p-count{color:#5E6A63;font-weight:600;font-size:14px;margin:0 0 4px}
+.hot-banner{position:relative;display:block;overflow:hidden;text-decoration:none;border-radius:18px;margin:6px 0 22px;padding:26px 28px;color:#fff;background:linear-gradient(120deg,#22382E 0%,#2F4A3F 55%,#3D5C4B 100%);border:2px solid #C99A4B;box-shadow:0 10px 28px rgba(47,74,63,.28)}
+.hot-banner::after{content:"";position:absolute;top:0;left:-80%;width:55%;height:100%;background:linear-gradient(105deg,transparent,rgba(233,206,140,.35),transparent);transform:skewX(-18deg);animation:hot-shine 3.2s ease-in-out infinite;pointer-events:none}
+@keyframes hot-shine{0%,55%{left:-80%}85%,100%{left:130%}}
+.hot-top{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.hot-badge{background:#C99A4B;color:#22382E;font-weight:900;font-size:13px;letter-spacing:.06em;padding:4px 12px;border-radius:999px;animation:hot-pulse 1.6s ease-in-out infinite}
+@keyframes hot-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+.hot-title{font-size:27px;font-weight:900;line-height:1.25;margin:0}
+.hot-title .gold{color:#E9CE8C}
+.hot-sub{margin:8px 0 0;font-size:16.5px;line-height:1.55;color:#F1EBE0}
+.hot-sub b{color:#E9CE8C;font-size:19px}
+.hot-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.hot-keys span{border:1.5px solid rgba(233,206,140,.75);color:#FBFAF7;font-weight:700;font-size:14px;padding:6px 13px;border-radius:999px;background:rgba(255,255,255,.07)}
+.hot-cta{display:inline-block;margin-top:18px;background:#C99A4B;color:#22382E;font-weight:900;font-size:16px;padding:11px 24px;border-radius:999px}
+@media(max-width:640px){.hot-banner{padding:22px 20px}.hot-title{font-size:23px}.hot-sub{font-size:15.5px}}
+@media(prefers-reduced-motion:reduce){.hot-banner::after,.hot-badge{animation:none}}
 </style>
 <style>.post-list{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid #DDD6C8}.post-list li{margin:7px 0}.post-list a{color:#2F4A3F;font-weight:700;text-decoration:none}.post-list .pdate{color:#5E6A63;font-weight:600;font-size:12.5px;margin-left:6px}</style>
 </head>
@@ -154,7 +169,12 @@
 </div>
 <section id="precon" class="soft" aria-labelledby="precon-h">
   <div class="wrap">
-    <p class="lead">분양 글은 정해진 양식으로 정리합니다 — 위치부터 문의까지, 번호 순서대로 핵심만 담습니다.</p>
+    <a class="hot-banner" href="precon/m2m-developer-inventory.html" aria-label="지금 핫한 분양소식 — M2M Condos 빌더 보유 유닛 자세히 보기">
+      <div class="hot-top"><span class="hot-badge">HOT</span><p class="hot-title">지금 핫한 분양소식!</p></div>
+      <p class="hot-sub">M2M Condos 빌더 보유 유닛 — 선착순 4개 <b>$70,000 클로징 크레딧</b></p>
+      <div class="hot-keys"><span>12월 31일까지 계약</span><span>HST 리베이트 적용 가격</span><span>주차·락커 포함</span><span>Yonge &amp; Finch</span></div>
+      <span class="hot-cta">자세히 보기 →</span>
+    </a>
     <div class="precon-chips">
       <button type="button" class="on" data-filter="all">전체</button>
       <button type="button" data-filter="condo">콘도</button>
