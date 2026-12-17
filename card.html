@@ -276,6 +276,36 @@
       from { opacity: 0; transform: translateY(16px); }
       to { opacity: 1; transform: none; }
     }
+    .social-row {
+      display: flex;
+      justify-content: center;
+      gap: 28px;
+      margin: 30px 0 6px;
+    }
+    .social-row a {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--ivory);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .social-icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+      transition: transform 0.12s ease;
+    }
+    .social-row a:active .social-icon { transform: scale(0.93); }
+    .social-icon svg { width: 36px; height: 36px; display: block; }
+    .social-home { background: linear-gradient(135deg, #e7cc94, #cca866); border: 1px solid rgba(228, 199, 141, 0.6); }
+    .social-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+    .social-fb { background: #1877F2; }
     @media (prefers-reduced-motion: reduce) {
       * { animation: none !important; transition: none !important; }
     }
@@ -376,6 +406,29 @@
       <button class="btn-full primary" id="share" onclick="shareCard()"></button>
 
       <p class="muted" id="status" aria-live="polite" style="min-height: 22px; margin-top: 10px;"></p>
+
+      <!-- 홈페이지 · 인스타그램 · 페이스북 바로가기 -->
+      <nav class="social-row" aria-label="홈페이지와 SNS 바로가기">
+        <a href="https://homebooza.com" target="_blank" rel="noopener" aria-label="홈부자닷컴 홈페이지">
+          <span class="social-icon social-home">
+            <svg viewBox="0 0 24 24" fill="#122725" aria-hidden="true"><path d="M12 3.2 21 11h-2.6v9.2h-4.9v-6H10.5v6H5.6V11H3z"/></svg>
+          </span>
+          <span id="lblHome">홈페이지</span>
+        </a>
+        <a href="https://www.instagram.com/homebooza.w.justin" target="_blank" rel="noopener" aria-label="인스타그램 @homebooza.w.justin">
+          <span class="social-icon social-ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2" aria-hidden="true"><rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4"/><circle cx="12" cy="12" r="4.4"/><circle cx="17.5" cy="6.5" r="1.35" fill="#ffffff" stroke="none"/></svg>
+          </span>
+          <span id="lblIg">인스타그램</span>
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=100010627608814" target="_blank" rel="noopener" aria-label="페이스북">
+          <span class="social-icon social-fb">
+            <svg viewBox="0 0 24 24" fill="#ffffff" aria-hidden="true"><path d="M13.6 21.5v-7.4h2.5l.4-2.9h-2.9V9.3c0-.84.24-1.41 1.44-1.41h1.54V5.29c-.27-.04-1.18-.12-2.24-.12-2.22 0-3.74 1.36-3.74 3.85v2.18H8.1v2.9h2.45v7.4z"/></svg>
+          </span>
+          <span id="lblFb">페이스북</span>
+        </a>
+      </nav>
+
       <small style="margin-top: 24px;">SEASON’S GREETINGS · JUSTIN SEO</small>
     </section>
   </main>
@@ -470,6 +523,9 @@
 
       $('fireworks').textContent = lang === 'ko' ? '축하 폭죽 발사' : 'Confetti Blast';
       $('copy').textContent = lang === 'ko' ? '링크 복사' : 'Copy Link';
+      $('lblHome').textContent = lang === 'ko' ? '홈페이지' : 'Website';
+      $('lblIg').textContent = lang === 'ko' ? '인스타그램' : 'Instagram';
+      $('lblFb').textContent = lang === 'ko' ? '페이스북' : 'Facebook';
       $('fortuneIcon').textContent = '🔮';
       if (opened) initFoil();
     }
