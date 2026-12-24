@@ -606,3 +606,21 @@ section .lead + .lead{margin-top:-22px;margin-bottom:36px}
 
 /* 부동산소식 포스트 목록 (2026-12-03) */
 .post-list{list-style:none;margin:12px 0 0;padding:10px 0 0;border-top:1px solid var(--line)} .post-list li{margin:7px 0} .post-list a{color:var(--forest);font-weight:700;text-decoration:none} .post-list a:hover{text-decoration:underline} .post-list .pdate{color:var(--muted);font-weight:600;font-size:12.5px;margin-left:6px}
+
+/* ===== 모바일 헤더 통일 (2026-12-23 Justin) — 한글/영문 동일 구조, 영문 확정 디자인 기준 =====
+   흰 로고줄 + 로고 옆 작은 한국어/EN 스위치, 진한 녹색 메뉴바 4x2,
+   무료 홈 밸류에이션 버튼 작게 히어로 경계에 걸침, 스크롤 따라오지 않음(non-sticky).
+   body 접두사로 영문 페이지 인라인 스타일보다 우선 적용. */
+@media (max-width:860px){
+  body header.site{position:static;top:auto}
+  body header.site .wrap{gap:3px 8px;padding-top:5px;padding-bottom:0;flex-wrap:wrap;align-items:center}
+  body header.site .brand{order:1;flex:none;font-size:16.5px;line-height:1.15}
+  body header.site .brand small{font-size:10px;line-height:1.2}
+  body header.site .lang-toggle{order:2;margin-left:auto;font-size:11.5px;padding:2px;border-width:1px}
+  body header.site .lang-toggle a{padding:3px 8px;line-height:1.15}
+  body header.site nav.main{order:3;flex-basis:calc(100% + 40px);display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:4px -20px 0;padding:0;background:#1F3329;justify-content:stretch}
+  body header.site nav.main a{display:flex;align-items:center;justify-content:center;background:#2F4A3F;color:#F6EFE1;font-size:13px;font-weight:700;padding:5px 2px;line-height:1.2;border:0;border-radius:0;white-space:nowrap;text-align:center;letter-spacing:0}
+  body header.site nav.main a:hover{color:#E9CE8C;text-decoration:none}
+  body header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px;min-height:32px;padding:5px 12px;font-size:12.5px;position:relative;z-index:60;box-shadow:0 8px 18px rgba(18,39,37,.28);width:auto;min-width:0;white-space:nowrap}
+  body .hero{padding-top:32px}
+}
