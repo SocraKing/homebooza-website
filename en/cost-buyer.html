@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Ads conversion tracking — ID and label are set in ../assets/ads-tracking.js -->
+<script src="../assets/ads-tracking.js" defer></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buying a Home: Taxes and Closing Costs Calculator | Justin Seo · Toronto &amp; GTA</title>
+<meta name="description" content="Estimate Ontario and Toronto land transfer tax and closing costs when buying in Toronto and the GTA. Enter the purchase price to see the cash needed at closing.">
+<link rel="canonical" href="https://homebooza.com/en/cost-buyer.html">
+<link rel="alternate" hreflang="ko" href="https://homebooza.com/cost-buyer.html">
+<link rel="alternate" hreflang="en" href="https://homebooza.com/en/cost-buyer.html">
+<link rel="alternate" hreflang="x-default" href="https://homebooza.com/cost-buyer.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Buying a Home: Taxes and Closing Costs Calculator | Justin Seo · Toronto &amp; GTA">
+<meta property="og:description" content="Estimate Ontario and Toronto land transfer tax and closing costs when buying in Toronto and the GTA. Enter the purchase price to see the cash needed at closing.">
+<meta property="og:url" content="https://homebooza.com/en/cost-buyer.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css?v=20261201-9">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Justin Seo",
+  "url": "https://homebooza.com/en/",
+  "email": "socratang@gmail.com",
+  "telephone": "+1-647-979-6352",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "#30-180 Steeles Ave W",
+    "addressLocality": "Thornhill",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+  },
+  "areaServed": ["Toronto", "GTA", "North York", "Richmond Hill", "Markham", "Oakville"],
+  "knowsLanguage": ["ko", "en"],
+  "knowsAbout": ["Residential Real Estate Resale", "Pre-construction Condos", "Commercial Real Estate", "Business Sales", "Property Leasing and Management"],
+  "award": "Platinum Club Award (2021, 2022, 2024, 2025, 2026)",
+  "memberOf": { "@type": "Organization", "name": "Home Standards Brickstone Realty" }
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://homebooza.com/en/"},
+{"@type":"ListItem","position":2,"name":"Featured Listings","item":"https://homebooza.com/en/listings.html"},
+{"@type":"ListItem","position":3,"name":"Buying a Home: Taxes and Closing Costs","item":"https://homebooza.com/en/cost-buyer.html"}]}
+</script>
+
+<style>
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(38,48,43,.07)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.calc-field label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.calc-field input,.calc-field select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;font-weight:700;color:var(--ink);background:var(--paper);font-family:inherit;box-sizing:border-box}
+.calc-field input:focus,.calc-field select:focus{outline:none;border-color:var(--honey)}
+.calc-check{display:flex;align-items:center;gap:9px;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;font-weight:700;cursor:pointer;color:var(--ink)}
+.calc-check input{width:18px;height:18px;accent-color:#2F4A3F;flex:none}
+table.calc{width:100%;border-collapse:collapse;margin-top:20px}
+table.calc th.step{background:#E6EDE7;color:#2F4A3F;text-align:left;font-size:14.5px;font-weight:900;padding:10px 14px}
+table.calc td{padding:11px 14px;border-bottom:1px dashed #DDD6C8;font-size:15px;vertical-align:top}
+table.calc td.amt{text-align:right;font-weight:800;white-space:nowrap;color:#26302B}
+table.calc td .why{display:block;font-size:12.5px;color:#5E6A63;font-weight:400;margin-top:2px;line-height:1.45}
+table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid #DDD6C8;background:#FBFAF7}
+.calc-total{background:#F1EBE0;color:#26302B;border:1px solid #DDD6C8;border-radius:14px;padding:16px 22px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.calc-total .t-label{font-size:14.5px;font-weight:700;color:#5E6A63}
+.calc-total .t-amt{font-family:"Noto Serif KR",serif;font-size:24px;font-weight:900;color:#2F4A3F;white-space:nowrap}
+table.calc tr.keytotal td{background:#2F4A3F;color:#fff;font-weight:900;font-size:16.5px;padding:14px;border-bottom:none}
+table.calc tr.keytotal td.amt{color:#E9CE8C;font-size:19px}
+.calc-cash{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.calc-cash .chip{background:#FBF6EA;border:1px solid #E4D5AE;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;color:#2F4A3F}
+.calc-note{font-size:13px;color:#5E6A63;line-height:1.65}
+.cost-points{list-style:none;margin:0;padding:0}
+.cost-points li{padding:9px 0 9px 26px;position:relative;border-top:1px dashed #DDD6C8;font-size:15px;color:#3A4A42;line-height:1.55}
+.cost-points li:first-child{border-top:0}
+.cost-points li::before{content:"\2713";position:absolute;left:2px;color:#C99A4B;font-weight:900}
+.cost-points li strong{color:#2F4A3F}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-total{padding:14px 16px}.calc-total .t-amt{font-size:21px}table.calc td{padding:10px 8px;font-size:14px}table.calc td.amt{font-size:14.5px}table.calc th.step{padding:9px 10px;font-size:13.5px}.calc-card{padding:18px 14px}.calc-check{font-size:14px;padding:11px 12px}.cost-points li{font-size:14.5px}.calc-cash .chip{font-size:12.5px;padding:7px 13px}}
+</style>
+<style>
+.lang-toggle{display:inline-flex;align-items:center;gap:2px;background:#2F4A3F;border:1.5px solid #C99A4B;border-radius:99px;padding:3px;font-size:14px;font-weight:700;white-space:nowrap}
+.lang-toggle a{color:#EDE6D6;text-decoration:none;padding:5px 14px;border-radius:99px;line-height:1.2}
+.lang-toggle a.on{background:#C99A4B;color:#122725}
+.lang-toggle a:not(.on):hover{color:#fff}
+@media(max-width:640px){.lang-toggle{font-size:13px}.lang-toggle a{padding:5px 11px}}
+/* EN header compact (2026-12-23 Justin): toggle + valuation button on same line, smaller menu section; award identical to Korean */
+header.site .wrap{gap:10px;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap}
+header.site nav.main{gap:11px;flex-wrap:nowrap}
+header.site nav.main a{font-size:14px;white-space:nowrap}
+header.site .lang-toggle{flex:none}
+header.site .lang-toggle a{padding:4px 9px}
+header.site .btn.gold{flex:none;min-height:42px;padding:8px 13px;font-size:14px;white-space:nowrap}
+.award-banner{display:inline-flex;align-items:center;gap:17px;margin-bottom:38px}
+.award-banner .award-emblem{color:#D9B877;display:flex;align-items:center;flex:none}
+.award-banner .award-emblem svg{width:64px;height:64px}
+.award-banner .award-txt{display:flex;flex-direction:column;text-align:left}
+.award-banner .award-txt strong{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:700;letter-spacing:.18em;line-height:1.25;padding-bottom:9px;border-bottom:1px solid transparent;border-image:linear-gradient(90deg,#E3BC72 0%,rgba(201,154,75,.45) 55%,rgba(201,154,75,.06) 100%) 1;background:linear-gradient(100deg,#F1DCA8,#D9B877 75%,#E9CE8C);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#E3BC72}
+.award-banner .award-sub{padding-top:8px;font-size:13px;font-weight:600;letter-spacing:.3em;color:#D8C491}
+@media(max-width:1100px){
+header.site .wrap{flex-wrap:wrap}
+header.site nav.main{order:3;flex-basis:100%;justify-content:center}
+header.site .lang-toggle{margin-left:auto}
+}
+@media(max-width:860px){
+/* EN mobile header slim redesign (2026-12-23 Justin): small toggle beside logo, tight menu, small valuation button straddling hero edge */
+header.site .wrap{gap:3px 8px;padding-top:5px;padding-bottom:0;flex-wrap:wrap;align-items:center}
+header.site .brand{order:1;flex:none;font-size:16.5px;line-height:1.15}
+header.site .brand small{font-size:10px;line-height:1.2}
+header.site .lang-toggle{order:2;margin-left:auto;font-size:11.5px;padding:2px;border-width:1px}
+header.site .lang-toggle a{padding:3px 8px;line-height:1.15}
+header.site nav.main{order:3;flex-basis:calc(100% + 40px);display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:4px -20px 0;padding:0;background:#1F3329}
+header.site nav.main a{display:flex;align-items:center;justify-content:center;background:#2F4A3F;color:#F6EFE1;font-size:13px;font-weight:700;padding:5px 2px;line-height:1.2;border:0;border-radius:0;white-space:nowrap;text-align:center}
+header.site nav.main a:hover{color:#E9CE8C}
+header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px;min-height:32px;padding:5px 12px;font-size:12.5px;position:relative;z-index:60;box-shadow:0 8px 18px rgba(18,39,37,.28)}
+.hero{padding-top:32px}
+}
+@media(max-width:640px){
+.award-banner{gap:12px;margin-bottom:30px}
+.award-banner .award-emblem svg{width:48px;height:48px}
+.award-banner .award-txt strong{font-size:15.5px;letter-spacing:.11em;padding-bottom:7px}
+.award-banner .award-sub{font-size:11px;letter-spacing:.17em;padding-top:6px}
+}
+@media(max-width:640px){.pkg-teaser,.cat-card{min-width:0}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>Toronto &amp; GTA Realtor — service in English &amp; Korean</span>
+    <span>Call: <a href="tel:+16479796352">647-979-6352</a> · <a href="mailto:socratang@gmail.com">socratang@gmail.com</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">homebooza.com<small>Justin Seo · Toronto-GTA Realtor</small></a>
+    <nav class="main" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Listings</a>
+      <a href="packages.html">Packages</a>
+      <a href="precon.html">Pre-Con</a>
+      <a href="news.html">Market News</a>
+      <a href="areas.html">Areas</a>
+      <a href="about.html">About Me</a>
+      <a href="about.html#contact">Contact</a>
+    </nav>
+    <span class="lang-toggle" aria-label="Language"><a href="../cost-buyer.html" hreflang="ko">한국어</a><a href="cost-buyer.html" class="on" aria-current="true">EN</a></span>
+    <a class="btn gold" href="index.html#valuation" style="min-width:0;padding-left:22px;padding-right:22px">Free Home Valuation</a>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Taxes and Costs When Buying a Home</h1>
+  </div>
+</div>
+<section aria-labelledby="buyer-calc-h">
+  <div class="wrap">
+    <p class="pkg-intro">Enter the purchase price, and the cash required at closing is calculated automatically.</p>
+    <p class="pkg-txt">The purchase price is only part of the cost. Land transfer tax and other closing costs are due on top of it. In Toronto, buyers often need roughly an extra 3–5% of the price. The itemized breakdown is below.</p>
+    <div class="calc-card" style="margin-top:20px">
+      <h2 id="buyer-calc-h" style="font-size:22px;margin-bottom:16px">Buyer Closing Cost Calculator</h2>
+      <div class="calc-grid">
+        <div class="calc-field"><label for="b-price">Purchase price ($)</label><input id="b-price" type="text" inputmode="numeric" value="800,000"></div>
+        <div class="calc-field"><label for="b-loc">Location</label><select id="b-loc"><option value="toronto" selected>Toronto</option><option value="gta">GTA · Elsewhere in Ontario</option></select></div>
+        <div class="calc-field"><label for="b-type">Property type</label><select id="b-type"><option value="condo" selected>Condo</option><option value="freehold">Freehold (house or townhouse)</option></select></div>
+        <div class="calc-field"><label for="b-down">Down payment (%)</label><input id="b-down" type="number" value="20" min="5" max="100"></div>
+        <div class="calc-field"><label for="b-legal">Legal fees ($, adjustable)</label><input id="b-legal" type="text" inputmode="numeric" value="2,000"></div>
+        <div class="calc-field"><label for="b-title">Title insurance ($, adjustable)</label><input id="b-title" type="text" inputmode="numeric" value="500"></div>
+        <div class="calc-field"><label for="b-moving">Moving costs ($, adjustable)</label><input id="b-moving" type="text" inputmode="numeric" value="1,000"></div>
+        <label class="calc-check"><input type="checkbox" id="b-first"> I am a first-time home buyer</label>
+        <label class="calc-check"><input type="checkbox" id="b-insp" checked> I will get a home inspection</label>
+        <label class="calc-check"><input type="checkbox" id="b-nrst"> I am a foreign non-resident (NRST 25%)</label>
+      </div>
+      <table class="calc" aria-label="Itemized buyer closing costs">
+        <tr><th class="step" colspan="2">Step 1 · Costs after signing</th></tr>
+        <tr><td>Home inspection<span class="why">A professional review of the home’s condition — often skipped for condos</span></td><td class="amt" id="b-r-insp"></td></tr>
+        <tr><td>Appraisal fee<span class="why">Charged when the bank confirms the property’s value for the mortgage — sometimes covered by the bank</span></td><td class="amt" id="b-r-appr"></td></tr>
+        <tr><th class="step" colspan="2">Step 2 · Costs on closing day</th></tr>
+        <tr><td>Ontario land transfer tax<span class="why">Graduated rates: 0.5% up to $55,000, 1% up to $250,000, 1.5% up to $400,000, 2% up to $2,000,000, and 2.5% above that</span></td><td class="amt" id="b-r-ltton"></td></tr>
+        <tr><td>Toronto land transfer tax (municipal)<span class="why">Toronto properties only, in addition to the provincial land transfer tax</span></td><td class="amt" id="b-r-lttto"></td></tr>
+        <tr><td>Toronto land transfer tax administration fee<span class="why">$102.56 + HST, charged once per Toronto transaction</span></td><td class="amt" id="b-r-admin"></td></tr>
+        <tr><td>Land transfer tax rebate (first-time buyer)<span class="why">Up to $4,000 from Ontario plus up to $4,475 from Toronto — up to $8,475 back in total</span></td><td class="amt" id="b-r-rebate"></td></tr>
+        <tr><td>Non-Resident Speculation Tax (NRST)<span class="why">25% of the purchase price for foreign non-resident buyers — only if it applies to you</span></td><td class="amt" id="b-r-nrst"></td></tr>
+        <tr><td>PST on mortgage insurance premium<span class="why">With less than 20% down, 8% of the CMHC premium (which is added to the mortgage) is due in cash at closing</span></td><td class="amt" id="b-r-pst"></td></tr>
+        <tr><td>Legal fees<span class="why">Legal fee plus disbursements; typically $1,800–$2,500</span></td><td class="amt" id="b-r-legal"></td></tr>
+        <tr><td>Registration fees<span class="why">Title transfer and mortgage registration, about $80 each</span></td><td class="amt" id="b-r-reg"></td></tr>
+        <tr><td>Title insurance<span class="why">A one-time policy covering title defects, fraud and related risks</span></td><td class="amt" id="b-r-title"></td></tr>
+        <tr><td>Status certificate<span class="why">Condo corporation records and financials — $100 + HST</span></td><td class="amt" id="b-r-status"></td></tr>
+        <tr><td>Moving costs<span class="why">Varies with distance and volume; typically $1,000–$3,000 with a professional mover</span></td><td class="amt" id="b-r-moving"></td></tr>
+        <tr class="keytotal"><td>Total closing costs</td><td class="amt" id="b-r-subtotal"></td></tr>
+      </table>
+      <div class="calc-total"><span class="t-label">Cash needed on closing day (down payment + closing costs)</span><span class="t-amt" id="b-r-total"></span></div>
+      <div class="calc-cash">
+        <span class="chip">Down payment <b id="b-r-down"></b></span>
+        <span class="chip">Closing costs <b id="b-r-costs"></b></span>
+        <span class="chip">Mortgage amount <b id="b-r-mort"></b></span>
+        <span class="chip" id="b-chip-cmhc">CMHC premium (added to mortgage) <b id="b-r-cmhc"></b></span>
+      </div>
+      <p class="calc-note" style="margin-top:14px">Property tax and utility adjustments are split with the seller as of the closing date, so they vary by property. Budget separately for utility set-up and deposits.</p>
+      <p class="calc-note" style="margin-top:6px">These estimates may vary depending on the property type, transaction details, and your lawyer’s and bank’s requirements.</p>
+    </div>
+  </div>
+</section>
+<section class="soft" aria-labelledby="buyer-points-h">
+  <div class="wrap">
+    <h2 id="buyer-points-h">Key Points to Know</h2>
+    <ul class="cost-points">
+      <li><strong>In Toronto, land transfer tax is paid twice.</strong> The City of Toronto tax is added on top of the Ontario tax, making the total roughly double what buyers pay in other GTA cities.</li>
+      <li><strong>First-time buyers can claim up to $8,475 back.</strong> That is $4,000 from Ontario plus $4,475 from Toronto — and you must never have owned a home anywhere in the world.</li>
+      <li><strong>20% down is the key threshold.</strong> Below 20%, mortgage insurance is mandatory. The premium is added to your mortgage, but the 8% PST on that premium is due in cash at closing.</li>
+      <li><strong>Resale homes carry no HST.</strong> The 13% HST applies to new pre-construction homes only. See the pre-construction calculator for those costs.</li>
+      <li><strong>Keep a cash buffer.</strong> With adjustments and moving costs, it is prudent to set aside an extra 1–2% of the price.</li>
+    </ul>
+  </div>
+</section>
+<script>
+
+function fmt(n){var s=Math.round(Math.abs(n)).toLocaleString('en-CA');return (n<0?'-$':'$')+s;}
+function num(id){var el=document.getElementById(id);if(!el)return 0;var v=parseFloat(String(el.value).replace(/[^0-9.]/g,''));return isNaN(v)?0:v;}
+function chk(id){var el=document.getElementById(id);return el?el.checked:false;}
+function setAmt(id,v){var el=document.getElementById(id);if(el)el.textContent=fmt(v);}
+function lttON(p){var b=[[55000,.005],[250000,.01],[400000,.015],[2000000,.02],[Infinity,.025]],t=0,prev=0;for(var i=0;i<b.length;i++){if(p>prev){t+= (Math.min(p,b[i][0])-prev)*b[i][1];prev=b[i][0];}else break;}return t;}
+function lttTO(p){var b=[[55000,.005],[250000,.01],[400000,.015],[2000000,.02],[3000000,.025],[4000000,.044],[5000000,.0545],[10000000,.065],[20000000,.0755],[Infinity,.086]],t=0,prev=0;for(var i=0;i<b.length;i++){if(p>prev){t+=(Math.min(p,b[i][0])-prev)*b[i][1];prev=b[i][0];}else break;}return t;}
+function bind(ids,fn){ids.forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('input',fn);el.addEventListener('change',fn);}});fn();}
+
+function calcBuyer(){
+  var price=num('b-price'), tor=document.getElementById('b-loc').value==='toronto',
+      condo=document.getElementById('b-type').value==='condo',
+      first=chk('b-first'), downPct=Math.min(100,Math.max(0,num('b-down')));
+  var lttOn=lttON(price), lttTo=tor?lttTO(price):0;
+  var rebate=first?Math.min(lttOn,4000)+(tor?Math.min(lttTo,4475):0):0;
+  var admin=tor?115.89:0, nrst=chk('b-nrst')?price*0.25:0;
+  var down=price*downPct/100, mort=price-down, ltv=price>0?mort/price:0, cmhc=0;
+  if(ltv>0.95){ltv=0.95;}
+  if(mort>0&&ltv>0.80){var r=ltv>0.90?0.04:(ltv>0.85?0.031:0.028);cmhc=mort*r;}
+  var pst=cmhc*0.08;
+  var insp=chk('b-insp')?450:0, appr=350, legal=num('b-legal'), title=num('b-title'), moving=num('b-moving'),
+      reg=160, status=condo?113:0;
+  var costs=insp+appr+lttOn+lttTo+admin-rebate+nrst+pst+legal+reg+title+status+moving;
+  setAmt('b-r-insp',insp); setAmt('b-r-appr',appr);
+  setAmt('b-r-ltton',lttOn); setAmt('b-r-lttto',lttTo); setAmt('b-r-admin',admin);
+  setAmt('b-r-rebate',-rebate); setAmt('b-r-nrst',nrst); setAmt('b-r-pst',pst);
+  setAmt('b-r-legal',legal); setAmt('b-r-reg',reg); setAmt('b-r-title',title); setAmt('b-r-status',status); setAmt('b-r-moving',moving);
+  setAmt('b-r-subtotal',costs); setAmt('b-r-total',down+costs);
+  setAmt('b-r-down',down); setAmt('b-r-costs',costs); setAmt('b-r-mort',mort+cmhc); setAmt('b-r-cmhc',cmhc);
+  document.getElementById('b-chip-cmhc').style.display=cmhc>0?'':'none';
+}
+bind(['b-price','b-loc','b-type','b-down','b-legal','b-title','b-moving','b-first','b-insp','b-nrst'],calcBuyer);
+</script>
+
+<section class="soft" aria-label="Contact">
+  <div class="wrap">
+    <h2>Get an Exact Estimate for Your Situation</h2>
+    <p class="pkg-intro">Share the price and your situation, and I will prepare an accurate estimate, including any land transfer tax rebate you qualify for.</p>
+    <p class="pkg-txt">Actual amounts vary by property and contract terms. Consultations are free, in English or Korean.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+      <a class="btn" href="about.html#contact">Contact Justin</a>
+      <a class="btn gold" href="https://open.kakao.com/o/sI04n0Yi" target="_blank" rel="noopener">KakaoTalk Consultation</a>
+    </div>
+    <p class="calc-note" style="margin-top:22px">This calculator provides estimates based on published Ontario, City of Toronto, CMHC and CRA information as of December 2026. Actual costs vary with contract terms and personal circumstances, so please confirm the figures with your lawyer and tax professional before closing.</p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Justin Seo</h4>
+        <p>Real Estate Salesperson<br>Home Standards Brickstone Realty</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <a href="listings.html">Listings</a>
+        <a href="packages.html">Packages</a>
+        <a href="precon.html">Pre-Con</a>
+        <a href="news.html">Market News</a>
+        <a href="areas.html">Areas</a>
+        <a href="index.html#valuation">Free Valuation</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:socratang@gmail.com">socratang@gmail.com</a>
+        <a href="tel:+16479796352">Cel 647-979-6352</a>
+        <a href="tel:+19057710885">Office 905-771-0885</a>
+        <p>Toronto &amp; the GTA · English &amp; Korean</p>
+      </div>
+    </div>
+    <p class="legal">© 2026 Justin Seo · homebooza.com — Listing information is as of the posting date; final terms are set in the contract.</p>
+    <p class="legal">The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by The Canadian Real Estate Association (CREA) and identify the quality of services provided by real estate professionals who are members of CREA. The trademarks REALTOR®, REALTORS® and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA.</p>
+  </div>
+</footer>
+
+<div class="float-nav">
+  <button type="button" class="fn-back" aria-label="Go back" title="Go back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="fn-top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
+</div>
+<script>
+(function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
+</script>
+</body>
+</html>

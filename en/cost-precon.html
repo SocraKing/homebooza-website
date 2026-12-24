@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Ads conversion tracking — ID and label are set in ../assets/ads-tracking.js -->
+<script src="../assets/ads-tracking.js" defer></script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Buying Pre-Construction: Taxes and Closing Costs Calculator | Justin Seo · Toronto &amp; GTA</title>
+<meta name="description" content="Estimate pre-construction closing costs in Toronto and the GTA: HST and rebates up to $130,000, development charges, interim occupancy costs and land transfer tax, step by step.">
+<link rel="canonical" href="https://homebooza.com/en/cost-precon.html">
+<link rel="alternate" hreflang="ko" href="https://homebooza.com/cost-precon.html">
+<link rel="alternate" hreflang="en" href="https://homebooza.com/en/cost-precon.html">
+<link rel="alternate" hreflang="x-default" href="https://homebooza.com/cost-precon.html">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Buying Pre-Construction: Taxes and Closing Costs Calculator | Justin Seo · Toronto &amp; GTA">
+<meta property="og:description" content="Estimate pre-construction closing costs in Toronto and the GTA: HST and rebates up to $130,000, development charges, interim occupancy costs and land transfer tax, step by step.">
+<meta property="og:url" content="https://homebooza.com/en/cost-precon.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/styles.css?v=20261201-9">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateAgent",
+  "name": "Justin Seo",
+  "url": "https://homebooza.com/en/",
+  "email": "socratang@gmail.com",
+  "telephone": "+1-647-979-6352",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "#30-180 Steeles Ave W",
+    "addressLocality": "Thornhill",
+    "addressRegion": "ON",
+    "addressCountry": "CA"
+  },
+  "areaServed": ["Toronto", "GTA", "North York", "Richmond Hill", "Markham", "Oakville"],
+  "knowsLanguage": ["ko", "en"],
+  "knowsAbout": ["Residential Real Estate Resale", "Pre-construction Condos", "Commercial Real Estate", "Business Sales", "Property Leasing and Management"],
+  "award": "Platinum Club Award (2021, 2022, 2024, 2025, 2026)",
+  "memberOf": { "@type": "Organization", "name": "Home Standards Brickstone Realty" }
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Home","item":"https://homebooza.com/en/"},
+{"@type":"ListItem","position":2,"name":"Featured Listings","item":"https://homebooza.com/en/listings.html"},
+{"@type":"ListItem","position":3,"name":"Buying Pre-Construction: Taxes and Closing Costs","item":"https://homebooza.com/en/cost-precon.html"}]}
+</script>
+
+<style>
+.calc-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 10px 30px rgba(38,48,43,.07)}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px}
+.calc-field label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin-bottom:6px}
+.calc-field input,.calc-field select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;font-size:16px;font-weight:700;color:var(--ink);background:var(--paper);font-family:inherit;box-sizing:border-box}
+.calc-field input:focus,.calc-field select:focus{outline:none;border-color:var(--honey)}
+.calc-check{display:flex;align-items:center;gap:9px;background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;font-size:14.5px;font-weight:700;cursor:pointer;color:var(--ink)}
+.calc-check input{width:18px;height:18px;accent-color:#2F4A3F;flex:none}
+table.calc{width:100%;border-collapse:collapse;margin-top:20px}
+table.calc th.step{background:#E6EDE7;color:#2F4A3F;text-align:left;font-size:14.5px;font-weight:900;padding:10px 14px}
+table.calc td{padding:11px 14px;border-bottom:1px dashed #DDD6C8;font-size:15px;vertical-align:top}
+table.calc td.amt{text-align:right;font-weight:800;white-space:nowrap;color:#26302B}
+table.calc td .why{display:block;font-size:12.5px;color:#5E6A63;font-weight:400;margin-top:2px;line-height:1.45}
+table.calc tr.subtotal td{font-weight:900;color:#2F4A3F;border-bottom:2px solid #DDD6C8;background:#FBFAF7}
+.calc-total{background:#F1EBE0;color:#26302B;border:1px solid #DDD6C8;border-radius:14px;padding:16px 22px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.calc-total .t-label{font-size:14.5px;font-weight:700;color:#5E6A63}
+.calc-total .t-amt{font-family:"Noto Serif KR",serif;font-size:24px;font-weight:900;color:#2F4A3F;white-space:nowrap}
+table.calc tr.keytotal td{background:#2F4A3F;color:#fff;font-weight:900;font-size:16.5px;padding:14px;border-bottom:none}
+table.calc tr.keytotal td.amt{color:#E9CE8C;font-size:19px}
+.calc-cash{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.calc-cash .chip{background:#FBF6EA;border:1px solid #E4D5AE;border-radius:999px;padding:8px 16px;font-size:13.5px;font-weight:700;color:#2F4A3F}
+.calc-note{font-size:13px;color:#5E6A63;line-height:1.65}
+.cost-points{list-style:none;margin:0;padding:0}
+.cost-points li{padding:9px 0 9px 26px;position:relative;border-top:1px dashed #DDD6C8;font-size:15px;color:#3A4A42;line-height:1.55}
+.cost-points li:first-child{border-top:0}
+.cost-points li::before{content:"\2713";position:absolute;left:2px;color:#C99A4B;font-weight:900}
+.cost-points li strong{color:#2F4A3F}
+@media(max-width:640px){.calc-grid{grid-template-columns:1fr}.calc-total{padding:14px 16px}.calc-total .t-amt{font-size:21px}table.calc td{padding:10px 8px;font-size:14px}table.calc td.amt{font-size:14.5px}table.calc th.step{padding:9px 10px;font-size:13.5px}.calc-card{padding:18px 14px}.calc-check{font-size:14px;padding:11px 12px}.cost-points li{font-size:14.5px}.calc-cash .chip{font-size:12.5px;padding:7px 13px}}
+</style>
+<style>
+.lang-toggle{display:inline-flex;align-items:center;gap:2px;background:#2F4A3F;border:1.5px solid #C99A4B;border-radius:99px;padding:3px;font-size:14px;font-weight:700;white-space:nowrap}
+.lang-toggle a{color:#EDE6D6;text-decoration:none;padding:5px 14px;border-radius:99px;line-height:1.2}
+.lang-toggle a.on{background:#C99A4B;color:#122725}
+.lang-toggle a:not(.on):hover{color:#fff}
+@media(max-width:640px){.lang-toggle{font-size:13px}.lang-toggle a{padding:5px 11px}}
+/* EN header compact (2026-12-23 Justin): toggle + valuation button on same line, smaller menu section; award identical to Korean */
+header.site .wrap{gap:10px;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap}
+header.site nav.main{gap:11px;flex-wrap:nowrap}
+header.site nav.main a{font-size:14px;white-space:nowrap}
+header.site .lang-toggle{flex:none}
+header.site .lang-toggle a{padding:4px 9px}
+header.site .btn.gold{flex:none;min-height:42px;padding:8px 13px;font-size:14px;white-space:nowrap}
+.award-banner{display:inline-flex;align-items:center;gap:17px;margin-bottom:38px}
+.award-banner .award-emblem{color:#D9B877;display:flex;align-items:center;flex:none}
+.award-banner .award-emblem svg{width:64px;height:64px}
+.award-banner .award-txt{display:flex;flex-direction:column;text-align:left}
+.award-banner .award-txt strong{font-family:"Noto Serif KR",serif;font-size:21px;font-weight:700;letter-spacing:.18em;line-height:1.25;padding-bottom:9px;border-bottom:1px solid transparent;border-image:linear-gradient(90deg,#E3BC72 0%,rgba(201,154,75,.45) 55%,rgba(201,154,75,.06) 100%) 1;background:linear-gradient(100deg,#F1DCA8,#D9B877 75%,#E9CE8C);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:#E3BC72}
+.award-banner .award-sub{padding-top:8px;font-size:13px;font-weight:600;letter-spacing:.3em;color:#D8C491}
+@media(max-width:1100px){
+header.site .wrap{flex-wrap:wrap}
+header.site nav.main{order:3;flex-basis:100%;justify-content:center}
+header.site .lang-toggle{margin-left:auto}
+}
+@media(max-width:860px){
+/* EN mobile header slim redesign (2026-12-23 Justin): small toggle beside logo, tight menu, small valuation button straddling hero edge */
+header.site .wrap{gap:3px 8px;padding-top:5px;padding-bottom:0;flex-wrap:wrap;align-items:center}
+header.site .brand{order:1;flex:none;font-size:16.5px;line-height:1.15}
+header.site .brand small{font-size:10px;line-height:1.2}
+header.site .lang-toggle{order:2;margin-left:auto;font-size:11.5px;padding:2px;border-width:1px}
+header.site .lang-toggle a{padding:3px 8px;line-height:1.15}
+header.site nav.main{order:3;flex-basis:calc(100% + 40px);display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin:4px -20px 0;padding:0;background:#1F3329}
+header.site nav.main a{display:flex;align-items:center;justify-content:center;background:#2F4A3F;color:#F6EFE1;font-size:13px;font-weight:700;padding:5px 2px;line-height:1.2;border:0;border-radius:0;white-space:nowrap;text-align:center}
+header.site nav.main a:hover{color:#E9CE8C}
+header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px;min-height:32px;padding:5px 12px;font-size:12.5px;position:relative;z-index:60;box-shadow:0 8px 18px rgba(18,39,37,.28)}
+.hero{padding-top:32px}
+}
+@media(max-width:640px){
+.award-banner{gap:12px;margin-bottom:30px}
+.award-banner .award-emblem svg{width:48px;height:48px}
+.award-banner .award-txt strong{font-size:15.5px;letter-spacing:.11em;padding-bottom:7px}
+.award-banner .award-sub{font-size:11px;letter-spacing:.17em;padding-top:6px}
+}
+@media(max-width:640px){.pkg-teaser,.cat-card{min-width:0}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <div class="wrap">
+    <span>Toronto &amp; GTA Realtor — service in English &amp; Korean</span>
+    <span>Call: <a href="tel:+16479796352">647-979-6352</a> · <a href="mailto:socratang@gmail.com">socratang@gmail.com</a></span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="index.html">homebooza.com<small>Justin Seo · Toronto-GTA Realtor</small></a>
+    <nav class="main" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="listings.html">Listings</a>
+      <a href="packages.html">Packages</a>
+      <a href="precon.html">Pre-Con</a>
+      <a href="news.html">Market News</a>
+      <a href="areas.html">Areas</a>
+      <a href="about.html">About Me</a>
+      <a href="about.html#contact">Contact</a>
+    </nav>
+    <span class="lang-toggle" aria-label="Language"><a href="../cost-precon.html" hreflang="ko">한국어</a><a href="cost-precon.html" class="on" aria-current="true">EN</a></span>
+    <a class="btn gold" href="index.html#valuation" style="min-width:0;padding-left:22px;padding-right:22px">Free Home Valuation</a>
+  </div>
+</header>
+
+<main>
+<div class="page-hero">
+  <div class="wrap">
+    <h1>Taxes and Costs When Buying Pre-Construction</h1>
+  </div>
+</div>
+<section aria-labelledby="precon-calc-h">
+  <div class="wrap">
+    <p class="pkg-intro">Enter the purchase price, and HST, rebates and development charges are calculated step by step.</p>
+    <p class="pkg-txt">Unlike resale homes, pre-construction purchases are subject to HST, plus costs unique to new builds such as interim occupancy fees and development charges. In 2026, however, HST rebates of up to $130,000 are available, so the result depends heavily on whether you qualify.</p>
+    <div class="calc-card" style="margin-top:20px">
+      <h2 id="precon-calc-h" style="font-size:22px;margin-bottom:16px">Pre-Construction Cost Calculator</h2>
+      <div class="calc-grid">
+        <div class="calc-field"><label for="p-price">Purchase price ($)</label><input id="p-price" type="text" inputmode="numeric" value="700,000"></div>
+        <div class="calc-field"><label for="p-loc">Location</label><select id="p-loc"><option value="toronto" selected>Toronto</option><option value="gta">GTA · Elsewhere in Ontario</option></select></div>
+        <div class="calc-field"><label for="p-purpose">Intended use</label><select id="p-purpose"><option value="owner" selected>Owner-occupied</option><option value="rental">Investment (rental)</option></select></div>
+        <div class="calc-field"><label for="p-type">Property type</label><select id="p-type"><option value="condo" selected>Condo</option><option value="freehold">Freehold (house or townhouse)</option></select></div>
+        <div class="calc-field"><label for="p-levies">Estimated development charges and levies ($, capped amount in agreement)</label><input id="p-levies" type="text" inputmode="numeric" value="12,000"></div>
+        <div class="calc-field"><label for="p-deposit">Deposit due before occupancy (%)</label><input id="p-deposit" type="number" value="20" min="0" max="60"></div>
+        <div class="calc-field"><label for="p-legal">Legal fees ($, adjustable)</label><input id="p-legal" type="text" inputmode="numeric" value="2,500"></div>
+        <div class="calc-field"><label for="p-moving">Moving costs ($, adjustable)</label><input id="p-moving" type="text" inputmode="numeric" value="1,500"></div>
+        <div class="calc-field"><label for="p-maint">Estimated monthly condo fees ($, condos only)</label><input id="p-maint" type="text" inputmode="numeric" value="550"></div>
+        <div class="calc-field"><label for="p-months">Interim occupancy period (months, condos only)</label><input id="p-months" type="number" value="4" min="0" max="24"></div>
+        <div class="calc-field"><label for="p-occ-rate">Interim occupancy interest rate (annual %, condos only)</label><input id="p-occ-rate" type="number" value="5" step="0.1" min="0" max="12"></div>
+        <label class="calc-check"><input type="checkbox" id="p-first"> I am a first-time home buyer</label>
+        <label class="calc-check"><input type="checkbox" id="p-enhanced" checked> Agreement signed April 1, 2026–March 31, 2027 (enhanced rebate period)</label>
+      </div>
+      <table class="calc" aria-label="Itemized pre-construction purchase costs">
+        <tr><th class="step" colspan="2">Step 1 · Signing to occupancy</th></tr>
+        <tr><td>Deposit<span class="why">Typically 15–20% of the price, paid in instalments from signing — funds to prepare separately from the totals below</span></td><td class="amt" id="p-r-deposit"></td></tr>
+        <tr id="p-occ-head"><th class="step" colspan="2">Step 2 · Interim occupancy (occupancy fee) — condos only, monthly until final closing</th></tr>
+        <tr id="p-occ-r1"><td>Occupancy fee — interest portion (monthly)<span class="why">Interest on the unpaid balance — a cost, not a principal repayment</span></td><td class="amt" id="p-r-occint"></td></tr>
+        <tr id="p-occ-r2"><td>Occupancy fee — property tax portion (monthly, estimated)<span class="why">Estimated at 0.75% of the purchase price per year</span></td><td class="amt" id="p-r-occtax"></td></tr>
+        <tr id="p-occ-r3"><td>Occupancy fee — condo fee portion (monthly)<span class="why">Based on the project’s estimated condo fees</span></td><td class="amt" id="p-r-occmaint"></td></tr>
+        <tr class="subtotal" id="p-occ-r4"><td>Total interim occupancy cost (full period)</td><td class="amt" id="p-r-occsub"></td></tr>
+        <tr><th class="step" colspan="2">Step 3 · Final closing</th></tr>
+        <tr><td>HST 13%<span class="why">Applies to new pre-construction homes only — 5% federal plus 8% Ontario</span></td><td class="amt" id="p-r-hst"></td></tr>
+        <tr><td>HST rebate<span class="why">Up to $130,000 if you qualify — see the three rebates under “Key Points to Know” below</span></td><td class="amt" id="p-r-rebate"></td></tr>
+        <tr><td>Ontario land transfer tax<span class="why">Due at final closing (registration), at graduated rates</span></td><td class="amt" id="p-r-ltton"></td></tr>
+        <tr><td>Toronto land transfer tax<span class="why">Toronto properties only, in addition to the provincial tax</span></td><td class="amt" id="p-r-lttto"></td></tr>
+        <tr><td>Land transfer tax rebate (first-time buyer)<span class="why">Up to $4,000 from Ontario plus up to $4,475 from Toronto</span></td><td class="amt" id="p-r-lttrebate"></td></tr>
+        <tr id="p-claw-r"><td>Additional reserve for investors (HST rebate repayment)<span class="why">If the owner-occupancy condition is not met, the Ontario new housing rebate (up to $24,000) must be repaid — investors should set this amount aside at closing. As noted below, it can be recovered by applying to the CRA for the rental rebate (NRRP)</span></td><td class="amt" id="p-r-claw"></td></tr>
+        <tr><td>Development charges and levies<span class="why">Development charges, education levies and similar costs passed on by the builder — the cap in your agreement is what counts</span></td><td class="amt" id="p-r-levies"></td></tr>
+        <tr><td>Tarion enrolment fee (+ HST)<span class="why">New home warranty enrolment fee — estimated from the price-band schedule</span></td><td class="amt" id="p-r-tarion"></td></tr>
+        <tr><td>Utility meters and connections<span class="why">Installation and connection of electricity, water and gas meters</span></td><td class="amt" id="p-r-util"></td></tr>
+        <tr id="p-res-r"><td>Condo reserve fund contribution<span class="why">Two months of condo fees paid into the condo corporation’s reserve fund</span></td><td class="amt" id="p-r-reserve"></td></tr>
+        <tr><td>Builder administration fees<span class="why">Builder-side administration, such as deposit handling and construction mortgage discharge</span></td><td class="amt" id="p-r-admin"></td></tr>
+        <tr><td>Legal fees<span class="why">Higher than a resale purchase because of the two stages: interim occupancy and final closing</span></td><td class="amt" id="p-r-legal"></td></tr>
+        <tr id="p-sta-r"><td>Status certificate<span class="why">Condo documents reviewed at final closing — $100 + HST</span></td><td class="amt" id="p-r-status"></td></tr>
+        <tr><td>Moving costs<span class="why">One move at occupancy — varies with distance and volume</span></td><td class="amt" id="p-r-moving"></td></tr>
+        <tr class="keytotal"><td>Total final closing costs</td><td class="amt" id="p-r-closesub"></td></tr>
+      </table>
+      <div class="calc-total"><span class="t-label">Total estimated additional costs (excluding deposit)</span><span class="t-amt" id="p-r-total"></span></div>
+      <div class="calc-cash">
+        <span class="chip">Interim occupancy cost <b id="p-r-chipocc"></b></span>
+        <span class="chip">Final closing costs <b id="p-r-chipclose"></b></span>
+        <span class="chip">Deposit (separate) <b id="p-r-chipdep"></b></span>
+      </div>
+      <div id="p-nrrp-note" style="display:none;background:#F1EBE0;border:1.5px solid #C99A4B;border-radius:12px;padding:14px 16px;margin-top:16px;font-size:15px;line-height:1.7;color:#26302B"><strong>Investors, please note.</strong> The $24,000 above is an additional amount to have ready at closing; it can be recovered by applying to the CRA for the New Residential Rental Property (NRRP) rebate.<br><strong>NRRP conditions</strong> — (1) the home is not owner-occupied and is used for long-term rental (the first occupant is a tenant on a lease of one year or more); (2) apply to the CRA within two years of the transfer of ownership; (3) the rebate amount may vary with the home’s fair market value.</div>
+      <p class="calc-note" style="margin-top:14px">The HST rebate applies when you (or a family member) will live in the home. Investment purchases require a separate review of the NRRP rebate, and a rebate received without qualifying may have to be repaid.</p>
+      <p class="calc-note" style="margin-top:6px">These estimates may vary depending on the property type, transaction details, and your lawyer’s and bank’s requirements.</p>
+    </div>
+  </div>
+</section>
+<section class="soft" aria-labelledby="precon-points-h">
+  <div class="wrap">
+    <h2 id="precon-points-h">Key Points to Know</h2>
+    <ul class="cost-points">
+      <li><strong>There are three HST rebates.</strong> (1) First-time buyer rebate — 5% federal up to $50,000 plus 8% Ontario up to $80,000, for up to $130,000 in total (full amount at $1M or less, phasing down between $1M and $1.5M). (2) Enhanced rebate — for agreements signed April 1, 2026 to March 31, 2027, available to all buyers, up to $130,000. (3) Standard new housing rebate — up to $6,300 federal plus up to $24,000 Ontario, subject to price thresholds.</li>
+      <li><strong>The development charge cap in your agreement is critical.</strong> Without a cap, increases after signing can be passed on to you in full. Since 2026, Toronto and some other municipalities have cut development charges significantly, so confirm whether those reductions apply to your agreement.</li>
+      <li><strong>The occupancy fee is not rent.</strong> It consists of interest, property tax and condo fees, so none of it reduces your principal. The longer the interim occupancy period, the greater the cost.</li>
+      <li><strong>Land transfer tax is due at final closing.</strong> It is paid when the building is registered and title transfers, not when interim occupancy begins.</li>
+      <li><strong>Use the 10-day cooling-off period.</strong> Pre-construction condo buyers may cancel within 10 days of signing; complete your lawyer’s review and negotiate the development charge cap during that window.</li>
+    </ul>
+  </div>
+</section>
+<script>
+
+function fmt(n){var s=Math.round(Math.abs(n)).toLocaleString('en-CA');return (n<0?'-$':'$')+s;}
+function num(id){var el=document.getElementById(id);if(!el)return 0;var v=parseFloat(String(el.value).replace(/[^0-9.]/g,''));return isNaN(v)?0:v;}
+function chk(id){var el=document.getElementById(id);return el?el.checked:false;}
+function setAmt(id,v){var el=document.getElementById(id);if(el)el.textContent=fmt(v);}
+function lttON(p){var b=[[55000,.005],[250000,.01],[400000,.015],[2000000,.02],[Infinity,.025]],t=0,prev=0;for(var i=0;i<b.length;i++){if(p>prev){t+= (Math.min(p,b[i][0])-prev)*b[i][1];prev=b[i][0];}else break;}return t;}
+function lttTO(p){var b=[[55000,.005],[250000,.01],[400000,.015],[2000000,.02],[3000000,.025],[4000000,.044],[5000000,.0545],[10000000,.065],[20000000,.0755],[Infinity,.086]],t=0,prev=0;for(var i=0;i<b.length;i++){if(p>prev){t+=(Math.min(p,b[i][0])-prev)*b[i][1];prev=b[i][0];}else break;}return t;}
+function bind(ids,fn){ids.forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('input',fn);el.addEventListener('change',fn);}});fn();}
+
+function tarion(p){var b=[[50000,385],[100000,430],[150000,490],[200000,545],[250000,605],[300000,660],[350000,715],[400000,775],[450000,830],[500000,885],[550000,945],[600000,1000],[650000,1055],[700000,1115],[750000,1170],[800000,1225],[850000,1285],[900000,1340],[950000,1395],[1000000,1455],[1100000,1565],[1200000,1675],[1300000,1790],[1400000,1900],[1500000,2010],[1750000,2285],[2000000,2565],[2250000,2840],[2500000,3115],[3000000,3670],[4000000,4775],[5000000,5880],[Infinity,6780]];for(var i=0;i<b.length;i++){if(p<=b[i][0])return b[i][1];}return 6780;}
+function hstRebate(price,first,enh){
+  if(enh){
+    if(price<=1000000)return price*0.13;
+    if(price<=1500000)return 130000;
+    if(price<=1850000)return 130000-(price-1500000)*(106000/350000);
+    return 24000;
+  }
+  if(first){
+    var fed=price<=1000000?price*0.05:(price<1500000?50000*(1500000-price)/500000:0);
+    var on;
+    if(price<=1000000)on=price*0.08;
+    else if(price<1350000)on=80000*(1500000-price)/500000;
+    else if(price<1500000)on=Math.max(80000*(1500000-price)/500000,24000);
+    else on=0;
+    return fed+on;
+  }
+  var fedL=price<=350000?Math.min(price*0.018,6300):(price<450000?6300*(450000-price)/100000:0);
+  var onL=price<=400000?Math.min(price*0.06,24000):(price<500000?24000*(500000-price)/100000:0);
+  return fedL+onL;
+}
+function calcPrecon(){
+  var price=num('p-price'), tor=document.getElementById('p-loc').value==='toronto',
+      condo=document.getElementById('p-type').value==='condo',
+      first=chk('p-first'), enh=chk('p-enhanced'), rental=document.getElementById('p-purpose').value==='rental';
+  var maint=num('p-maint'), months=num('p-months'), occRate=num('p-occ-rate'),
+      depPct=num('p-deposit'), levies=num('p-levies'), legal=num('p-legal'), moving=num('p-moving');
+  var dep=price*depPct/100;
+  var unpaid=price-dep;
+  var occInt=condo?unpaid*occRate/100/12:0, occTax=condo?price*0.0075/12:0, occMaint=condo?maint:0;
+  var occSub=(occInt+occTax+occMaint)*months;
+  var hst=price*0.13, reb=hstRebate(price,first,enh);
+  var lttOn=lttON(price), lttTo=tor?lttTO(price):0;
+  var lttReb=first?Math.min(lttOn,4000)+(tor?Math.min(lttTo,4475):0):0;
+  var tar=tarion(price)*1.13, util=1750, reserve=condo?maint*2:0, admin=1000, status=condo?113:0;
+  var claw=rental?24000:0;
+  var closeSub=hst-reb+lttOn+lttTo-lttReb+levies+tar+util+reserve+admin+legal+status+moving+claw;
+  document.getElementById('p-r-deposit').textContent=fmt(dep)+' (separate)';
+  setAmt('p-r-occint',occInt); setAmt('p-r-occtax',occTax); setAmt('p-r-occmaint',occMaint); setAmt('p-r-occsub',occSub);
+  setAmt('p-r-hst',hst); setAmt('p-r-rebate',-reb); setAmt('p-r-ltton',lttOn); setAmt('p-r-lttto',lttTo);
+  setAmt('p-r-lttrebate',-lttReb); setAmt('p-r-claw',claw); setAmt('p-r-levies',levies); setAmt('p-r-tarion',tar); setAmt('p-r-util',util);
+  setAmt('p-r-reserve',reserve); setAmt('p-r-admin',admin); setAmt('p-r-legal',legal); setAmt('p-r-status',status); setAmt('p-r-moving',moving);
+  setAmt('p-r-closesub',closeSub); setAmt('p-r-total',occSub+closeSub);
+  setAmt('p-r-chipocc',occSub); setAmt('p-r-chipclose',closeSub); setAmt('p-r-chipdep',dep);
+  document.getElementById('p-claw-r').style.display=rental?'':'none';
+  document.getElementById('p-nrrp-note').style.display=rental?'block':'none';
+  ['p-occ-head','p-occ-r1','p-occ-r2','p-occ-r3','p-occ-r4','p-res-r','p-sta-r'].forEach(function(id){
+    document.getElementById(id).style.display=condo?'':'none';});
+}
+bind(['p-price','p-loc','p-type','p-purpose','p-levies','p-deposit','p-legal','p-moving','p-maint','p-months','p-occ-rate','p-first','p-enhanced'],calcPrecon);
+</script>
+
+<section class="soft" aria-label="Contact">
+  <div class="wrap">
+    <h2>Get an Exact Estimate for Your Situation</h2>
+    <p class="pkg-intro">Send me the project agreement, and I will confirm the development charge cap and your rebate eligibility before preparing an accurate estimate.</p>
+    <p class="pkg-txt">Actual amounts vary by property and contract terms. Consultations are free, in English or Korean.</p>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px">
+      <a class="btn" href="about.html#contact">Contact Justin</a>
+      <a class="btn gold" href="https://open.kakao.com/o/sI04n0Yi" target="_blank" rel="noopener">KakaoTalk Consultation</a>
+    </div>
+    <p class="calc-note" style="margin-top:22px">This calculator provides estimates based on published Ontario, City of Toronto, CMHC and CRA information as of December 2026. Actual costs vary with contract terms and personal circumstances, so please confirm the figures with your lawyer and tax professional before closing.</p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Justin Seo</h4>
+        <p>Real Estate Salesperson<br>Home Standards Brickstone Realty</p>
+      </div>
+      <div>
+        <h4>Menu</h4>
+        <a href="listings.html">Listings</a>
+        <a href="packages.html">Packages</a>
+        <a href="precon.html">Pre-Con</a>
+        <a href="news.html">Market News</a>
+        <a href="areas.html">Areas</a>
+        <a href="index.html#valuation">Free Valuation</a>
+        <a href="about.html">About Me</a>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <a href="mailto:socratang@gmail.com">socratang@gmail.com</a>
+        <a href="tel:+16479796352">Cel 647-979-6352</a>
+        <a href="tel:+19057710885">Office 905-771-0885</a>
+        <p>Toronto &amp; the GTA · English &amp; Korean</p>
+      </div>
+    </div>
+    <p class="legal">© 2026 Justin Seo · homebooza.com — Listing information is as of the posting date; final terms are set in the contract.</p>
+    <p class="legal">The trademarks MLS®, Multiple Listing Service® and the associated logos are owned by The Canadian Real Estate Association (CREA) and identify the quality of services provided by real estate professionals who are members of CREA. The trademarks REALTOR®, REALTORS® and the REALTOR® logo are controlled by The Canadian Real Estate Association (CREA) and identify real estate professionals who are members of CREA.</p>
+  </div>
+</footer>
+
+<div class="float-nav">
+  <button type="button" class="fn-back" aria-label="Go back" title="Go back"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button type="button" class="fn-top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg></button>
+</div>
+<script>
+(function(){var t=document.querySelector('.fn-top');function on(){if(window.scrollY>500){t.classList.add('show')}else{t.classList.remove('show')}}window.addEventListener('scroll',on,{passive:true});on();t.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});document.querySelector('.fn-back').addEventListener('click',function(){if(history.length>1){history.back()}else{location.href='index.html'}});})();
+</script>
+</body>
+</html>

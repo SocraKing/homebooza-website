@@ -188,7 +188,7 @@ nav.main a:hover{color:var(--blue);text-decoration:none}
 .spec.a4::before{background:#2F4A3F}
 .spec .num{
   position:absolute;top:6px;right:16px;font-size:58px;font-weight:900;line-height:1;
-  color:rgba(24,49,223,.08);
+  color:rgba(27,58,92,.08);
 }
 .spec.a2 .num{color:rgba(14,124,134,.10)}
 .spec.a3 .num{color:rgba(199,154,46,.14)}
