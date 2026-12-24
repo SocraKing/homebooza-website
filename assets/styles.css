@@ -624,3 +624,28 @@ section .lead + .lead{margin-top:-22px;margin-bottom:36px}
   body header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px!important;min-height:32px;padding:5px 12px;font-size:12.5px;position:relative;z-index:60;box-shadow:0 8px 18px rgba(18,39,37,.28);width:auto;min-width:0;white-space:nowrap}
   body .hero{padding-top:32px}
 }
+
+/* ===== 데스크톱 헤더 한 줄 (2026-12-23 Justin) — 한글/영문 동일, 모바일 무변경 =====
+   무료 홈 밸류에이션 버튼이 혼자 둘째 줄로 내려가 공간을 차지하지 않도록
+   메뉴 간격/글자와 버튼 크기를 영문판 기준으로 압축해 한 줄에 배치. */
+@media (min-width:861px){
+  body header.site .wrap{gap:10px;padding-top:10px;padding-bottom:10px;flex-wrap:nowrap}
+  body header.site .brand{flex:none;font-size:20px;white-space:nowrap}
+  body header.site .brand small{font-size:12px;white-space:nowrap}
+  body header.site nav.main{gap:12px;flex-wrap:nowrap;margin-left:auto}
+  body header.site nav.main a{font-size:14px;white-space:nowrap}
+  body header.site .lang-toggle{flex:none}
+  body header.site .lang-toggle a{padding:4px 9px}
+  body header.site .btn.gold{flex:none;min-width:0;min-height:42px;padding:8px 13px;font-size:14px;white-space:nowrap}
+}
+@media (min-width:861px) and (max-width:1150px){
+  body header.site .wrap{gap:7px}
+  body header.site .brand{font-size:17px}
+  body header.site .brand small{font-size:10px}
+  body header.site nav.main{gap:8px}
+  body header.site nav.main a{font-size:12.5px}
+  body header.site .lang-toggle{font-size:12px}
+  body header.site .lang-toggle a{padding:3px 7px}
+  body header.site .btn.gold{min-height:38px;padding:7px 10px;font-size:12.5px}
+}
+
