@@ -127,3 +127,53 @@
   .faqx-a-in{font-size:15px}
   .faqx-cta{padding:28px 18px}
 }
+
+/* intro video preview v2: video in the empty space beside the intro text.
+   Intro text keeps its original width; the blue panel no longer widens. */
+.hb-hero-text{flex:none}
+.hb-panel{width:min(520px,45%);margin-left:auto;background:transparent;clip-path:none;padding:0;justify-content:center}
+.hb-photo{background:transparent;padding:0;border-radius:16px;box-shadow:0 14px 34px rgba(21,58,89,.22)}
+.hb-photo .hb-portrait-v2{border-radius:16px}
+.hb-panel .hb-id{background:rgba(255,255,255,.86);border-left:3px solid #2E6DA4;border-radius:12px;padding:12px 16px;margin-top:16px}
+.hb-panel .hb-name{color:#153A59}
+.hb-panel .hb-role{color:#33506B}
+@media (max-width:860px){
+  .hb-panel{width:100%;margin:0 0 26px}
+  .hb-panel .hb-id{order:1;margin:0 0 16px}
+  .hb-panel .hb-photo{order:2}
+}
+
+/* intro video v3: white/pale background removed (transparent WebM).
+   Justin stands in front of the Toronto skyline hero background. */
+.hb-panel{width:min(480px,42%)}
+.hb-photo{box-shadow:none;border-radius:0}
+.hb-photo .hb-portrait-v2{border-radius:0;overflow:visible;max-width:480px}
+.hb-portrait-v2 video{object-fit:contain}
+@media (max-width:860px){
+  .hb-panel{width:100%;max-width:440px;margin:0 auto 26px}
+}
+
+/* intro video v4 (Justin Dec 25): white name card removed.
+   Transparent person stands in the empty space on the RIGHT of the intro
+   text (over the skyline), on mobile too — not below the text.
+   Everything below the hero is unchanged from the original. */
+.hb-panel .hb-id{display:none}
+.hb-panel{justify-content:flex-end;align-items:flex-end}
+.hb-photo .hb-portrait-v2{margin:0 0 0 auto}
+@media (max-width:860px){
+  .hb-hero-in{flex-direction:row;gap:0;padding:0 16px;position:relative}
+  .hb-hero-text{padding:34px 0 52px 4px;max-width:none;width:100%;position:relative;z-index:2}
+  .hb-hero-sub{max-width:56%;font-size:15px}
+  .hb-panel{position:absolute;right:-14px;bottom:0;width:66%;max-width:300px;margin:0;z-index:1;pointer-events:none}
+  .hb-panel .hb-photo{width:100%}
+  .hb-photo .hb-portrait-v2{max-width:none;width:100%;pointer-events:auto}
+}
+@media (max-width:430px){
+  .hb-hero-sub{max-width:54%}
+  .hb-panel{width:70%;right:-18px}
+}
+
+/* intro video v5 (Justin Dec 25): video mirrored (gesture hand swapped),
+   interior photo below removed. Approach text takes the full width. */
+.hb-approach{grid-template-columns:1fr}
+.hb-approach-img{display:none}
