@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Noto+Serif+KR:wght@700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/styles.css?v=20261223-4">
-<link rel="stylesheet" href="../assets/about.css?v=20261206-1">
+<link rel="stylesheet" href="../assets/about.css?v=20261225-5">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -406,11 +406,37 @@ header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px;
         <p class="hb-hero-sub">You work with me directly. No hand-offs, no junior agents. Straight answers, start to closing.</p>
       </div>
       <div class="hb-panel">
-        <div class="hb-photo"><img src="../assets/img/profile.jpg" alt="Justin Seo"></div>
-        <div class="hb-id">
-          <p class="hb-name">Justin Seo</p>
-          <p class="hb-role">Real Estate Salesperson<br>Home Standards Brickstone Realty</p>
-        </div>
+        <div class="hb-photo"><!-- Replace only the existing portrait. Keep its caption outside this component. -->
+<style>
+.hb-portrait-v2{display:block;position:relative;width:100%;max-width:640px;aspect-ratio:4/3;margin:auto;border-radius:inherit;overflow:hidden}
+.hb-portrait-v2 video{display:block;width:100%;height:100%;object-fit:contain}
+.hb-portrait-v2 button{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:transparent;cursor:pointer}
+.hb-portrait-v2 button:focus-visible{outline:3px solid #17594c;outline-offset:-5px}
+.hb-portrait-v2 button:after{content:attr(data-icon);position:absolute;bottom:8px;right:8px;border-radius:50%;background:#102a32ce;color:white;font:20px/36px sans-serif;width:36px;height:36px}
+.hb-portrait-v2 button[hidden]{display:none}
+</style>
+<div class="hb-portrait-v2">
+<video muted playsinline preload="metadata" width="840" height="630" poster="/assets/justin-intro-alpha.webp?v=5" src="/assets/justin-intro-alpha.webm?v=5" aria-label="주택을 소개하는 Justin Seo (서강우)"></video>
+<button hidden type="button" aria-label="소개 영상 재생" data-icon="▶"></button>
+</div>
+<script>
+(()=>{
+const box=document.querySelector('.hb-portrait-v2');
+const v=box.querySelector('video'), btn=box.querySelector('button');
+v.muted=true;
+function sync(){
+ btn.dataset.icon=v.ended?'↻':v.paused?'▶':'Ⅱ';
+ btn.setAttribute('aria-label','소개 영상 '+(v.ended?'다시 재생':v.paused?'재생':'일시 정지'));
+}
+function play(){if(v.ended)v.currentTime=0; v.play().catch(sync)}
+for(const event of ['play','pause','ended'])v.addEventListener(event,sync);
+btn.hidden=!!v.error;
+v.addEventListener('error',()=>{btn.hidden=true;});
+btn.onclick=()=>v.paused?play():v.pause();
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!navigator.connection?.saveData)play();
+})();
+</script>
+</div>
       </div>
     </div>
   </div>
@@ -435,7 +461,6 @@ header.site .btn.gold{order:4;margin-left:auto;margin-top:0;margin-bottom:-16px;
     </section>
 
     <section class="hb-approach">
-      <img class="hb-approach-img" src="../assets/img/about-interior.jpg" alt="Toronto condo living room with a view of the CN Tower">
       <div>
         <div class="hb-tag">MY APPROACH <i></i></div>
         <h2>Trust is earned. Then it's kept.</h2>
