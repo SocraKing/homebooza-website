@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const siteURL='https://homebooza-justin-seo-card.lyricalbongo6.chatgpt.site/';
+const siteURL='https://homebooza.com/mycard/';
 const query=new URLSearchParams(location.search);
 let lang=['ko','en'].includes(query.get('lang'))?query.get('lang'):'en';
 const txt=(en,ko)=>lang==='ko'?ko:en;
